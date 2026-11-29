@@ -11262,59 +11262,6 @@ praní na 40</DESCRIPTION>
     <UNIT>cm</UNIT></PARAM>
 <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>úplet</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>elastická</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>vzor látky</PARAM_NAME><VAL>jednobarevný</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
-    <PRODUCTNAME>Bavlněný náplet světle béžový metráž 270 g/m² šíře 100 cm Öko-Tex Standard 100</PRODUCTNAME>
-    <DESCRIPTION>Bavlněný náplet světle béžový – prémiová kvalita | elastický náplet metráž
-Kvalitní bavlněný náplet ve světle béžové barvě je ideální pro všechny, kdo hledají jemný, pružný a odolný náplet na oblečení. Tento prémiový náplet je hebký na dotek, pružný a zároveň odolný, takže je vhodný pro každodenní nošení i časté praní.
-Světle béžový náplet je univerzální a elegantní odstín, který dodá vašim projektům nadčasový vzhled. Hodí se na lemování rukávů, pasů, mikin, tepláků, šatů i dětského oblečení. Díky kvalitnímu materiálu si zachovává tvar, nežmolkuje a barva zůstává sytá i po opakovaném praní.
-✔ Bezpečný i pro děti
-Látka splňuje certifikaci Öko-Tex Standard 100 (třída I), což zaručuje zdravotní nezávadnost. Tento bavlněný náplet pro děti je vhodný i pro kojence a děti do 3 let.
-✔ Vlastnosti produktu
-materiál: bavlněný náplet (elastický úplet)
-barva: světle béžová
-šířka: 100 cm
-gramáž: 270 g/m²
-vlastnosti: pružný, hebký, prodyšný, odolný
-použití: lemy, náplety, pasy, rukávy,</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/svetla-bezova-bavlneny-naplet-jemne-zebrovany/</URL>
-    <PRICE_VAT>279,00</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <ITEM_ID>16361</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/16361_i624b4be109ba1-svetla-bezova-promo.jpg?69011158</IMGURL>
-    <ITEMGROUP_ID>16361</ITEMGROUP_ID>
-    <SHOP_DEPOTS>14100943</SHOP_DEPOTS><CATEGORYTEXT>Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Látky | Bavlněný náplet jemně žebrovaný</CUSTOM_LABEL_0>
-    <PRODUCT>Bavlněný náplet světle béžový metráž 270 g/m² šíře 100 cm Öko-Tex Standard 100</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-    <PARAM>
-        <PARAM_NAME>materiál látky</PARAM_NAME>
-        <VAL>směs</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>gramáž látky</PARAM_NAME>
-        <VAL>270</VAL>
-    <UNIT>g/m2</UNIT></PARAM>
-    <PARAM>
-        <PARAM_NAME>šířka</PARAM_NAME>
-        <VAL>110</VAL>
-    <UNIT>cm</UNIT></PARAM>
-<PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>úplet</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>elastická</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>vzor látky</PARAM_NAME><VAL>jednobarevný</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
     <PRODUCTNAME>Prémiová teplákovina Lahvově zelená 260g | Dětské látky</PRODUCTNAME>
     <DESCRIPTION>Detailní popis produktu
 Jednobarevná teplákovina lahvově zelená – prémiová kvalita pro dětské oblečení
@@ -21741,68 +21688,6 @@ Proč si ji zamilujete?
     <SHOP_DEPOTS>14100943</SHOP_DEPOTS><CATEGORYTEXT>Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil</CATEGORYTEXT>
     <CUSTOM_LABEL_0>Látky</CUSTOM_LABEL_0>
     <PRODUCT>Minky tečky - světle modrá</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-    <PARAM>
-        <PARAM_NAME>barva</PARAM_NAME>
-        <VAL>béžová</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>materiál látky</PARAM_NAME>
-        <VAL>polyester</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>gramáž látky</PARAM_NAME>
-        <VAL>380</VAL>
-    <UNIT>g/m2</UNIT></PARAM>
-    <PARAM>
-        <PARAM_NAME>šířka</PARAM_NAME>
-        <VAL>160</VAL>
-    <UNIT>cm</UNIT></PARAM>
-    <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>vzor látky</PARAM_NAME><VAL>puntíky</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
-    <PRODUCTNAME>Minky tečky - smetanová</PRODUCTNAME>
-    <DESCRIPTION>Heboučká Minky látka s plastickými tečkami v jemné smetanové barvě je jako stvořená pro šití dětských dek, polštářků, hraček i dalších doplňků. 🤎 Na dotek je nádherně měkká, hřejivá a příjemná, takže se skvěle hodí všude tam, kde chcete vytvořit opravdu hebký a útulný výrobek.
-Typické vystouplé tečky dodávají látce krásnou strukturu a zároveň ji dělají zajímavou i na pohled. Smetanový odstín působí jemně, čistě a nadčasově a snadno jej zkombinujete s tištěnou bavlnou, mušelínem nebo dalšími látkami.
-Minky můžete použít samostatně nebo jako příjemnou hřejivou vrstvu. Oblíbená je zejména při šití výrobků pro miminka a malé děti.
-Co z Minky můžete ušít?
-• dětské deky a přikrývky
-• polštářky
-• hnízdečka a mantinely
-• muchláčky a mazlíčky
-• fusaky a podložky
-• dětské doplňky a hračky
-• další hebké a hřejivé výrobky
-Proč si ji zamilujete?
-• mimořádně hebká a příjemná na dotek
-• hřejivý materiál
-• krásná struktura s plastickými tečkami
-• jemná smetanová barva
-• snadno kombinovatelná s</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/minky-tecky-smetanova/</URL>
-    <PRICE_VAT>249,00</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <ITEM_ID>P01257</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/17780_minky-smetanova.png?691c7fea</IMGURL>
-    <ITEMGROUP_ID>17780</ITEMGROUP_ID>
-    <SHOP_DEPOTS>14100943</SHOP_DEPOTS><CATEGORYTEXT>Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Látky</CUSTOM_LABEL_0>
-    <PRODUCT>Minky tečky - smetanová</PRODUCT>
     <DELIVERY>
         <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
         <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
