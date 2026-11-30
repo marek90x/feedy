@@ -1,7 +1,7 @@
 {
- "den": "2026-11-29",
+ "den": "2026-11-30",
  "kategoria": {
-  "Cibuľoviny a hľuzy": 1085,
+  "Cibuľoviny a hľuzy": 1084,
   "Ruže": 151,
   "Sadenice jahôd": 67,
   "Trvalky": 28,
@@ -11,13 +11,13 @@
  "opravy": {
   "gtin_odstraneny": 9,
   "popis_z_parametrov": 2,
-  "znacka_doplnena": 1311
+  "znacka_doplnena": 1310
  },
  "platforma": "openai",
  "pribudlo": 0,
  "sklad": {
-  "in_stock": 1460,
-  "out_of_stock": 96
+  "in_stock": 1459,
+  "out_of_stock": 97
  },
  "stiahnute_bez_dat": 612,
  "stiahnute_bez_dat_id": [
@@ -72,8 +72,8 @@
   "16224",
   "16227"
  ],
- "stiahnute_out_of_stock": 96,
- "ubudlo": 0,
+ "stiahnute_out_of_stock": 97,
+ "ubudlo": 1,
  "v_kanali_id": [
   "1010",
   "1034",
@@ -2248,7 +2248,7 @@
   "chýba popis": 1,
   "letničky nie sú trvalky": 6,
   "mimo vybraných kategórií": 1883,
-  "nie je skladom": 522,
+  "nie je skladom": 523,
   "príslušenstvo (náradie, hnojivá, kvetináče), nie rastliny": 20,
   "príslušenstvo zaradené medzi rastlinami": 2
  },
@@ -2759,6 +2759,7 @@
    "29984",
    "29987",
    "29993",
+   "30002",
    "30008",
    "30020",
    "30050",
@@ -2815,10 +2816,10 @@
    "80379"
   ]
  },
- "vystup_ponuk": 1460,
+ "vystup_ponuk": 1459,
  "zdroj_ponuk": 3894,
  "znacky": {
-  "Jahodárna Brozany": 1340,
+  "Jahodárna Brozany": 1339,
   "Kordes Roses": 119,
   "Semo": 1
  }
