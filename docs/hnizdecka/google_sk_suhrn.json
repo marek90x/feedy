@@ -1,0 +1,132 @@
+{
+ "chyba_v_zdroji": [
+  "4078",
+  "4323",
+  "5465",
+  "631"
+ ],
+ "den": "2026-12-01",
+ "kategoria": {
+  "100": 8,
+  "1242": 2,
+  "1247": 1,
+  "1253": 37,
+  "1259": 51,
+  "1662": 21,
+  "177": 10,
+  "187": 33,
+  "2125": 31,
+  "2314": 31,
+  "2541": 4,
+  "2700": 33,
+  "2927": 2,
+  "3032": 8,
+  "3298": 9,
+  "4387": 54,
+  "4486": 18,
+  "505803": 10,
+  "505826": 3,
+  "5298": 7,
+  "53": 3,
+  "537": 33,
+  "5408": 58,
+  "5410": 9,
+  "5411": 76,
+  "5412": 14,
+  "5424": 49,
+  "543612": 6,
+  "543664": 65,
+  "543665": 121,
+  "549": 3,
+  "5624": 9,
+  "5625": 86,
+  "5628": 7,
+  "569": 1,
+  "573": 3,
+  "576": 18,
+  "5859": 5,
+  "6267": 1,
+  "636": 20,
+  "6393": 66,
+  "6883": 32,
+  "6899": 16,
+  "696": 11,
+  "6971": 26,
+  "7068": 16,
+  "7070": 10,
+  "7072": 95,
+  "7360": 2,
+  "8537": 89
+ },
+ "klient": "hnizdecka",
+ "opravy": {
+  "gtin_odstraneny": 0,
+  "nazov_z_feedu": 103,
+  "preorder_bez_datumu": 0,
+  "skupina_zrusena": 1019,
+  "znacka_doplnena": 1297
+ },
+ "platforma": "google",
+ "sklad": {
+  "in stock": 991,
+  "out of stock": 128,
+  "preorder": 204
+ },
+ "stitky": {
+  "custom_label_1": {
+   "ostatne": 1215,
+   "sety_hnizdecka": 108
+  },
+  "custom_label_2": {
+   "bez_predaja": 330,
+   "predava": 943,
+   "top": 50
+  },
+  "custom_label_3": {
+   "na_objednavku": 204,
+   "nedostupne": 128,
+   "skladem": 991
+  },
+  "custom_label_4": {
+   "cudzia_znacka": 169,
+   "vlastna_vyroba": 1154
+  }
+ },
+ "vyradene": {
+  "chýba obrázok": 1,
+  "chýba popis": 2,
+  "doplatok dopravy, nie produkt": 1,
+  "vzorník látok za 1 Kč, nie produkt na propagáciu (Bára 30. 11. 2026: von zo všetkých feedov)": 1
+ },
+ "vyradene_id": {
+  "chýba obrázok": [
+   "4966"
+  ],
+  "chýba popis": [
+   "5311",
+   "5317"
+  ],
+  "doplatok dopravy, nie produkt": [
+   "5776"
+  ],
+  "vzorník látok za 1 Kč, nie produkt na propagáciu (Bára 30. 11. 2026: von zo všetkých feedov)": [
+   "2185"
+  ]
+ },
+ "vystup_ponuk": 1323,
+ "zdroj_ponuk": 1328,
+ "znacky": {
+  "(bez značky)": 2,
+  "Agbo": 41,
+  "Bukowski": 20,
+  "Childhome": 6,
+  "Hnízdečka od Barunky": 1154,
+  "Infantino": 1,
+  "Jollein": 19,
+  "Little Dutch": 51,
+  "Moonie": 4,
+  "Pinokio": 15,
+  "Sigikid": 1,
+  "Superballoon": 9
+ }
+}
