@@ -2,11 +2,11 @@
  "bez_popisu": [],
  "den": "2026-12-01",
  "doplnky": {
-  "darcek": 6,
-  "doprava_platena": 78,
-  "doprava_zdarma": 14,
+  "darcek": 7,
+  "doprava_platena": 87,
+  "doprava_zdarma": 7,
   "povodna_cena": 8,
-  "productno": 89
+  "productno": 91
  },
  "kategoria": {
   "Kosmetika a drogerie | Kosmetika | Kosmetické sady": 7,
@@ -22,16 +22,17 @@
   "Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Stylingové přípravky": 2,
   "Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Vlasová regenerace": 9,
   "Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Šampony": 13,
-  "Kultura a zábava | Volný čas | Chovatelské potřeby | Pro psy | Psí zdraví a hygiena | Kosmetika pro psy": 1
+  "Kultura a zábava | Volný čas | Chovatelské potřeby | Pro psy | Psí zdraví a hygiena | Kosmetika pro psy": 1,
+  "Kultura a zábava | Volný čas | Oslavy a dárky | Dárkové poukazy": 2
  },
  "klient": "voono",
  "opravy": {
-  "ean_odstraneny": 23,
+  "ean_odstraneny": 25,
   "ean_rucne": 2,
   "html_v_nazve": 39,
-  "html_v_popise": 50,
-  "kod_v_nazve": 92,
-  "nazov_rozsireny": 182,
+  "html_v_popise": 52,
+  "kod_v_nazve": 94,
+  "nazov_rozsireny": 186,
   "popis_doplneny": 42,
   "sklad_z_webu": 2
  },
@@ -39,11 +40,10 @@
  "vyradene": {
   "1000 g (B2B)": 22,
   "URL nefunguje": 70,
-  "dárkový poukaz": 2,
   "kópia produktu": 6,
   "nie je na webe (Woo)": 2,
   "pomôcky (len kozmetika, Marek 6. 11.)": 7
  },
- "vystup_ponuk": 92,
+ "vystup_ponuk": 94,
  "zdroj_ponuk": 201
 }

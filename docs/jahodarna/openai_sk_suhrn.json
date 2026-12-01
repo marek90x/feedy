@@ -14,7 +14,7 @@
   "znacka_doplnena": 1348
  },
  "platforma": "openai",
- "pribudlo": 39,
+ "pribudlo": 0,
  "sklad": {
   "in_stock": 1497,
   "out_of_stock": 84
@@ -73,7 +73,7 @@
   "16227"
  ],
  "stiahnute_out_of_stock": 84,
- "ubudlo": 1,
+ "ubudlo": 0,
  "v_kanali_id": [
   "1010",
   "1034",
