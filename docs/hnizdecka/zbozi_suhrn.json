@@ -2,11 +2,11 @@
  "bez_popisu": [
   "5317 Mušelínová plenka - malá - náhodná barva"
  ],
- "den": "2026-12-01",
+ "den": "2026-12-02",
  "kategoria": {
   "Dětské zboží | Dětská prostěradla": 29,
   "Dětské zboží | Dětské batohy": 4,
-  "Dětské zboží | Dětské deky": 82,
+  "Dětské zboží | Dětské deky": 84,
   "Dětské zboží | Dětské osušky a ručníky": 18,
   "Dětské zboží | Dětské povlečení": 5,
   "Dětské zboží | Dětský nábytek | Dekorace do dětského pokoje | Ostatní dekorace do dětského pokoje": 10,
@@ -31,7 +31,7 @@
   "Dětské zboží | Kojenecké potřeby | Kojení a výživa | Dětské nádobí | Dětské jídelní sady": 2,
   "Dětské zboží | Kojenecké potřeby | Kojení a výživa | Kojicí polštáře": 7,
   "Dětské zboží | Kojenecké potřeby | Spací pytle pro miminka": 12,
-  "Dětské zboží | Kojenecké potřeby | Zavinovačky": 112,
+  "Dětské zboží | Kojenecké potřeby | Zavinovačky": 113,
   "Dětské zboží | Přebalování | Plenkovníky": 27,
   "Dětské zboží | Přebalování | Pleny | Látkové pleny": 15,
   "Dětské zboží | Přebalování | Pytle na pleny": 19,
@@ -41,7 +41,7 @@
   "Dětské zboží | Přeprava dětí | Příslušenství pro přepravu dětí | Doplňky ke kočárkům | Nánožníky": 2,
   "Dětské zboží | Přeprava dětí | Příslušenství pro přepravu dětí | Doplňky ke kočárkům | Ostatní doplňky ke kočárkům": 8,
   "Dětské zboží | Přeprava dětí | Příslušenství pro přepravu dětí | Doplňky ke kočárkům | Pláštěnky a clony ke kočárkům": 17,
-  "Dětské zboží | Přeprava dětí | Příslušenství pro přepravu dětí | Doplňky ke kočárkům | Rukávníky": 29,
+  "Dětské zboží | Přeprava dětí | Příslušenství pro přepravu dětí | Doplňky ke kočárkům | Rukávníky": 28,
   "Dětské zboží | Přeprava dětí | Příslušenství pro přepravu dětí | Doplňky ke kočárkům | Vložky a podložky do kočárků": 51,
   "Dům, byt a zahrada | Bydlení a doplňky | Bytový textil, doplňky a dekorace | Bytové dekorace | Ostatní bytové dekorace": 1,
   "Dům, byt a zahrada | Bydlení a doplňky | Bytový textil, doplňky a dekorace | Bytový textil | Chrániče matrací": 1,
@@ -70,12 +70,12 @@
  },
  "klient": "hnizdecka",
  "opravy": {
-  "doplnene_MANUFACTURER": 1174,
+  "doplnene_MANUFACTURER": 1176,
   "ean_odstraneny": 0,
   "html_v_nazve": 0,
   "html_v_popise": 0,
   "kod_v_nazve": 0,
-  "param_doplneny": 960,
+  "param_doplneny": 965,
   "popis_doplneny": 0
  },
  "platforma": "zbozi",
@@ -92,6 +92,6 @@
    "5465"
   ]
  },
- "vystup_ponuk": 1197,
- "zdroj_ponuk": 1203
+ "vystup_ponuk": 1199,
+ "zdroj_ponuk": 1205
 }
