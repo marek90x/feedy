@@ -1163,7 +1163,7 @@ S kočárkovinou Labutě a pivoňky vytvoříte doplňky, které spojují něžn
     <MANUFACTURER>Dětské látky</MANUFACTURER><CATEGORYTEXT>Heureka.cz | Hobby | Galanterie a metráž | Metráž</CATEGORYTEXT>
     <ISBN>P01218</ISBN>
 
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE />
     <DELIVERY>
         <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
         <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
@@ -13723,6 +13723,62 @@ Prémiový tmavě šedý úplet je skvělou volbou, pokud hledáte kvalitní, je
     </DELIVERY>
     <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
+    <ITEM_ID>16403</ITEM_ID>
+    <PRODUCTNAME>Dětské látky Prémiový úplet světle šedá 210 g/m² šíře 150 cm metráž</PRODUCTNAME>
+    <PRODUCT>Dětské látky Prémiový úplet světle šedá 210 g/m² šíře 150 cm metráž</PRODUCT>
+    <DESCRIPTION>Prémiový bavlněný úplet – světle šedý
+Krásně hebký, pružný a prémiově zpracovaný bavlněný úplet ve světle šedé barvě , který zaujme svým jemným, neutrálním odstínem a zároveň je velmi příjemný na dotek.
+Náš prémiový úplet je speciálně změkčený, díky čemuž je mimořádně jemný a příjemný na pokožce. Zároveň si však zachovává potřebnou pevnost a pružnost. Skvěle se proto hodí především na šití dětského a kojeneckého oblečení , ale využijete ho i na pohodlné oblečení pro dospělé.
+Ze světle šedého úpletu můžete ušít například dětská body, trička, pyžamka, čepičky, legíny, šaty, overaly a další pohodlné kousky.
+Jemný úplet vhodný i pro nejmenší
+Při výběru látek pro děti je pro nás důležitá nejen jejich jemnost, ale také kvalita a zdravotní nezávadnost.
+Tento prémiový bavlněný úplet má certifikaci OEKO-TEX® STANDARD 100, třída I , která je určena pro textilie s nejpřísnějšími požadavky, včetně výrobků pro miminka a malé děti.
+Proč si tento úplet zamilujete?
+prémiová kvalita zpracování
+krásně jemný a hebký na dotek
+pružný a zároveň dostatečně pevný
+speciálně změkčený pro ještě příjemnější nošení
+ideální na dětské a kojenecké oblečení
+neutrální a nadčasová světle šedá barva
+certifikace OEKO-TEX® STANDARD 100, třída I
+Údržba
+Praní maximálně na 40 °C .
+Nebělit.
+Chemicky nečistit.
+Prémiový světle šedý úplet je skvělou volbou, pokud hledáte kvalitní, jemnou a příjemnou látku na dětské oblečení. Světle šedý odstín je nadčasový, univerzální a krásně se kombinuje s jednobarevnými i vzorovanými látkami.</DESCRIPTION>
+    <URL>https://www.detske-latky.cz/svetle-seda-premiovy-uplet-jersey-210g-m2/</URL>
+    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/16403_u622cb09399fbc-svetle-seda.jpg?69011158</IMGURL>
+    <PRICE_VAT>239,00</PRICE_VAT>
+    <VAT>21%</VAT>
+    <PARAM>
+        <PARAM_NAME>Materiál</PARAM_NAME>
+        <VAL>bavlna s elastanem</VAL>
+    </PARAM>
+    <PARAM>
+        <PARAM_NAME>Gramáž</PARAM_NAME>
+        <VAL>210 g/m²</VAL>
+    </PARAM>
+    <PARAM>
+        <PARAM_NAME>Šířka</PARAM_NAME>
+        <VAL>150 cm</VAL>
+    </PARAM>
+    <MANUFACTURER>Dětské látky</MANUFACTURER><CATEGORYTEXT>Heureka.cz | Hobby | Galanterie a metráž | Metráž</CATEGORYTEXT>
+
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY>
+        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS</DELIVERY_ID>
+        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<SHOPITEM>
     <ITEM_ID>16406</ITEM_ID>
     <PRODUCTNAME>Dětské látky Prémiový úplet světle modrá 210 g/m² šíře 150 cm metráž</PRODUCTNAME>
     <PRODUCT>Dětské látky Prémiový úplet světle modrá 210 g/m² šíře 150 cm metráž</PRODUCT>
@@ -18857,62 +18913,6 @@ nežehlit</DESCRIPTION>
     </DELIVERY>
     <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
-    <ITEM_ID>P00400</ITEM_ID>
-    <PRODUCTNAME>Dětské látky Prémiová bavlna Sametové květy 153 g/m² šíře 155 cm metráž</PRODUCTNAME>
-    <PRODUCT>Dětské látky Prémiová bavlna Sametové květy 153 g/m² šíře 155 cm metráž</PRODUCT>
-    <DESCRIPTION>Prémiová bavlna – Sametové květy
-Prémiová bavlna se vzorem Sametové květy dodá vašim výrobkům elegantní a romantický vzhled. Květinový motiv krásně vynikne na povlečení, polštářcích i textilních doplňcích do dětského pokojíčku nebo ložnice.
-Látka je jemná, příjemná na dotek a hustě tkaná . Díky své pevnosti se hodí na šití výrobků pro každodenní používání. Vzor můžete nechat vyniknout samostatně nebo jej doplnit jednobarevnou bavlnou, mušelínem či vaflovinou v ladícím odstínu.
-Digitální reaktivní tisk se vyznačuje dobrou stálostí barev při správné péči. Materiál má certifikaci OEKO-TEX® STANDARD 100, třída I , která stanovuje přísné limity pro obsah škodlivých látek u textilií určených pro miminka a děti do 3 let.
-Vlastnosti materiálu
-Materiál: prémiová bavlna
-Vzor: Sametové květy
-Tisk: digitální reaktivní
-Vlastnosti: jemná, hustě tkaná a pevná látka
-Certifikace: OEKO-TEX® STANDARD 100, třída I
-Na co látku využijete?
-Dětské i dospělé povlečení.
-Povlaky na polštářky.
-Závěsy a bytové dekorace.
-Kapsáře a látkové košíky.
-Běhouny a prostírání.
-Doplňky do výbavičky pro miminko.
-Údržba
-Perte maximálně na 40 °C , nebělte a chemicky nečistěte.</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/sametove-kvety-premiova-bavlna/</URL>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/16871_960791498dae39-sametove-kvety.jpg?6901115c</IMGURL>
-    <PRICE_VAT>202,00</PRICE_VAT>
-    <VAT>21%</VAT>
-    <PARAM>
-        <PARAM_NAME>Materiál</PARAM_NAME>
-        <VAL>bavlna</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Gramáž</PARAM_NAME>
-        <VAL>153 g/m²</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Šířka</PARAM_NAME>
-        <VAL>155 cm</VAL>
-    </PARAM>
-    <MANUFACTURER>Dětské látky</MANUFACTURER><CATEGORYTEXT>Heureka.cz | Hobby | Galanterie a metráž | Metráž</CATEGORYTEXT>
-    <ISBN>P00400</ISBN>
-
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>Vzor</PARAM_NAME><VAL>květiny</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
     <ITEM_ID>P00396</ITEM_ID>
     <PRODUCTNAME>Lemovací mini bambulky černá</PRODUCTNAME>
     <PRODUCT>Lemovací mini bambulky černá</PRODUCT>
@@ -20839,66 +20839,6 @@ Hnědá bavlněná vaflovina je skvělou volbou, pokud hledáte příjemnou, sav
         <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
     </DELIVERY>
     <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>Barva</PARAM_NAME><VAL>hnědá</VAL></PARAM><PARAM><PARAM_NAME>Vzor</PARAM_NAME><VAL>jednobarevný</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
-    <ITEM_ID>P00283</ITEM_ID>
-    <PRODUCTNAME>Dětské látky Bavlněná vaflovina petrolejová 240 g/m² šíře 150 cm metráž</PRODUCTNAME>
-    <PRODUCT>Dětské látky Bavlněná vaflovina petrolejová 240 g/m² šíře 150 cm metráž</PRODUCT>
-    <DESCRIPTION>Bavlněná vaflovina – petrolejová
-Kvalitní bavlněná vaflovina v petrolejové barvě zaujme svou charakteristickou plastickou strukturou připomínající drobné vafličky. Materiál je příjemný na dotek, prodyšný a dobře savý, díky čemuž nabízí široké možnosti využití při šití pro děti i dospělé.
-Vaflovina je oblíbená především pro svůj krásný strukturovaný vzhled a praktické vlastnosti. Je měkká, vzdušná a díky své savosti se skvěle hodí také na výrobky, které přicházejí do kontaktu s vodou.
-Výrazná petrolejová barva na pomezí modré a zelené působí elegantně, moderně a nadčasově. Krásně se kombinuje s béžovou, smetanovou, bílou, hořčicovou, hnědou, režnou i dalšími přírodními odstíny.
-Z petrolejové bavlněné vafloviny můžete ušít například ručníky, osušky, župany, zavinovačky, dečky, bryndáčky, přebalovací podložky, dětské oblečení, košíky, organizéry i nejrůznější bytové a dětské doplňky.
-Příjemný a savý bavlněný materiál
-Vaflovina v sobě spojuje příjemný bavlněný materiál s výraznou plastickou strukturou . Díky své prodyšnosti a savosti je praktická pro každodenní použití a zároveň krásně vypadá i bez dalších vzorů.
-Proč si tuto vaflovinu zamilujete?
-příjemná a měkká na dotek
-bavlněný materiál
-prodyšná a vzdušná
-dobře savá
-charakteristická vaflová struktura
-výrazná a elegantní petrolejová barva
-krásný strukturovaný vzhled
-široké možnosti využití
-vhodná na dětské výrobky, oblečení i bytový textil
-Údržba
-Praní maximálně na 30 °C .
-Nebělit.
-Chemicky nečistit.
-Petrolejová bavlněná vaflovina je skvělou volbou, pokud hledáte příjemnou, savou a krásně strukturovanou látku. Hluboký petrolejový odstín krásně vynikne na osuškách, županech, zavinovačkách, dětských doplňcích i nejrůznějších originálních výrobcích do domácnosti.</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/bavlnena-vaflovina-petrolejova/</URL>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/17024_s5f880dfe7ad6d-wf-46-2.jpg?6901115e</IMGURL>
-    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/17024-1_w5f880dfec23fd-wf-46.jpg?6901115e</IMGURL_ALTERNATIVE>
-    <PRICE_VAT>249,00</PRICE_VAT>
-    <VAT>21%</VAT>
-    <PARAM>
-        <PARAM_NAME>Materiál</PARAM_NAME>
-        <VAL>bavlna</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Gramáž</PARAM_NAME>
-        <VAL>240 g/m²</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Šířka</PARAM_NAME>
-        <VAL>150 cm</VAL>
-    </PARAM>
-    <MANUFACTURER>Dětské látky</MANUFACTURER><CATEGORYTEXT>Heureka.cz | Hobby | Galanterie a metráž | Metráž</CATEGORYTEXT>
-    <ISBN>P00283</ISBN>
-
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>Barva</PARAM_NAME><VAL>petrolejová</VAL></PARAM><PARAM><PARAM_NAME>Vzor</PARAM_NAME><VAL>jednobarevný</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
     <ITEM_ID>P00282</ITEM_ID>
     <PRODUCTNAME>Dětské látky Bavlněná vaflovina hořčicová 240 g/m² šíře 150 cm metráž</PRODUCTNAME>
@@ -23807,70 +23747,6 @@ Bordó bavlněná vaflovina je skvělou volbou, pokud hledáte příjemnou, savo
     </DELIVERY>
     <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>Barva</PARAM_NAME><VAL>vínová</VAL></PARAM><PARAM><PARAM_NAME>Vzor</PARAM_NAME><VAL>jednobarevný</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
-    <ITEM_ID>P01242</ITEM_ID>
-    <PRODUCTNAME>Dětské látky Prémiová bavlna Srdíčka a tečky 150 g/m² šíře 155 cm metráž</PRODUCTNAME>
-    <PRODUCT>Dětské látky Prémiová bavlna Srdíčka a tečky 150 g/m² šíře 155 cm metráž</PRODUCT>
-    <DESCRIPTION>Prémiová bavlna – Srdíčka a tečky (autorský vzor)
-Tato prémiová bavlna s autorským vzorem Srdíčka a tečky zaujme svým jemným a nadčasovým designem . Motiv tvoří kombinace drobných srdíček a teček v odstínech hnědé a béžové , která působí velmi harmonicky, přírodně a elegantně . Díky neutrálním barvám se látka snadno kombinuje s dalšími odstíny a hodí se do dětského pokoje i moderního interiéru .
-Látka je potištěna moderní technologií digitálního reaktivního tisku , která zajišťuje dlouhou životnost a stálost barev i po mnoha praních . Prémiová bavlna je oproti klasické bavlně jemnější, příjemnější na dotek a méně se mačká . Zároveň je hustě tkaná a pevná , takže je ideální pro šití povlečení, závěsů, polštářků, mantinelů, hnízdeček nebo výbavičky pro miminko .
-Materiál má certifikaci Öko-Tex Standard 100 – třída I , což znamená, že je bezpečný i pro kojence a děti do 3 let .
-Vlastnosti materiálu:
-Materiál: Prémiová bavlna
-Vzor: Srdíčka a tečky – motiv v odstínech hnědé a béžové
-Tisk: Digitální reaktivní tisk s vysokou stálostí barev
-Jemnost: Velmi hebká a příjemná na dotek
-Pevnost: Hustě tkaná a odolná látka
-Údržba: praní max. 40 °C, nebělit, chemicky nečistit
-Certifikace: Öko-Tex Standard 100, třída I (vhodné pro miminka)
-Použití:
-dětské povlečení
-závěsy do dětského pokoje
-polštářky a dekorace
-mantinely a hnízdečka
-hrací podložky
-výbavička pro miminko
-Další dostupné materiály:
-bavlněný úplet
-kočárkovina (nepromokavý polyester)</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/srdicka-a-tecky-premiova-bavlna/</URL>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/17723-1_srdicka-a-tecky-bavlna--1.png?69108827</IMGURL>
-    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/17723_srdicka-a-tecky-bavlna.png?691087cf</IMGURL_ALTERNATIVE>
-    <PRICE_VAT>339,00</PRICE_VAT>
-    <VAT>21%</VAT>
-    <PARAM>
-        <PARAM_NAME>Materiál</PARAM_NAME>
-        <VAL>bavlna</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Gramáž</PARAM_NAME>
-        <VAL>150 g/m²</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Šířka</PARAM_NAME>
-        <VAL>155 cm</VAL>
-    </PARAM>
-    <MANUFACTURER>Dětské látky</MANUFACTURER><CATEGORYTEXT>Heureka.cz | Hobby | Galanterie a metráž | Metráž</CATEGORYTEXT>
-    <ISBN>P01183</ISBN>
-
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <ACCESSORY>P00679</ACCESSORY>
-    <ACCESSORY>P00481</ACCESSORY>
-    <ACCESSORY>P00284</ACCESSORY>
-    <ACCESSORY>17741</ACCESSORY>
-<PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>Vzor</PARAM_NAME><VAL>puntíky</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
     <ITEM_ID>P01243</ITEM_ID>
     <PRODUCTNAME>Dětské látky Prémiová bavlna Sušené květiny 150 g/m² šíře 155 cm metráž</PRODUCTNAME>
     <PRODUCT>Dětské látky Prémiová bavlna Sušené květiny 150 g/m² šíře 155 cm metráž</PRODUCT>
@@ -25029,6 +24905,72 @@ Materiál : 100% polyester
     <ACCESSORY>17738</ACCESSORY>
     <ACCESSORY>17742</ACCESSORY>
 <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>Vzor</PARAM_NAME><VAL>zvířata</VAL></PARAM></SHOPITEM>
+<SHOPITEM>
+    <ITEM_ID>P01269</ITEM_ID>
+    <PRODUCTNAME>Dětské látky Hladká minky světle růžová 380 g/m² šíře 160 cm metráž</PRODUCTNAME>
+    <PRODUCT>Dětské látky Hladká minky světle růžová 380 g/m² šíře 160 cm metráž</PRODUCT>
+    <DESCRIPTION>Nádherně hebká a příjemná Minky látka v jemném světle růžovém odstínu je ideální pro šití dětských dek, polštářků, hraček i nejrůznějších doplňků pro miminka. 🤎 Její hebkost ucítíte hned při prvním doteku.
+Hladká Minky má měkký, hřejivý povrch bez plastických teček. Díky tomu působí elegantně a jednoduše a krásně se kombinuje s tištěnou bavlnou, mušelínem i dalšími materiály. Světle růžová barva dodá výrobkům jemný a něžný vzhled.
+Látku můžete využít samostatně nebo jako hebkou a hřejivou vrstvu v kombinaci s dalšími materiály. Skvěle se hodí zejména pro výrobky určené miminkům a malým dětem.
+Co z hladké Minky můžete ušít?
+• dětské deky a přikrývky
+• polštářky
+• hnízdečka a mantinely
+• muchláčky a mazlíčky
+• fusaky a podložky
+• dětské doplňky a hračky
+• další hebké a hřejivé výrobky
+Proč si ji zamilujete?
+• mimořádně hebká a příjemná na dotek
+• hladký a měkký povrch
+• příjemně hřejivý materiál
+• jemná světle růžová barva
+• snadno kombinovatelná s dalšími látkami
+• ideální pro šití výrobků pro miminka a děti
+Certifikace: OEKO-TEX® Standard 100, I. třída
+Údržba:
+• praní na šetrný program při 30 °C
+• nebělit
+• nedoporučujeme sušit v sušičce
+• nežehlit
+Heboučká Minky v něžné světle růžové barvě, která dodá vašim výrobkům krásnou měkkost, teplo a pohodlí. 🤎</DESCRIPTION>
+    <URL>https://www.detske-latky.cz/hladka-minky-svetle-ruzova/</URL>
+    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/17835_hladka-minky-ruzova.png?69b814d1</IMGURL>
+    <PRICE_VAT>249,00</PRICE_VAT>
+    <VAT>21%</VAT>
+    <PARAM>
+        <PARAM_NAME>Barva</PARAM_NAME>
+        <VAL>růžová</VAL>
+    </PARAM>
+    <PARAM>
+        <PARAM_NAME>Materiál</PARAM_NAME>
+        <VAL>polyester</VAL>
+    </PARAM>
+    <PARAM>
+        <PARAM_NAME>Gramáž</PARAM_NAME>
+        <VAL>380 g/m²</VAL>
+    </PARAM>
+    <PARAM>
+        <PARAM_NAME>Šířka</PARAM_NAME>
+        <VAL>160 cm</VAL>
+    </PARAM>
+    <MANUFACTURER>Dětské látky</MANUFACTURER><CATEGORYTEXT>Heureka.cz | Hobby | Galanterie a metráž | Metráž</CATEGORYTEXT>
+    <ISBN>P00623</ISBN>
+
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY>
+        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS</DELIVERY_ID>
+        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
     <ITEM_ID>17837</ITEM_ID>
     <PRODUCTNAME>Dětské látky Nepromokavý polyester kočárkovina, černá srdíčka na bílém podkladu, šíře 160 cm 150 g/m² metráž</PRODUCTNAME>
@@ -27843,74 +27785,6 @@ Vhodný na: oblečení, deky, fusaky, zavinovačky, vesty, župany, doplňky do 
         <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
     </DELIVERY>
     <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>Barva</PARAM_NAME><VAL>bílá</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
-    <ITEM_ID>P01302</ITEM_ID>
-    <PRODUCTNAME>Dětské látky Bavlněný fleece premium Černá 260 g/m² šíře 150 cm metráž</PRODUCTNAME>
-    <PRODUCT>Dětské látky Bavlněný fleece premium Černá 260 g/m² šíře 150 cm metráž</PRODUCT>
-    <DESCRIPTION>Černá – bavlněný fleece premium
-Dopřejte svému šití měkkost v jemném přírodním odstínu! ♥ Bavlněný fleece premium je jemný, pružný a hřejivý materiál ze 100% kvalitní bavlny . Hodí se zejména k zateplení oblečení, čepiček a nákrčníků do chladných dnů.
-Díky své pružnosti a měkkému povrchu je příjemný při nošení. Využijete jej jako vnitřní vrstvu dětského i dospělého oblečení nebo na samostatné hřejivé doplňky.
-Tlumený odstín krásně ladí se smetanovou, béžovou, karamelovou, hnědou i starorůžovou. Hodí se k lesním, zvířecím a květinovým vzorům a snadno jej začleníte do výbavičky v přírodních tónech.
-Proč si tento fleece zamilujete? ♥
-♥ 100% bavlna
-♥ Jemný a měkký povrch
-♥ Pružný a pohodlný při nošení
-♥ Hřejivý materiál do chladnějšího období
-♥ Nadčasový šalvějový odstín
-♥ Certifikace OEKO-TEX® STANDARD 100, třída I
-Kvalita a certifikace
-Materiál má certifikaci OEKO-TEX® STANDARD 100, třída I , která stanovuje přísné limity pro obsah škodlivých látek u textilií určených kojencům a dětem do 3 let.
-Certifikace zahrnuje testování na škodlivé látky podle stanovených limitů, včetně vybraných pesticidů, rizikových barviv a dalších chemických látek.
-Co si z fleecu můžete ušít?
-Hřejivé podšívky dětského i dospělého oblečení.
-Podšívky čepiček a nákrčníků.
-Čelenky a další oděvní doplňky.
-Mikiny a pohodlné domácí oblečení.
-Lehčí deky.
-Materiál a vlastnosti
-Složení: 100 % bavlna
-Vlastnosti: jemný, měkký, pružný a hřejivý materiál
-Certifikace: OEKO-TEX® STANDARD 100, třída I
-Doporučení pro šití
-Pro přírodní kombinaci doplňte fleece smetanovou, béžovou nebo hnědou látkou . S karamelovou vytvoříte hřejivé barevné ladění, se starorůžovou jemný kontrast. Při použití jako podšívky vybírejte vrchní materiál s podobnou pružností, aby byl hotový výrobek pohodlný při nošení.
-Před stříháním doporučujeme látku vysrážet vypráním podle pokynů k údržbě.
-Pokyny k údržbě
-Prát maximálně na 40 °C .
-Nebělit.
-Chemicky nečistit.</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/cerna-bavlneny-fleece-premium/</URL>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/18226_bavlneny-fleece-cerny.png?6af4580c</IMGURL>
-    <PRICE_VAT>349,00</PRICE_VAT>
-    <VAT>21%</VAT>
-    <PARAM>
-        <PARAM_NAME>Materiál</PARAM_NAME>
-        <VAL>bavlna</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Gramáž</PARAM_NAME>
-        <VAL>260 g/m²</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Šířka</PARAM_NAME>
-        <VAL>150 cm</VAL>
-    </PARAM>
-    <MANUFACTURER>Dětské látky</MANUFACTURER><CATEGORYTEXT>Heureka.cz | Hobby | Galanterie a metráž | Metráž</CATEGORYTEXT>
-    <ISBN>P01192</ISBN>
-
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>Barva</PARAM_NAME><VAL>černá</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
     <ITEM_ID>18229_500</ITEM_ID>
     <PRODUCTNAME>Dárkový poukaz - odeslání na adresu Hodnota: 500 Kč</PRODUCTNAME>
