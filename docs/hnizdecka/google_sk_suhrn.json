@@ -5,7 +5,7 @@
   "5465",
   "631"
  ],
- "den": "2026-12-03",
+ "den": "2026-12-04",
  "kategoria": {
   "100": 8,
   "1242": 2,
@@ -68,9 +68,9 @@
  },
  "platforma": "google",
  "sklad": {
-  "in stock": 1002,
-  "out of stock": 128,
-  "preorder": 195
+  "in stock": 1000,
+  "out of stock": 129,
+  "preorder": 196
  },
  "stitky": {
   "custom_label_1": {
@@ -83,16 +83,15 @@
    "top": 50
   },
   "custom_label_3": {
-   "na_objednavku": 195,
-   "nedostupne": 128,
-   "skladem": 1002
+   "na_objednavku": 196,
+   "nedostupne": 129,
+   "skladem": 1000
   },
   "custom_label_4": {
    "cudzia_znacka": 169,
    "vlastna_vyroba": 1156
   }
  },
- "vypadky_zdroja": 1,
  "vyradene": {
   "chýba obrázok": 1,
   "chýba popis": 2,

@@ -15690,7 +15690,7 @@ Certifikace: Oeko - Tex Standard 100. I.třída
 Rozměr: 92x50cm</DESCRIPTION>
     <URL>https://www.hnizdeckaodbarunky.cz/zimni-fusak-do-kocarku-medvidci-s-medem/</URL>
     <PRICE_VAT>1990,00</PRICE_VAT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
+    <DELIVERY_DATE>21</DELIVERY_DATE>
     <SHOP_DEPOTS>211000</SHOP_DEPOTS>
     <ITEM_ID>975</ITEM_ID>
     <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/2953-3_zimni-fusak-do-kocarku-medvidci-s-medem.png?66fd657a</IMGURL>
@@ -25024,7 +25024,7 @@ Přizpůsobení: Každá deka je vyrobena na míru vašim požadavkům, takže s
     <VISIBILITY>1</VISIBILITY>
 </SHOPITEM>
 <SHOPITEM>
-    <PRODUCTNAME>Set peřinky a polštáře s výpní - vlastní design</PRODUCTNAME>
+    <PRODUCTNAME>Set peřinky a polštáře s výplní - vlastní design</PRODUCTNAME>
     <DESCRIPTION>Dětský Polštář a Peřinka s Výplní Měkkého Dutého Vlákna (60x40, 80x100)
 Tento roztomilý set polštáře (60x40 cm) a peřinky (80x100 cm) je ideální volbou pro vaše nejmenší. S výplní z měkkého dutého vlákna, která je nadýchaná, lehká a hypoalergenní, zajišťuje dětem zdravý, pohodlný a klidný spánek.
 Bezpečí a pohodlí – Vytvořeno speciálně pro citlivou dětskou pokožku, tento set poskytuje maximální komfort. Polštář i peřinka jsou navrženy tak, aby se přizpůsobily tvaru těla vašeho dítěte a zajistily mu hluboký, ničím nerušený spánek.
@@ -25040,7 +25040,7 @@ Sníte o dokonalém spánku pro vaše dítě? Tento set je skvělou volbou pro v
     <ITEMGROUP_ID>4078</ITEMGROUP_ID>
     <MANUFACTURER>Hnízdečka od Barunky</MANUFACTURER><CATEGORYTEXT>Dětské zboží | Dětské povlečení</CATEGORYTEXT>
     <CUSTOM_LABEL_0>Do postýlky a dětského pokojíčku</CUSTOM_LABEL_0>
-    <PRODUCT>Set peřinky a polštáře s výpní - vlastní design</PRODUCT>
+    <PRODUCT>Set peřinky a polštáře s výplní - vlastní design</PRODUCT>
     <DELIVERY>
         <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
         <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
@@ -32852,46 +32852,6 @@ Vhodné pro děti od 18 měsíců.</DESCRIPTION>
     <MANUFACTURER>Little Dutch</MANUFACTURER><CATEGORYTEXT>Dětské zboží | Hračky | Kreativní a výukové hračky | Vkládačky</CATEGORYTEXT>
     <CUSTOM_LABEL_0>Hračky a doplňky | Little Dutch</CUSTOM_LABEL_0>
     <PRODUCT>Little Dutch Vkládačka dřevěná Forest Friends</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>150,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
-<SHOPITEM>
-    <PRODUCTNAME>Little Dutch Plyšová ovečka 25 cm Farma</PRODUCTNAME>
-    <DESCRIPTION>Little Dutch Plyšová ovečka 25 cm Farma
-Jemná plyšová hračka v podobě roztomilé ovečky je ideální jako mazlík do postýlky pro lepší usínání vašeho dítěte. Ovečka umí sedět a může se tak stát i krásnou dekorací v dětském pokojit.
-Hračka je součástí designové kolekce hraček Little Dutch Farma.
-Rozměry: 25 x 21 cm
-Vhodné pro děti od narození.</DESCRIPTION>
-    <URL>https://www.hnizdeckaodbarunky.cz/little-dutch-plysova-ovecka-25-cm-farma/</URL>
-    <PRICE_VAT>490,00</PRICE_VAT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <SHOP_DEPOTS>211000</SHOP_DEPOTS>
-    <ITEM_ID>4756</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/4798-4_8834ld-2.png?68cd58ff</IMGURL>
-    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/4798_8834ld-4.png?68cd58fe</IMGURL_ALTERNATIVE>
-    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/4798-1_8834ld-5.png?68cd58fe</IMGURL_ALTERNATIVE>
-    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/4798-2_8834ld-6.png?68cd58ff</IMGURL_ALTERNATIVE>
-    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/4798-3_8834ld-3.png?68cd58ff</IMGURL_ALTERNATIVE>
-    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/4798-5_8834ld.png?68cd58ff</IMGURL_ALTERNATIVE>
-    <ITEMGROUP_ID>4798</ITEMGROUP_ID>
-    <MANUFACTURER>Little Dutch</MANUFACTURER><CATEGORYTEXT>Dětské zboží | Hračky | Plyšáci</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Hračky a doplňky | Little Dutch</CUSTOM_LABEL_0>
-    <PRODUCT>Little Dutch Plyšová ovečka 25 cm Farma</PRODUCT>
     <DELIVERY>
         <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
         <DELIVERY_PRICE>0,00</DELIVERY_PRICE>

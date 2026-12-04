@@ -1,8 +1,8 @@
 {
- "den": "2026-12-03",
+ "den": "2026-12-04",
  "kategoria": {
-  "Cibuloviny a hlízy": 1041,
-  "Prostokořenné sazenice květin a trvalek": 193,
+  "Cibuloviny a hlízy": 1039,
+  "Prostokořenné sazenice květin a trvalek": 206,
   "Růže": 155,
   "Sazenice jahodníku": 122,
   "Trvalky": 28
@@ -11,18 +11,18 @@
  "opravy": {
   "gtin_odstraneny": 9,
   "popis_z_parametrov": 0,
-  "znacka_doplnena": 1483
+  "znacka_doplnena": 1494
  },
  "platforma": "openai",
- "pribudlo": 0,
+ "pribudlo": 13,
  "sklad": {
-  "in_stock": 1539,
-  "out_of_stock": 86
+  "in_stock": 1550,
+  "out_of_stock": 88
  },
  "stiahnute_bez_dat": 0,
  "stiahnute_bez_dat_id": [],
- "stiahnute_out_of_stock": 86,
- "ubudlo": 0,
+ "stiahnute_out_of_stock": 88,
+ "ubudlo": 2,
  "v_kanali_id": [
   "1010",
   "1034",
@@ -261,8 +261,10 @@
   "27020/10/",
   "27020/14-",
   "27023",
+  "27266",
   "27290",
   "27311",
+  "27314",
   "27410/TUL",
   "27410/TUL2",
   "27410/TUL4",
@@ -1387,6 +1389,7 @@
   "81092",
   "81098",
   "81105",
+  "81160",
   "81162",
   "81163",
   "81164",
@@ -1398,6 +1401,13 @@
   "81170",
   "81171",
   "81172",
+  "81173",
+  "81174",
+  "81175",
+  "81176",
+  "81177",
+  "81179",
+  "81180",
   "81181",
   "81183",
   "81184",
@@ -1405,6 +1415,9 @@
   "81187",
   "81188",
   "81190",
+  "81191",
+  "81192",
+  "81193",
   "81214",
   "81218",
   "81220",
@@ -1650,11 +1663,10 @@
   "9991",
   "9992"
  ],
- "vypadky_zdroja": 1,
  "vyradene": {
   "letničky nie sú trvalky": 12,
   "mimo vybraných kategórií": 2193,
-  "nie je skladom": 698,
+  "nie je skladom": 701,
   "príslušenstvo (náradie, hnojivá, kvetináče), nie rastliny": 8
  },
  "vyradene_id": {
@@ -1815,6 +1827,7 @@
    "13824/10/",
    "78902",
    "14190-14",
+   "78908",
    "16187/10/",
    "16187/12-",
    "78-941",
@@ -1935,6 +1948,7 @@
    "78-3519",
    "78-3521",
    "80638",
+   "80640",
    "80646",
    "78-3522",
    "78-3523",
@@ -2063,6 +2077,7 @@
    "27248/9 C",
    "81155",
    "81164",
+   "81178",
    "78-3583",
    "27410/TUL3",
    "27410/TUL5",
@@ -2383,10 +2398,10 @@
    "80520"
   ]
  },
- "vystup_ponuk": 1539,
- "zdroj_ponuk": 4450,
+ "vystup_ponuk": 1550,
+ "zdroj_ponuk": 4464,
  "znacky": {
-  "Jahodárna Brozany": 1483,
+  "Jahodárna Brozany": 1494,
   "Kordes Roses": 55,
   "SEMO": 1
  }

@@ -1,6 +1,6 @@
 {
  "bez_popisu": [],
- "den": "2026-12-03",
+ "den": "2026-12-04",
  "kategoria": {
   "Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil": 439,
   "Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Nažehlovací záplaty": 18,
@@ -13,15 +13,14 @@
   "html_v_nazve": 0,
   "html_v_popise": 0,
   "kod_v_nazve": 6,
-  "nazov_rucne": 17,
+  "nazov_rucne": 16,
   "param_doplneny": 969,
-  "param_premenovany": 1291,
-  "param_vyhodeny": 552,
+  "param_premenovany": 1293,
+  "param_vyhodeny": 553,
   "pole_vymazane": 808,
   "popis_doplneny": 0
  },
  "platforma": "zbozi",
- "vypadky_zdroja": 1,
  "vyradene": {
   "doplatok dopravy, nie produkt": 1,
   "látky na objednávku (DELIVERY_DATE -1, všeobecný názov; Marek 12. 11.)": 378,
