@@ -68,9 +68,9 @@
  },
  "platforma": "google",
  "sklad": {
-  "in stock": 1000,
+  "in stock": 999,
   "out of stock": 129,
-  "preorder": 196
+  "preorder": 197
  },
  "stitky": {
   "custom_label_1": {
@@ -83,9 +83,9 @@
    "top": 50
   },
   "custom_label_3": {
-   "na_objednavku": 196,
+   "na_objednavku": 197,
    "nedostupne": 129,
-   "skladem": 1000
+   "skladem": 999
   },
   "custom_label_4": {
    "cudzia_znacka": 169,
