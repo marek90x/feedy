@@ -1,0 +1,57 @@
+{
+ "den": "2026-12-05",
+ "kategoria": {
+  "(bez kategórie)": 586
+ },
+ "klient": "detskelatky",
+ "opravy": {
+  "gtin_odstraneny": 0,
+  "nazov_prefix": 4,
+  "nazov_z_feedu": 0,
+  "preorder_bez_datumu": 0,
+  "preorder_datum_doplneny": 17,
+  "skupina_zrusena": 580,
+  "znacka_doplnena": 583
+ },
+ "platforma": "google",
+ "sklad": {
+  "in stock": 516,
+  "out of stock": 53,
+  "preorder": 17
+ },
+ "stitky": {},
+ "vyradene": {
+  "doplatok dopravy za 0,01 Kč, nie produkt (ako vo feede Zboží)": 1
+ },
+ "vyradene_id": {
+  "doplatok dopravy za 0,01 Kč, nie produkt (ako vo feede Zboží)": [
+   "17815"
+  ],
+  "preorder bez dátumu → +21 dní": [
+   "P01218",
+   "P00832",
+   "P00679",
+   "P00482",
+   "P01242",
+   "P01261",
+   "17944",
+   "17946",
+   "17957",
+   "17958",
+   "17959",
+   "17960",
+   "17963",
+   "17965",
+   "17966",
+   "17968",
+   "P01298"
+  ]
+ },
+ "vystup_ponuk": 586,
+ "zdroj_ponuk": 587,
+ "znacky": {
+  "Dětské látky": 583,
+  "LUMANO GROUP": 2,
+  "Textiel B.V.": 1
+ }
+}
