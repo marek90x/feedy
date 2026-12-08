@@ -2290,8 +2290,8 @@
  ],
  "vyradene": {
   "letničky nie sú trvalky": 6,
-  "mimo vybraných kategórií": 1922,
-  "nie je skladom": 515,
+  "mimo vybraných kategórií": 1938,
+  "nie je skladom": 521,
   "príslušenstvo (náradie, hnojivá, kvetináče), nie rastliny": 21,
   "príslušenstvo zaradené medzi rastlinami": 2
  },
@@ -2819,7 +2819,13 @@
    "30254",
    "30257",
    "81562",
-   "81565"
+   "81565",
+   "30967",
+   "30970",
+   "30973",
+   "31000",
+   "31003",
+   "31006"
   ],
   "príslušenstvo (náradie, hnojivá, kvetináče), nie rastliny": [
    "12960",
@@ -2850,7 +2856,7 @@
   ]
  },
  "vystup_ponuk": 1513,
- "zdroj_ponuk": 3979,
+ "zdroj_ponuk": 4001,
  "znacky": {
   "Jahodárna Brozany": 1393,
   "Kordes Roses": 119,

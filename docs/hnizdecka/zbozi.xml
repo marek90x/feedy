@@ -10017,38 +10017,6 @@ Chemicky nečistit a nebělit</DESCRIPTION>
     <VISIBILITY>1</VISIBILITY>
 </SHOPITEM>
 <SHOPITEM>
-    <PRODUCTNAME>LITTLE DUTCH KOČÁREK PRO PANENKY KVĚTINY A MOTÝLI</PRODUCTNAME>
-    <DESCRIPTION>Little Dutch Kočárek pro panenky Květiny a motýli
-Dřevěný golfový kočárek pro panenky, ale i pro plyšáky a další hračky je oblíbenou a vděčnou hračkou pro malé holčičky i kluky.
-Kočárek je díky kvalitní dřevěné konstrukci velmi stabilní. Kolečka mají po obvodu gumové kroužky, které zabrání poškrábání podlahy a umožňují nehlučnou jízdu.
-Rozměry: 44 x 31,5 x 51 cm
-Vhodné pro děti od 3 let.</DESCRIPTION>
-    <URL>https://www.hnizdeckaodbarunky.cz/little-dutch-kocarek-pro-panenky-kvetiny-a-motyli/</URL>
-    <PRICE_VAT>1140,00</PRICE_VAT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <SHOP_DEPOTS>211000</SHOP_DEPOTS>
-    <ITEM_ID>2346</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/big/2380-5_7064ld-2-uncompressed.png?ff=1&amp;x=1024&amp;y=1365&amp;q=85&amp;ts=66fd657a&amp;sg=b18c963d</IMGURL>
-    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/big/2380_7064ld-6-uncompressed.png?ff=1&amp;x=1024&amp;y=1365&amp;q=85&amp;ts=66fd657a&amp;sg=b18c963d</IMGURL_ALTERNATIVE>
-    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/big/2380-1_7064ld-4-uncompressed.png?ff=1&amp;x=1024&amp;y=1365&amp;q=85&amp;ts=66fd657a&amp;sg=b18c963d</IMGURL_ALTERNATIVE>
-    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/big/2380-2_7064ld-5-uncompressed.png?ff=1&amp;x=1024&amp;y=1365&amp;q=85&amp;ts=66fd657a&amp;sg=b18c963d</IMGURL_ALTERNATIVE>
-    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/big/2380-3_7064ld-3-uncompressed.png?ff=1&amp;x=1024&amp;y=1365&amp;q=85&amp;ts=66fd657a&amp;sg=b18c963d</IMGURL_ALTERNATIVE>
-    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/big/2380-4_7064ld-uncompressed.png?ff=1&amp;x=1024&amp;y=1365&amp;q=85&amp;ts=66fd657a&amp;sg=b18c963d</IMGURL_ALTERNATIVE>
-    <ITEMGROUP_ID>2380</ITEMGROUP_ID>
-    <MANUFACTURER>Little Dutch</MANUFACTURER><CATEGORYTEXT>Dětské zboží | Hračky | Panenky a doplňky | Kočárky pro panenky</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Hračky a doplňky | Little Dutch</CUSTOM_LABEL_0>
-    <PRODUCT>LITTLE DUTCH KOČÁREK PRO PANENKY KVĚTINY A MOTÝLI</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>150,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
-<SHOPITEM>
     <PRODUCTNAME>Muchláček s obličejem - vlastní design</PRODUCTNAME>
     <DESCRIPTION>Vytvořte svému miminku originálního muchláčka přesně podle Vašich představ. 🤎 Vyberte si oblíbené látky a barvy tak, aby muchláček krásně ladil s ostatními kousky výbavičky.
 Muchláček s roztomilým obličejem se může stát oblíbeným společníkem Vašeho miminka při usínání, odpočinku i na cestách. Je příjemný na dotek, krásně se vejde do malých ručiček a snadno ho vezmete s sebou do kočárku, autosedačky nebo třeba na návštěvu.
@@ -36997,52 +36965,6 @@ Ideální pro novorozence a malé děti</DESCRIPTION>
     <CATEGORYTEXT>Oblečení a móda | Dětská móda | Kojenecké oblečení | Kojenecká trička a košile</CATEGORYTEXT>
     <CUSTOM_LABEL_0>Pro maminky &amp; oblečení | Dětské kabátky</CUSTOM_LABEL_0>
     <PRODUCT>Pinokio Kabátek pro miminko zavinovací -  zelený Velikost: 50</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>150,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-    <PARAM>
-        <PARAM_NAME>Velikost</PARAM_NAME>
-        <VAL>50</VAL>
-    </PARAM>
-</SHOPITEM>
-<SHOPITEM>
-    <PRODUCTNAME>Pinokio Kabátek pro miminko zavinovací -  žebrovaný bílý Velikost: 50</PRODUCTNAME>
-    <DESCRIPTION>Zavinovací kabátek pro miminko – žebrovaný, jemný a pohodlný
-Dopřejte svému miminku maximální pohodlí a teplo s naším zavinovacím kabátkem z jemné žebrované bavlny. Díky praktickému zavinovacímu střihu se kabátek snadno obléká a dokonale padne i nejmenším dětem, aniž by omezoval pohyb.
-Vyrobený z prodyšné a měkké bavlny, je šetrný k citlivé pokožce miminka, hypoalergenní a ideální pro každodenní nošení. Žebrovaná textura dodává kabátku stylový vzhled a zajišťuje dlouhodobou odolnost materiálu.
-Perfektní volba pro novorozence a miminka, vhodný jako první kabátek do porodnice, do kočárku nebo na domácí nošení. Dopřejte svému dítěti pohodlí, teplo a bezpečí od prvních dnů.
-Složení : 100%bavlna
-Perte na šetrný program na 30 stupňů, nesušit v sušičce
-Klíčové vlastnosti:
-Zavinovací střih – snadné oblékání a pohodlné nošení
-Žebrovaná bavlna – měkká, prodyšná a odolná
-Šetrné k citlivé pokožce – hypoalergenní materiál
-Ideální pro novorozence a malé děti</DESCRIPTION>
-    <URL>https://www.hnizdeckaodbarunky.cz/kabatek-pro-miminko-zavinovaci-zebrovany-bily/?variantId=6380</URL>
-    <PRICE_VAT>290,00</PRICE_VAT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <SHOP_DEPOTS>211000</SHOP_DEPOTS>
-    <ITEM_ID>5222_50</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/5222_kabatek-pro-miminko-bily.png?69b2d272</IMGURL>
-    <ITEMGROUP_ID>5222</ITEMGROUP_ID>
-    <MANUFACTURER>Pinokio</MANUFACTURER>
-    <CATEGORYTEXT>Oblečení a móda | Dětská móda | Kojenecké oblečení | Kojenecká trička a košile</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Pro maminky &amp; oblečení | Dětské kabátky</CUSTOM_LABEL_0>
-    <PRODUCT>Pinokio Kabátek pro miminko zavinovací -  žebrovaný bílý Velikost: 50</PRODUCT>
     <DELIVERY>
         <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
         <DELIVERY_PRICE>0,00</DELIVERY_PRICE>

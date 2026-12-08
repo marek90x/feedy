@@ -22,7 +22,6 @@
   "Dětské zboží | Hračky | Kreativní a výukové hračky | Dětská počítadla": 1,
   "Dětské zboží | Hračky | Kreativní a výukové hračky | Vkládačky": 1,
   "Dětské zboží | Hračky | Panenky a doplňky | Domečky pro panenky": 1,
-  "Dětské zboží | Hračky | Panenky a doplňky | Kočárky pro panenky": 1,
   "Dětské zboží | Hračky | Plyšáci": 32,
   "Dětské zboží | Kojenecké potřeby | Hnízdečka pro miminka": 66,
   "Dětské zboží | Kojenecké potřeby | Hračky pro kojence | Hrací deky": 6,
@@ -55,7 +54,7 @@
   "Kultura a zábava | Volný čas | Výtvarné potřeby | Výtvarné sady": 1,
   "Oblečení a móda | Dětská móda | Dívčí oblečení | Dívčí spodní a noční prádlo | Dívčí noční košile": 2,
   "Oblečení a móda | Dětská móda | Kojenecké oblečení | Capáčky": 33,
-  "Oblečení a móda | Dětská móda | Kojenecké oblečení | Kojenecká trička a košile": 5,
+  "Oblečení a móda | Dětská móda | Kojenecké oblečení | Kojenecká trička a košile": 4,
   "Oblečení a móda | Dětská móda | Kojenecké oblečení | Kojenecké body, dupačky, overaly | Dupačky": 5,
   "Oblečení a móda | Dětská móda | Kojenecké oblečení | Kojenecké body, dupačky, overaly | Kojenecké body": 35,
   "Oblečení a móda | Dětská móda | Kojenecké oblečení | Kojenecké body, dupačky, overaly | Kojenecké overaly": 13,
@@ -70,7 +69,7 @@
  },
  "klient": "hnizdecka",
  "opravy": {
-  "doplnene_MANUFACTURER": 1179,
+  "doplnene_MANUFACTURER": 1178,
   "ean_odstraneny": 0,
   "html_v_nazve": 0,
   "html_v_popise": 0,
@@ -92,6 +91,6 @@
    "5465"
   ]
  },
- "vystup_ponuk": 1202,
- "zdroj_ponuk": 1208
+ "vystup_ponuk": 1200,
+ "zdroj_ponuk": 1206
 }
