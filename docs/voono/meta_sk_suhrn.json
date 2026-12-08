@@ -27,6 +27,11 @@
   "sklad_z_webu": 2
  },
  "platforma": "meta",
+ "poplach": {
+  "dovod": "beh #63: zdroj má 123/125 ponúk, minimum bolo 150 (webár upratal zdroj); zapísané ručne pri nasadení upozornenia",
+  "od": "2026-12-08 02:16 UTC",
+  "posledny": "2026-12-08 02:16 UTC"
+ },
  "stitky": {
   "custom_label_0": {
    "akcia": 8,
