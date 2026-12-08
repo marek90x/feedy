@@ -3553,7 +3553,7 @@ Uvnitř - bavlněná vafle
 Na produktu může být ve výsledku motiv jinak, záleží, jak vyjde látka a vzor.</DESCRIPTION>
     <URL>https://www.hnizdeckaodbarunky.cz/obal-na-ockovaci-prukaz-eukalypt-2/</URL>
     <PRICE_VAT>250,00</PRICE_VAT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
+    <DELIVERY_DATE>21</DELIVERY_DATE>
     <SHOP_DEPOTS>211000</SHOP_DEPOTS>
     <ITEM_ID>698</ITEM_ID>
     <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/849_obal-na-ockovaci-prukaz.png?66fd657a</IMGURL>
@@ -47501,51 +47501,6 @@ Nepadací deka do vajíčka v krásné kombinaci pudrové minky a černých srd�
     <VISIBILITY>1</VISIBILITY>
 <PARAM><PARAM_NAME>do kočárku</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
-    <PRODUCTNAME>Nepromokavá nepadací deka do vajíčka se zipem - medvídci s balonky</PRODUCTNAME>
-    <DESCRIPTION> 
-
-
-
-
-
-
-Nepadací deka do vajíčka – světle šedá hladká minky s medvídky s balónky
-Dopřejte svému miminku pohodlí a příjemné teplo při každé cestě autem i během procházek. ♥ Naše nepadací deka do vajíčka v nádherné kombinaci hebké světle šedé hladké minky a roztomilého vzoru medvídků s balónky je praktickým pomocníkem, který si zamilujete nejen Vy, ale i Vaše miminko.
-Díky chytrému uchycení pomocí pružné gumy za autosedačku zůstává deka na svém místě, nesjíždí ani nepadá. Už žádné neustálé upravování deky během procházek nebo při přenášení vajíčka!
-Praktická deka, která drží tam, kde má ♥
-Znáte to – miminko pohodlně uložíte do autosedačky, přikryjete dekou, ale při prvním pohybu nebo přenášení vajíčka deka sklouzne.
-S naší nepadací dekou už tohle řešit nemusíte!
-Díky pružné gumě, kterou jednoduše přetáhnete za autosedačku, zůstává deka na svém místě.
-Nepadací deka do vajíčka v něžné kombinaci světle šedé minky a medvídků s balónky. ♥ Díky pružné gumě krásně drží na svém</DESCRIPTION>
-    <URL>https://www.hnizdeckaodbarunky.cz/nepromokava-nepadaci-deka-do-vajicka-se-zipem-medvidci-s-balonky/</URL>
-    <PRICE_VAT>1490,00</PRICE_VAT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <SHOP_DEPOTS>211000</SHOP_DEPOTS>
-    <ITEM_ID>5792</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/5822_nepadaci-deka-medvidci-s-balonky.png?6af5b28a</IMGURL>
-    <ITEMGROUP_ID>5822</ITEMGROUP_ID>
-    <MANUFACTURER>Hnízdečka od Barunky</MANUFACTURER><CATEGORYTEXT>Dětské zboží | Dětské deky</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Do kočárku a na cesty | Nepadací deky do vajíčka</CUSTOM_LABEL_0>
-    <PRODUCT>Nepromokavá nepadací deka do vajíčka se zipem - medvídci s balonky</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>150,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>do kočárku</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
     <PRODUCTNAME>Nepromokavá nepadací deka do vajíčka se zipem - světle šedá s eukalyptem</PRODUCTNAME>
     <DESCRIPTION>Nepadací deka do vajíčka – světle šedá hladká minky s nepromokavým eukalyptem
 Dopřejte svému miminku pohodlí a příjemné teplo při každé cestě autem i během procházek. ♥ Naše nepadací deka do vajíčka v nádherné kombinaci hebké světle šedé hladké minky a nepromokavé látky s jemným vzorem eukalyptu je praktickým pomocníkem, který si zamilujete nejen Vy, ale i Vaše miminko.
@@ -48102,4 +48057,189 @@ Miminko</DESCRIPTION>
     </DELIVERY>
     <VISIBILITY>1</VISIBILITY>
 <PARAM><PARAM_NAME>beránková</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>do kočárku</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<SHOPITEM>
+    <PRODUCTNAME>Nepadací deka do vajíčka - vyšívané buklé hnědé kytičky a skořicový velvet</PRODUCTNAME>
+    <DESCRIPTION>Nepadací deka do vajíčka s uchycením na autosedačku
+Nepadací deka do vajíčka je praktickým doplňkem pro každodenní cestování s miminkem. Díky chytrému uchycení pomocí pružné gumy za autosedačku zůstává deka vždy na svém místě, nesjíždí ani nepadá a poskytuje miminku příjemné teplo během jízdy autem i procházek.
+Deka je ušita z kvalitních a jemných materiálů, které jsou šetrné k citlivé dětské pokožce. Všechny použité látky mají certifikaci pro děti do 3 let, takže splňují přísné požadavky na zdravotní nezávadnost a jsou bezpečné i pro ty nejmenší.
+Kombinace pleteniny s beránkem zajišťuje optimální tepelný komfort během jara, podzimu i chladnějších dnů. Díky univerzálnímu uchycení je nepadací deka vhodná do většiny autosedaček typu vajíčko (skupina 0+). Snadno se nasazuje i sundává a nijak neomezuje používání bezpečnostních pásů.
+Každou nepadací deku šijeme s důrazem na kvalitu, precizní zpracování a dlouhou životnost. Vybrat si můžete z mnoha barev a vzorů, které snadno sladíte s</DESCRIPTION>
+    <URL>https://www.hnizdeckaodbarunky.cz/nepadaci-deka-do-vajicka-vysivane-bukle-hnede-kyticky-a-skoricovy-velvet/</URL>
+    <PRICE_VAT>1490,00</PRICE_VAT>
+    <DELIVERY_DATE>3</DELIVERY_DATE>
+    <SHOP_DEPOTS>211000</SHOP_DEPOTS>
+    <ITEM_ID>5796</ITEM_ID>
+    <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/big/5834_nepadaci-deka-na-vajicko-skoricova.png?ff=1&amp;x=1024&amp;y=1365&amp;q=85&amp;ts=6b16b822&amp;sg=b18c963d</IMGURL>
+    <ITEMGROUP_ID>5834</ITEMGROUP_ID>
+    <MANUFACTURER>Hnízdečka od Barunky</MANUFACTURER><CATEGORYTEXT>Dětské zboží | Dětské deky</CATEGORYTEXT>
+    <CUSTOM_LABEL_0>Do kočárku a na cesty | Nepadací deky do vajíčka</CUSTOM_LABEL_0>
+    <PRODUCT>Nepadací deka do vajíčka - vyšívané buklé hnědé kytičky a skořicový velvet</PRODUCT>
+    <DELIVERY>
+        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS</DELIVERY_ID>
+        <DELIVERY_PRICE>150,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <VISIBILITY>1</VISIBILITY>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>hnědá</VAL></PARAM><PARAM><PARAM_NAME>do kočárku</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<SHOPITEM>
+    <PRODUCTNAME>Nepadací deka do vajíčka - vyšívané fialové kytičky a karamelový velvet</PRODUCTNAME>
+    <DESCRIPTION>Nepadací deka do vajíčka s uchycením na autosedačku
+Nepadací deka do vajíčka je praktickým doplňkem pro každodenní cestování s miminkem. Díky chytrému uchycení pomocí pružné gumy za autosedačku zůstává deka vždy na svém místě, nesjíždí ani nepadá a poskytuje miminku příjemné teplo během jízdy autem i procházek.
+Deka je ušita z kvalitních a jemných materiálů, které jsou šetrné k citlivé dětské pokožce. Všechny použité látky mají certifikaci pro děti do 3 let, takže splňují přísné požadavky na zdravotní nezávadnost a jsou bezpečné i pro ty nejmenší.
+Kombinace pleteniny s beránkem zajišťuje optimální tepelný komfort během jara, podzimu i chladnějších dnů. Díky univerzálnímu uchycení je nepadací deka vhodná do většiny autosedaček typu vajíčko (skupina 0+). Snadno se nasazuje i sundává a nijak neomezuje používání bezpečnostních pásů.
+Každou nepadací deku šijeme s důrazem na kvalitu, precizní zpracování a dlouhou životnost. Vybrat si můžete z mnoha barev a vzorů, které snadno sladíte s</DESCRIPTION>
+    <URL>https://www.hnizdeckaodbarunky.cz/nepadaci-deka-do-vajicka-vysivane-fialove-kyticky-a-karamelovy-velvet/</URL>
+    <PRICE_VAT>1490,00</PRICE_VAT>
+    <DELIVERY_DATE>3</DELIVERY_DATE>
+    <SHOP_DEPOTS>211000</SHOP_DEPOTS>
+    <ITEM_ID>5797</ITEM_ID>
+    <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/big/5837_nepadaci-deka-na-vajicko-drobne-fialove-kyticky.png?ff=1&amp;x=1024&amp;y=1365&amp;q=85&amp;ts=6b16b862&amp;sg=b18c963d</IMGURL>
+    <ITEMGROUP_ID>5837</ITEMGROUP_ID>
+    <MANUFACTURER>Hnízdečka od Barunky</MANUFACTURER><CATEGORYTEXT>Dětské zboží | Dětské deky</CATEGORYTEXT>
+    <CUSTOM_LABEL_0>Do kočárku a na cesty | Nepadací deky do vajíčka</CUSTOM_LABEL_0>
+    <PRODUCT>Nepadací deka do vajíčka - vyšívané fialové kytičky a karamelový velvet</PRODUCT>
+    <DELIVERY>
+        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS</DELIVERY_ID>
+        <DELIVERY_PRICE>150,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <VISIBILITY>1</VISIBILITY>
+<PARAM><PARAM_NAME>do kočárku</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<SHOPITEM>
+    <PRODUCTNAME>Nepadací deka do vajíčka - buklé s medvídky a béžový velvet</PRODUCTNAME>
+    <DESCRIPTION>Nepadací deka do vajíčka s uchycením na autosedačku
+Nepadací deka do vajíčka je praktickým doplňkem pro každodenní cestování s miminkem. Díky chytrému uchycení pomocí pružné gumy za autosedačku zůstává deka vždy na svém místě, nesjíždí ani nepadá a poskytuje miminku příjemné teplo během jízdy autem i procházek.
+Deka je ušita z kvalitních a jemných materiálů, které jsou šetrné k citlivé dětské pokožce. Všechny použité látky mají certifikaci pro děti do 3 let, takže splňují přísné požadavky na zdravotní nezávadnost a jsou bezpečné i pro ty nejmenší.
+Kombinace pleteniny s beránkem zajišťuje optimální tepelný komfort během jara, podzimu i chladnějších dnů. Díky univerzálnímu uchycení je nepadací deka vhodná do většiny autosedaček typu vajíčko (skupina 0+). Snadno se nasazuje i sundává a nijak neomezuje používání bezpečnostních pásů.
+Každou nepadací deku šijeme s důrazem na kvalitu, precizní zpracování a dlouhou životnost. Vybrat si můžete z mnoha barev a vzorů, které snadno sladíte s</DESCRIPTION>
+    <URL>https://www.hnizdeckaodbarunky.cz/nepadaci-deka-do-vajicka-bukle-s-medvidky-a-bezovy-velvet/</URL>
+    <PRICE_VAT>1490,00</PRICE_VAT>
+    <DELIVERY_DATE>3</DELIVERY_DATE>
+    <SHOP_DEPOTS>211000</SHOP_DEPOTS>
+    <ITEM_ID>5798</ITEM_ID>
+    <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/big/5840_nepadaci-deka-na-vajicko-bukle-medvidci.png?ff=1&amp;x=1024&amp;y=1365&amp;q=85&amp;ts=6b16b894&amp;sg=b18c963d</IMGURL>
+    <ITEMGROUP_ID>5840</ITEMGROUP_ID>
+    <MANUFACTURER>Hnízdečka od Barunky</MANUFACTURER><CATEGORYTEXT>Dětské zboží | Dětské deky</CATEGORYTEXT>
+    <CUSTOM_LABEL_0>Do kočárku a na cesty | Nepadací deky do vajíčka</CUSTOM_LABEL_0>
+    <PRODUCT>Nepadací deka do vajíčka - buklé s medvídky a béžový velvet</PRODUCT>
+    <DELIVERY>
+        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS</DELIVERY_ID>
+        <DELIVERY_PRICE>150,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <VISIBILITY>1</VISIBILITY>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>do kočárku</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<SHOPITEM>
+    <PRODUCTNAME>Nepadací deka do vajíčka - buklé s vyšivanými kytičkami a tmavý starorůžový velvet</PRODUCTNAME>
+    <DESCRIPTION>Nepadací deka do vajíčka s uchycením na autosedačku
+Nepadací deka do vajíčka je praktickým doplňkem pro každodenní cestování s miminkem. Díky chytrému uchycení pomocí pružné gumy za autosedačku zůstává deka vždy na svém místě, nesjíždí ani nepadá a poskytuje miminku příjemné teplo během jízdy autem i procházek.
+Deka je ušita z kvalitních a jemných materiálů, které jsou šetrné k citlivé dětské pokožce. Všechny použité látky mají certifikaci pro děti do 3 let, takže splňují přísné požadavky na zdravotní nezávadnost a jsou bezpečné i pro ty nejmenší.
+Kombinace pleteniny s beránkem zajišťuje optimální tepelný komfort během jara, podzimu i chladnějších dnů. Díky univerzálnímu uchycení je nepadací deka vhodná do většiny autosedaček typu vajíčko (skupina 0+). Snadno se nasazuje i sundává a nijak neomezuje používání bezpečnostních pásů.
+Každou nepadací deku šijeme s důrazem na kvalitu, precizní zpracování a dlouhou životnost. Vybrat si můžete z mnoha barev a vzorů, které snadno sladíte s</DESCRIPTION>
+    <URL>https://www.hnizdeckaodbarunky.cz/nepadaci-deka-do-vajicka-bukle-s-vysivanymi-kytickami-a-tmavy-staroruzovy-velvet/</URL>
+    <PRICE_VAT>1490,00</PRICE_VAT>
+    <DELIVERY_DATE>3</DELIVERY_DATE>
+    <SHOP_DEPOTS>211000</SHOP_DEPOTS>
+    <ITEM_ID>5799</ITEM_ID>
+    <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/big/5843_nepadaci-deka-na-vajicko-vysivane-ruzove-kyticky.png?ff=1&amp;x=1024&amp;y=1365&amp;q=85&amp;ts=6b16b8b7&amp;sg=b18c963d</IMGURL>
+    <ITEMGROUP_ID>5843</ITEMGROUP_ID>
+    <MANUFACTURER>Hnízdečka od Barunky</MANUFACTURER><CATEGORYTEXT>Dětské zboží | Dětské deky</CATEGORYTEXT>
+    <CUSTOM_LABEL_0>Do kočárku a na cesty | Nepadací deky do vajíčka</CUSTOM_LABEL_0>
+    <PRODUCT>Nepadací deka do vajíčka - buklé s vyšivanými kytičkami a tmavý starorůžový velvet</PRODUCT>
+    <DELIVERY>
+        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS</DELIVERY_ID>
+        <DELIVERY_PRICE>150,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <VISIBILITY>1</VISIBILITY>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>do kočárku</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<SHOPITEM>
+    <PRODUCTNAME>Ochranný obal na hnízdečko</PRODUCTNAME>
+    <DESCRIPTION>Ochranný a cestovní obal na hnízdečko
+Dopřejte svému hnízdečku krásné a praktické balení, které využijete nejen při jeho pořízení, ale i během každodenního života s miminkem.
+Speciálně pro naše hnízdečka jsme nechali vyrobit ochranné obaly s logem Hnízdečka od Barunky. Obal je vyrobený z kombinace netkané textilie a průhledného PVC, opatřený zipem a praktickými uchy pro snadné přenášení.
+Skvěle se hodí na cestování, návštěvy u prarodičů, dovolenou nebo k uschování hnízdečka v době, kdy jej právě nepoužíváte. Zároveň poslouží jako elegantní dárkové balení, pokud chcete hnízdečkem potěšit nastávající maminku.
+Výhody obalu:
+Chrání hnízdečko před prachem a běžným znečištěním.
+Usnadňuje přenášení a cestování.
+Ideální pro dlouhodobé uskladnění.
+Elegantní dárkové balení.
+Praktické zapínání na zip.
+Opakovaně využitelný.
+Originální design s logem naší značky.
+Rozměry: 90 × 48 × 13 cm
+Materiál: netkaná textilie a PVC
+Barva: bílá s hnědým</DESCRIPTION>
+    <URL>https://www.hnizdeckaodbarunky.cz/ochranny-obal-na-hnizdecko/</URL>
+    <PRICE_VAT>139,00</PRICE_VAT>
+    <DELIVERY_DATE>3</DELIVERY_DATE>
+    <SHOP_DEPOTS>211000</SHOP_DEPOTS>
+    <ITEM_ID>5846</ITEM_ID>
+    <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/5846_obal-na-hnizdecko.png?6b16bb13</IMGURL>
+    <ITEMGROUP_ID>5846</ITEMGROUP_ID>
+    <MANUFACTURER>Hnízdečka od Barunky</MANUFACTURER><CATEGORYTEXT>Dětské zboží | Dětské deky</CATEGORYTEXT>
+    <CUSTOM_LABEL_0>Do postýlky a dětského pokojíčku | Hnízdečka pro miminka s vyjímatelnou matrací</CUSTOM_LABEL_0>
+    <PRODUCT>Ochranný obal na hnízdečko</PRODUCT>
+    <DELIVERY>
+        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS</DELIVERY_ID>
+        <DELIVERY_PRICE>150,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <VISIBILITY>1</VISIBILITY>
+</SHOPITEM>
 </SHOP>

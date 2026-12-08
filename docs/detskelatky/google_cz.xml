@@ -838,7 +838,7 @@ S kočárkovinou Labutě a pivoňky vytvoříte doplňky, které spojují něžn
       <g:shipping_weight>1 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
-      <g:availability_date>2026-12-27T20:34:55+00:00</g:availability_date>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>P01217</g:id>
@@ -6837,7 +6837,7 @@ S kočárkovinou Medvídci s balónky vytvoříte praktické doplňky s pohádko
       <g:mobile_link>https://www.detske-latky.cz/medvidci-s-balonky-nepromokavy-polyester-kocarkovina/</g:mobile_link>
       <g:image_link>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/16055_364070d6fd24cb-medvidci-s-balonky-promo.jpg?69011155</g:image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>preorder</g:availability>
       <g:price>310.00 CZK</g:price>
       <g:shipping>
         <g:country>CZ</g:country>
@@ -6847,6 +6847,7 @@ S kočárkovinou Medvídci s balónky vytvoříte praktické doplňky s pohádko
       <g:shipping_weight>1 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>P00972</g:id>
@@ -7899,7 +7900,7 @@ S kočárkovinou Pastelové pivoňky na bílé vytvoříte originální výrobky
       <g:mobile_link>https://www.detske-latky.cz/pastelove-pivonky-na-bile-nepromokavy-polyester-kocarkovina/</g:mobile_link>
       <g:image_link>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/16136_a6319bc4aebac8-pastelove-pivonky-na-bile.jpg?69011156</g:image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>preorder</g:availability>
       <g:price>319.00 CZK</g:price>
       <g:shipping>
         <g:country>CZ</g:country>
@@ -7909,6 +7910,7 @@ S kočárkovinou Pastelové pivoňky na bílé vytvoříte originální výrobky
       <g:shipping_weight>1 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>P00859</g:id>
@@ -9238,7 +9240,7 @@ Chemicky nečistit.
       <g:shipping_weight>1 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
-      <g:availability_date>2026-12-27T20:34:55+00:00</g:availability_date>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>P00774</g:id>
@@ -11376,7 +11378,7 @@ Hladký sametový velvet ve světle béžové barvě je skvělou volbou pro vše
       <g:shipping_weight>1 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
-      <g:availability_date>2026-12-27T20:34:55+00:00</g:availability_date>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>P00678</g:id>
@@ -13693,7 +13695,7 @@ Hladký sametový velvet v karamelové barvě je skvělou volbou, pokud hledáte
       <g:shipping_weight>1 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
-      <g:availability_date>2026-12-27T20:34:55+00:00</g:availability_date>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>P00481</g:id>
@@ -15309,7 +15311,7 @@ Vhodná pro miminka a alergiky</description>
       <g:mobile_link>https://www.detske-latky.cz/premiova-bavlna-bila/</g:mobile_link>
       <g:image_link>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/16964_premiova-bavlna-bila.jpg?6901115d</g:image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>209.00 CZK</g:price>
       <g:shipping>
         <g:country>CZ</g:country>
@@ -18149,7 +18151,7 @@ kočárkovina (nepromokavý polyester)</description>
       <g:shipping_weight>1 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
-      <g:availability_date>2026-12-27T20:34:55+00:00</g:availability_date>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>P01243</g:id>
@@ -18251,7 +18253,7 @@ nečistit chemicky</description>
       <g:mobile_link>https://www.detske-latky.cz/premiova-bavlna-svetla-bezova/</g:mobile_link>
       <g:image_link>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/17732_svetla-bezova-premiova-bavlna.png?69109160</g:image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>preorder</g:availability>
       <g:price>229.00 CZK</g:price>
       <g:shipping>
         <g:country>CZ</g:country>
@@ -18261,6 +18263,7 @@ nečistit chemicky</description>
       <g:shipping_weight>1 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>P01246</g:id>
@@ -18322,7 +18325,7 @@ Vhodný na: oblečení, deky, fusaky, zavinovačky, vesty, župany, doplňky do 
       <g:mobile_link>https://www.detske-latky.cz/beranek-sherpa-bezova/</g:mobile_link>
       <g:image_link>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/17738_beranek-bezovy--1.png?69136aca</g:image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:price>229.00 CZK</g:price>
       <g:identifier_exists>FALSE</g:identifier_exists>
       <g:shipping>
@@ -18933,7 +18936,7 @@ Starorůžový prošívaný mušelín s vatelínem – Kosočtverce je skvělou 
       <g:shipping_weight>1 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
-      <g:availability_date>2026-12-27T20:34:55+00:00</g:availability_date>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>P01262</g:id>
@@ -20576,7 +20579,7 @@ Vyberte si kvalitní nažehlovačku na textil a vytvořte si originální obleč
       <g:shipping_weight>0.5 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
-      <g:availability_date>2026-12-27T20:34:55+00:00</g:availability_date>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>17945</g:id>
@@ -20637,7 +20640,7 @@ Vyberte si kvalitní nažehlovačku na textil a vytvořte si originální obleč
       <g:shipping_weight>0.5 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
-      <g:availability_date>2026-12-27T20:34:55+00:00</g:availability_date>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>17947</g:id>
@@ -20968,7 +20971,7 @@ Vyberte si kvalitní nažehlovačku na textil a vytvořte si originální obleč
       <g:shipping_weight>0.5 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
-      <g:availability_date>2026-12-27T20:34:55+00:00</g:availability_date>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>17958</g:id>
@@ -20999,7 +21002,7 @@ Vyberte si kvalitní nažehlovačku na textil a vytvořte si originální obleč
       <g:shipping_weight>0.5 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
-      <g:availability_date>2026-12-27T20:34:55+00:00</g:availability_date>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>17959</g:id>
@@ -21030,7 +21033,7 @@ Vyberte si kvalitní nažehlovačku na textil a vytvořte si originální obleč
       <g:shipping_weight>0.5 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
-      <g:availability_date>2026-12-27T20:34:55+00:00</g:availability_date>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>17960</g:id>
@@ -21061,7 +21064,7 @@ Vyberte si kvalitní nažehlovačku na textil a vytvořte si originální obleč
       <g:shipping_weight>0.5 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
-      <g:availability_date>2026-12-27T20:34:55+00:00</g:availability_date>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>17961</g:id>
@@ -21152,7 +21155,7 @@ Vyberte si kvalitní nažehlovačku na textil a vytvořte si originální obleč
       <g:shipping_weight>0.5 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
-      <g:availability_date>2026-12-27T20:34:55+00:00</g:availability_date>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>17964</g:id>
@@ -21213,7 +21216,7 @@ Vyberte si kvalitní nažehlovačku na textil a vytvořte si originální obleč
       <g:shipping_weight>0.5 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
-      <g:availability_date>2026-12-27T20:34:55+00:00</g:availability_date>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>17966</g:id>
@@ -21244,7 +21247,7 @@ Vyberte si kvalitní nažehlovačku na textil a vytvořte si originální obleč
       <g:shipping_weight>0.5 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
-      <g:availability_date>2026-12-27T20:34:55+00:00</g:availability_date>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>17967</g:id>
@@ -21305,7 +21308,7 @@ Vyberte si kvalitní nažehlovačku na textil a vytvořte si originální obleč
       <g:shipping_weight>0.5 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
-      <g:availability_date>2026-12-27T20:34:55+00:00</g:availability_date>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>P01290</g:id>
@@ -22163,7 +22166,7 @@ S kočárkovinou Medvídci s hvězdičkami na béžové ušijete sladěné dopl�
       <g:shipping_weight>1 kg</g:shipping_weight>
       <g:adult>FALSE</g:adult>
       <g:brand>Dětské látky</g:brand>
-      <g:availability_date>2026-12-27T20:34:55+00:00</g:availability_date>
+      <g:availability_date>2026-12-29T02:03:40+00:00</g:availability_date>
     </item>
     <item>
       <g:id>P01299</g:id>
