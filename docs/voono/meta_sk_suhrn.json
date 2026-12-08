@@ -1,6 +1,6 @@
 {
  "bez_popisu": [],
- "den": "2026-12-07",
+ "den": "2026-12-08",
  "kategoria": {
   "Darčekové sady": 7,
   "Farby na vlasy > Bez henny": 3,
@@ -19,19 +19,14 @@
  },
  "klient": "voono",
  "opravy": {
-  "cena_z_webu": 3,
+  "cena_z_webu": 0,
   "gtin_odstraneny": 5,
   "nazov_rozsireny": 73,
-  "obrazky_z_webu": 14,
+  "obrazky_z_webu": 20,
   "popis_z_webu": 0,
-  "sklad_z_webu": 2
+  "sklad_z_webu": 0
  },
  "platforma": "meta",
- "poplach": {
-  "dovod": "beh #63: zdroj má 123/125 ponúk, minimum bolo 150 (webár upratal zdroj); zapísané ručne pri nasadení upozornenia",
-  "od": "2026-12-08 02:16 UTC",
-  "posledny": "2026-12-08 02:16 UTC"
- },
  "stitky": {
   "custom_label_0": {
    "akcia": 8,
@@ -49,17 +44,12 @@
  },
  "vyradene": {
   "1000 g (B2B)": 22,
-  "URL nefunguje": 56,
   "darčekový poukaz": 2,
   "pomôcky (len kozmetika, Marek 6. 11.)": 7,
   "varianty bez obalu (spoločná fotka vrecka bez odtieňa, Marek 6. 11.)": 19,
-  "zľavnená kópia produktu (ZACHRÁŇ PRODUKT)": 3
+  "zľavnená kópia produktu (ZACHRÁŇ PRODUKT)": 1
  },
  "vystup_ponuk": 74,
- "zdroj_ponuk": 183,
- "zmeny_cien": [
-  "2241 Copper - S obalom, 500 g: feed 24.50/24.50, web 25.30/25.30",
-  "2231 Dark Brown - S obalom, 100 g: feed 10.50/10.50, web 12.30/12.30",
-  "2233 Dark Brown - S obalom, 500 g: feed 24.50/24.50, web 25.30/25.30"
- ]
+ "zdroj_ponuk": 125,
+ "zmeny_cien": []
 }

@@ -1,6 +1,6 @@
 {
  "bez_popisu": [],
- "den": "2026-12-07",
+ "den": "2026-12-08",
  "kategoria": {
   "Barvy na vlasy > Bez henny": 3,
   "Barvy na vlasy > Henna": 15,
@@ -19,19 +19,14 @@
  },
  "klient": "voono",
  "opravy": {
-  "cena_z_webu": 2,
+  "cena_z_webu": 0,
   "gtin_odstraneny": 4,
   "nazov_rozsireny": 73,
-  "obrazky_z_webu": 14,
+  "obrazky_z_webu": 13,
   "popis_z_webu": 0,
-  "sklad_z_webu": 1
+  "sklad_z_webu": 0
  },
  "platforma": "meta",
- "poplach": {
-  "dovod": "beh #63: zdroj má 123/125 ponúk, minimum bolo 150 (webár upratal zdroj); zapísané ručne pri nasadení upozornenia",
-  "od": "2026-12-08 02:16 UTC",
-  "posledny": "2026-12-08 02:16 UTC"
- },
  "stitky": {
   "custom_label_0": {
    "akce": 8,
@@ -49,16 +44,11 @@
  },
  "vyradene": {
   "1000 g (B2B)": 22,
-  "URL nefunguje": 65,
   "dárkový poukaz": 2,
-  "kópia produktu": 4,
   "pomôcky (len kozmetika, Marek 6. 11.)": 7,
-  "varianty bez obalu (spoločná fotka vrecka bez odtieňa, Marek 6. 11.)": 20
+  "varianty bez obalu (spoločná fotka vrecka bez odtieňa, Marek 6. 11.)": 18
  },
  "vystup_ponuk": 74,
- "zdroj_ponuk": 194,
- "zmeny_cien": [
-  "3792 Dark Brown - S obalem, 500 g: feed 629.00/629.00, web 649.00/649.00",
-  "3797 Copper - S obalem, 500 g: feed 629.00/629.00, web 649.00/649.00"
- ]
+ "zdroj_ponuk": 123,
+ "zmeny_cien": []
 }

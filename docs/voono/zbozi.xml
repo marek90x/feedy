@@ -1,6 +1,134 @@
 <?xml version='1.0' encoding='utf-8'?>
 <SHOP xmlns="http://www.zbozi.cz/ns/offer/1.0">
   <SHOPITEM>
+    <ITEM_ID>43977</ITEM_ID>
+    <PRODUCT>VOONO Vánoční kazeta – Vitamín C sérum &amp; SPF30 krém</PRODUCT>
+    <PRODUCTNAME>VOONO Vánoční kazeta – Vitamín C sérum &amp; SPF30 krém</PRODUCTNAME>
+    <DESCRIPTION>Dárek, který rozzáří pleť každé ráno. Vánoční kazeta spojuje rozjasňující sérum s vitamínem C a přírodní SPF 30 krém s lehkým krytím – dvoukrokovou ranní rutinu pro zářivou, sjednocenou a chráněnou pleť. V dárkovém balení o 20 % výhodněji než při nákupu zvlášť.</DESCRIPTION>
+    <URL>https://www.voono.cz/e-shop/pletova-pece/vanocni-kazeta-vitamin-c-spf30/</URL>
+    <IMGURL>https://www.voono.cz/app/uploads/2026/10/set-skin-care-vanocni.png</IMGURL>
+    <PRICE_VAT>1214</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Kosmetické sady</CATEGORYTEXT>
+  <PRICE_BEFORE_DISCOUNT>1518</PRICE_BEFORE_DISCOUNT><PRODUCTNO>800021</PRODUCTNO><EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE><FREE_GIFT_TEXT>Maska na vlasy Hair of Gaurí 100 g</FREE_GIFT_TEXT><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>43990</ITEM_ID>
+    <PRODUCT>VOONO Vánoční keratinová kazeta – šampon, kondicionér &amp; sprej</PRODUCT>
+    <PRODUCTNAME>VOONO Vánoční keratinová kazeta – šampon, kondicionér &amp; sprej</PRODUCTNAME>
+    <DESCRIPTION>Dárek pro plnější, hladší a zdravě vypadající vlasy. Vánoční kazeta spojuje šampon pro objem s keratinem , keratinový kondicionér a keratinový sprej – kompletní péči ve třech krocích, od mytí po finální úpravu. V dárkovém balení o 20 % výhodněji než při nákupu zvlášť.</DESCRIPTION>
+    <URL>https://www.voono.cz/e-shop/vlasova-pece/masky/vanocni-keratinova-kazeta/</URL>
+    <IMGURL>https://www.voono.cz/app/uploads/2026/10/keratin-vanocni-set.png</IMGURL>
+    <PRICE_VAT>1643</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Kosmetické sady</CATEGORYTEXT>
+  <PRICE_BEFORE_DISCOUNT>2054</PRICE_BEFORE_DISCOUNT><PRODUCTNO>800022</PRODUCTNO><EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE><FREE_GIFT_TEXT>Maska na vlasy Hair of Gaurí 100 g</FREE_GIFT_TEXT><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>43329</ITEM_ID>
+    <PRODUCT>VOONO Šampon pro objem a výživu vlasů 290ml</PRODUCT>
+    <PRODUCTNAME>VOONO Šampon pro objem a výživu vlasů 290ml</PRODUCTNAME>
+    <DESCRIPTION>Jemný přírodní šampon (290 ml) pro rychle se mastící vlasy a jemné vlasy bez objemu. Důkladně, a přitom šetrně čistí pokožku hlavy i kořínky, takže vlasy zůstávají déle svěží. Pšeničný protein posiluje vlasové vlákno a dodává vlasům objem. Nezatěžuje – bez silikonů a parabenů. Svěží vůně zeleného čaje a aloe, certifikace ECOCERT COSMOS NATURAL.</DESCRIPTION>
+    <URL>https://www.voono.cz/e-shop/ostatni/novinky/sampon-pro-objem-a-vyzivu-vlasu/</URL>
+    <IMGURL>https://www.voono.cz/app/uploads/2026/10/voono-nourish-and-volumize-shampoo-mockup.jpg</IMGURL>
+    <PRICE_VAT>599</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Šampony</CATEGORYTEXT>
+  <PRODUCTNO>3000013</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>41047</ITEM_ID>
+    <PRODUCT>VOONO Šampon pro objem vlasů s keratinem - 390 ml</PRODUCT>
+    <PRODUCTNAME>VOONO Šampon pro objem vlasů s keratinem - 390 ml</PRODUCTNAME>
+    <DESCRIPTION>Jemný, ale účinný šampon pro vlasy, které potřebují více objemu, lehkosti a zdravější vzhled. Důkladně čistí vlasy i pokožku hlavy a pomáhá odstranit nečistoty a přebytečný maz, aniž by vlasy zbytečně zatěžoval. Díky hydrolyzovanému keratinu a hydratačnímu komplexu podporuje plnější vzhled vlasů, zanechává je hebké a hladké a pomáhá chránit vlasové vlákno před lámáním. Po umytí jsou vlasy svěží, lehké a viditelně objemnější.</DESCRIPTION>
+    <URL>https://www.voono.cz/e-shop/vlasova-pece/sampony/sampon-objem-vlasu-s-keratinem/</URL>
+    <IMGURL>https://www.voono.cz/app/uploads/2026/08/voono-keratin-volume-boost-shampoo-transparent-1.png</IMGURL>
+    <PRICE_VAT>665</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>8595654002026</EAN>
+    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Šampony</CATEGORYTEXT>
+  <PRODUCTNO>300013</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>38044</ITEM_ID>
+    <PRODUCT>VOONO Citrusový kondicionér pro mastící se a jemné vlasy - 370ml</PRODUCT>
+    <PRODUCTNAME>VOONO Citrusový kondicionér pro mastící se a jemné vlasy - 370ml</PRODUCTNAME>
+    <DESCRIPTION>Kondicionér pro jemné, zplihlé a rychle se mastící vlasy, určený pro péči o konečky vlasů. Díky obsahu panthenolu, betainu a hydrolyzovaného pšeničného proteinu zanechává vlasy hebké, hladké a snadno upravitelné, aniž by je zbytečně zatěžoval. Obsahuje ingredience s certifikací ECOCERT COSMOS NATURAL.</DESCRIPTION>
+    <URL>https://www.voono.cz/e-shop/vlasova-pece/kondicionery/citrusovy-kondicioner/</URL>
+    <IMGURL>https://www.voono.cz/app/uploads/2026/06/citrus-edit-transparent.png</IMGURL>
+    <PRICE_VAT>675</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Kondicionéry a balzámy</CATEGORYTEXT>
+  <PRODUCTNO>400008</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>34406</ITEM_ID>
+    <PRODUCT>VOONO Minerální tónovací SPF 50 tyčinka</PRODUCT>
+    <PRODUCTNAME>VOONO Minerální tónovací SPF 50 tyčinka</PRODUCTNAME>
+    <DESCRIPTION>Praktický minerální SPF 50 stick, který máš vždy po ruce – ideální na rychlé přetření kůže během dne. Perfektní do auta, na procházky i k vodě. Stačí pár tahů a tvoje pleť je znovu chráněná před UVA a UVB zářením.</DESCRIPTION>
+    <URL>https://www.voono.cz/e-shop/pletova-pece/mineralni-tonovaci-spf50-tycinka/</URL>
+    <IMGURL>https://www.voono.cz/app/uploads/2026/03/spf50-stick-with-tint-transparent.png</IMGURL>
+    <PRICE_VAT>799</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>8595654002002</EAN>
+    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Opalování | Přípravky na opalování | Krémy na opalování</CATEGORYTEXT>
+  <PRODUCTNO>600012</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>33437</ITEM_ID>
+    <PRODUCT>VOONO Keratinový kondicionér pro objem a lesk - 390ml</PRODUCT>
+    <PRODUCTNAME>VOONO Keratinový kondicionér pro objem a lesk - 390ml</PRODUCTNAME>
+    <DESCRIPTION>Kondicionér s keratinem posiluje vlasy zevnitř, dodává jim okamžitý objem a usnadňuje rozčesávání. Chrání je před lámavostí a krepovatěním, zanechává je hebké, lesklé a zdravě vypadající. Ideální pro plnější a lépe zvládnutelné vlasy.</DESCRIPTION>
+    <URL>https://www.voono.cz/e-shop/vlasova-pece/kondicionery/keratinovy-kondicioner-objem-lesk-2/</URL>
+    <IMGURL>https://www.voono.cz/app/uploads/2026/03/keratin-volume-boost-conditioner-1.png</IMGURL>
+    <PRICE_VAT>699</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>8595654001968</EAN>
+    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Kondicionéry a balzámy</CATEGORYTEXT>
+  <PRODUCTNO>400007</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>31992</ITEM_ID>
+    <PRODUCT>VOONO Šampon pro barvené vlasy-400ml</PRODUCT>
+    <PRODUCTNAME>VOONO Šampon pro barvené vlasy-400ml</PRODUCTNAME>
+    <DESCRIPTION>Jemný přírodní šampon ve střední velikosti (400 ml), speciálně vyvinutý pro barvené vlasy. Šetrně čistí vlasy i pokožku hlavy, aniž by docházelo k nadměrnému vysušování nebo vyblednutí barvy. Pomáhá udržovat přirozenou rovnováhu vlasové pokožky, dodává vlasům hydrataci, hebkost a intenzivní lesk, přičemž barvu zachovává jasnou a zářivou po delší dobu. Pravidelným používáním zanechává vlasy svěží, lehké a snadno rozčesatelné.</DESCRIPTION>
+    <URL>https://www.voono.cz/e-shop/ostatni/novinky/sampon-pro-barvene-vlasy-400ml/</URL>
+    <IMGURL>https://www.voono.cz/app/uploads/2026/02/colour-care-shampoo-edit.png</IMGURL>
+    <PRICE_VAT>675</PRICE_VAT>
+    <DELIVERY_DATE>-1</DELIVERY_DATE>
+    <EAN>8595654001937</EAN>
+    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Šampony</CATEGORYTEXT>
+  <PRODUCTNO>3000012</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>28334</ITEM_ID>
+    <PRODUCT>VOONO Keratinový sprej pro hladké, zdravé vlasy</PRODUCT>
+    <PRODUCTNAME>VOONO Keratinový sprej pro hladké, zdravé vlasy</PRODUCTNAME>
+    <DESCRIPTION>Lehký keratinový sprej, který okamžitě uhlazuje, posiluje a usnadňuje rozčesávání poškozených vlasů. Obohacený o hydrolyzovaný keratin, kyselinu mléčnou a extrakt z mořských řas pro hladké, hydratované a zdravě vypadající vlasy bez zatížení. Neoplachuje se.</DESCRIPTION>
+    <URL>https://www.voono.cz/e-shop/ostatni/novinky/keratinovy-sprej/</URL>
+    <IMGURL>https://www.voono.cz/app/uploads/2025/11/keratin.jpg</IMGURL>
+    <PRICE_VAT>690</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>8595654001920</EAN>
+    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Vlasová regenerace</CATEGORYTEXT>
+  <PRODUCTNO>700005</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>26811</ITEM_ID>
+    <PRODUCT>VOONO Březový oplach pro zdravé a lesklé vlasy</PRODUCT>
+    <PRODUCTNAME>VOONO Březový oplach pro zdravé a lesklé vlasy</PRODUCTNAME>
+    <DESCRIPTION>Bezoplachová vlasová voda s obsahem výtažku z břízy, jablečného octa a levandulového oleje. Podporuje prokrvení pokožky hlavy, posiluje vlasová vlákna, zklidňuje podráždění a napomáhá přirozenému růstu vlasů. Vhodná pro každodenní použití.</DESCRIPTION>
+    <URL>https://www.voono.cz/e-shop/vlasova-pece/brezovy-oplach-pro-zdrave-a-leskle-vlasy/</URL>
+    <IMGURL>https://www.voono.cz/app/uploads/2025/10/voono-brezovy-oplach.jpg</IMGURL>
+    <PRICE_VAT>345</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>8595654001913</EAN>
+    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Vlasová regenerace</CATEGORYTEXT>
+  <PRODUCTNO>700004</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>22761</ITEM_ID>
+    <PRODUCT>VOONO Čistící OIL TO MILK na citlivou pleť - 150 ml</PRODUCT>
+    <PRODUCTNAME>VOONO Čistící OIL TO MILK na citlivou pleť - 150 ml</PRODUCTNAME>
+    <DESCRIPTION>Inovativní čisticí olej s texturou „Oil-To-Milk“ je ideální pro ultra citlivou, dehydratovanou a citlivou pleť. Při kontaktu s vodou se mění na jemné mléko, které efektivně odstraňuje make-up a nečistoty, aniž by pleť vysušoval. Zanechává pokožku hebkou, svěží a vyživenou. Dermatologicky testováno, vhodné i pro suchou pleť. Tento čisticí olej je perfektní pro každodenní jemnou očistu nebo jako součást rutiny dvojitého čištění, kdy zajišťuje šetrnou, ale účinnou péči. Velké balení poskytuje dostatek produktu na dlouhou dobu, což oceníš při pravidelném používání.</DESCRIPTION>
+    <URL>https://www.voono.cz/e-shop/pletova-pece/cistici-oil-to-milk/</URL>
+    <IMGURL>https://www.voono.cz/app/uploads/2025/07/cistici-oil-to-milk-1.png</IMGURL>
+    <PRICE_VAT>913</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>8595654001524</EAN>
+    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Pleťová kosmetika | Čištění a odličování pleti a očí | Odličování pleti a očí | Odličovače</CATEGORYTEXT>
+  <PRODUCTNO>600011</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>21094</ITEM_ID>
     <PRODUCT>VOONO Přírodní barva na vlasy Champagne Pink Blonde 100 g s obalem</PRODUCT>
     <PRODUCTNAME>VOONO Přírodní barva na vlasy Champagne Pink Blonde 100 g s obalem</PRODUCTNAME>
@@ -1337,132 +1465,4 @@ Trápí tě poškozené vlasy? Pokud ano, tohle ti zaručeně pomůže.</DESCRIP
     </PARAM>
     <ITEMGROUP_ID>3423</ITEMGROUP_ID>
   <PRODUCTNO>100201</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>22761</ITEM_ID>
-    <PRODUCT>VOONO Čistící OIL TO MILK na citlivou pleť - 150 ml</PRODUCT>
-    <PRODUCTNAME>VOONO Čistící OIL TO MILK na citlivou pleť - 150 ml</PRODUCTNAME>
-    <DESCRIPTION>Inovativní čisticí olej s texturou „Oil-To-Milk“ je ideální pro ultra citlivou, dehydratovanou a citlivou pleť. Při kontaktu s vodou se mění na jemné mléko, které efektivně odstraňuje make-up a nečistoty, aniž by pleť vysušoval. Zanechává pokožku hebkou, svěží a vyživenou. Dermatologicky testováno, vhodné i pro suchou pleť. Tento čisticí olej je perfektní pro každodenní jemnou očistu nebo jako součást rutiny dvojitého čištění, kdy zajišťuje šetrnou, ale účinnou péči. Velké balení poskytuje dostatek produktu na dlouhou dobu, což oceníš při pravidelném používání.</DESCRIPTION>
-    <URL>https://www.voono.cz/e-shop/pletova-pece/cistici-oil-to-milk/</URL>
-    <IMGURL>https://www.voono.cz/app/uploads/2025/07/cistici-oil-to-milk-1.png</IMGURL>
-    <PRICE_VAT>913</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>8595654001524</EAN>
-    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Pleťová kosmetika | Čištění a odličování pleti a očí | Odličování pleti a očí | Odličovače</CATEGORYTEXT>
-  <PRODUCTNO>600011</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>26811</ITEM_ID>
-    <PRODUCT>VOONO Březový oplach pro zdravé a lesklé vlasy</PRODUCT>
-    <PRODUCTNAME>VOONO Březový oplach pro zdravé a lesklé vlasy</PRODUCTNAME>
-    <DESCRIPTION>Bezoplachová vlasová voda s obsahem výtažku z břízy, jablečného octa a levandulového oleje. Podporuje prokrvení pokožky hlavy, posiluje vlasová vlákna, zklidňuje podráždění a napomáhá přirozenému růstu vlasů. Vhodná pro každodenní použití.</DESCRIPTION>
-    <URL>https://www.voono.cz/e-shop/vlasova-pece/brezovy-oplach-pro-zdrave-a-leskle-vlasy/</URL>
-    <IMGURL>https://www.voono.cz/app/uploads/2025/10/voono-brezovy-oplach.jpg</IMGURL>
-    <PRICE_VAT>345</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>8595654001913</EAN>
-    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Vlasová regenerace</CATEGORYTEXT>
-  <PRODUCTNO>700004</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>28334</ITEM_ID>
-    <PRODUCT>VOONO Keratinový sprej pro hladké, zdravé vlasy</PRODUCT>
-    <PRODUCTNAME>VOONO Keratinový sprej pro hladké, zdravé vlasy</PRODUCTNAME>
-    <DESCRIPTION>Lehký keratinový sprej, který okamžitě uhlazuje, posiluje a usnadňuje rozčesávání poškozených vlasů. Obohacený o hydrolyzovaný keratin, kyselinu mléčnou a extrakt z mořských řas pro hladké, hydratované a zdravě vypadající vlasy bez zatížení. Neoplachuje se.</DESCRIPTION>
-    <URL>https://www.voono.cz/e-shop/ostatni/novinky/keratinovy-sprej/</URL>
-    <IMGURL>https://www.voono.cz/app/uploads/2025/11/keratin.jpg</IMGURL>
-    <PRICE_VAT>690</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>8595654001920</EAN>
-    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Vlasová regenerace</CATEGORYTEXT>
-  <PRODUCTNO>700005</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>31992</ITEM_ID>
-    <PRODUCT>VOONO Šampon pro barvené vlasy-400ml</PRODUCT>
-    <PRODUCTNAME>VOONO Šampon pro barvené vlasy-400ml</PRODUCTNAME>
-    <DESCRIPTION>Jemný přírodní šampon ve střední velikosti (400 ml), speciálně vyvinutý pro barvené vlasy. Šetrně čistí vlasy i pokožku hlavy, aniž by docházelo k nadměrnému vysušování nebo vyblednutí barvy. Pomáhá udržovat přirozenou rovnováhu vlasové pokožky, dodává vlasům hydrataci, hebkost a intenzivní lesk, přičemž barvu zachovává jasnou a zářivou po delší dobu. Pravidelným používáním zanechává vlasy svěží, lehké a snadno rozčesatelné.</DESCRIPTION>
-    <URL>https://www.voono.cz/e-shop/ostatni/novinky/sampon-pro-barvene-vlasy-400ml/</URL>
-    <IMGURL>https://www.voono.cz/app/uploads/2026/02/colour-care-shampoo-edit.png</IMGURL>
-    <PRICE_VAT>675</PRICE_VAT>
-    <DELIVERY_DATE>-1</DELIVERY_DATE>
-    <EAN>8595654001937</EAN>
-    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Šampony</CATEGORYTEXT>
-  <PRODUCTNO>3000012</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>33437</ITEM_ID>
-    <PRODUCT>VOONO Keratinový kondicionér pro objem a lesk - 390ml</PRODUCT>
-    <PRODUCTNAME>VOONO Keratinový kondicionér pro objem a lesk - 390ml</PRODUCTNAME>
-    <DESCRIPTION>Kondicionér s keratinem posiluje vlasy zevnitř, dodává jim okamžitý objem a usnadňuje rozčesávání. Chrání je před lámavostí a krepovatěním, zanechává je hebké, lesklé a zdravě vypadající. Ideální pro plnější a lépe zvládnutelné vlasy.</DESCRIPTION>
-    <URL>https://www.voono.cz/e-shop/vlasova-pece/kondicionery/keratinovy-kondicioner-objem-lesk-2/</URL>
-    <IMGURL>https://www.voono.cz/app/uploads/2026/03/keratin-volume-boost-conditioner-1.png</IMGURL>
-    <PRICE_VAT>699</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>8595654001968</EAN>
-    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Kondicionéry a balzámy</CATEGORYTEXT>
-  <PRODUCTNO>400007</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>34406</ITEM_ID>
-    <PRODUCT>VOONO Minerální tónovací SPF 50 tyčinka</PRODUCT>
-    <PRODUCTNAME>VOONO Minerální tónovací SPF 50 tyčinka</PRODUCTNAME>
-    <DESCRIPTION>Praktický minerální SPF 50 stick, který máš vždy po ruce – ideální na rychlé přetření kůže během dne. Perfektní do auta, na procházky i k vodě. Stačí pár tahů a tvoje pleť je znovu chráněná před UVA a UVB zářením.</DESCRIPTION>
-    <URL>https://www.voono.cz/e-shop/pletova-pece/mineralni-tonovaci-spf50-tycinka/</URL>
-    <IMGURL>https://www.voono.cz/app/uploads/2026/03/spf50-stick-with-tint-transparent.png</IMGURL>
-    <PRICE_VAT>799</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>8595654002002</EAN>
-    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Opalování | Přípravky na opalování | Krémy na opalování</CATEGORYTEXT>
-  <PRODUCTNO>600012</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>38044</ITEM_ID>
-    <PRODUCT>VOONO Citrusový kondicionér pro mastící se a jemné vlasy - 370ml</PRODUCT>
-    <PRODUCTNAME>VOONO Citrusový kondicionér pro mastící se a jemné vlasy - 370ml</PRODUCTNAME>
-    <DESCRIPTION>Kondicionér pro jemné, zplihlé a rychle se mastící vlasy, určený pro péči o konečky vlasů. Díky obsahu panthenolu, betainu a hydrolyzovaného pšeničného proteinu zanechává vlasy hebké, hladké a snadno upravitelné, aniž by je zbytečně zatěžoval. Obsahuje ingredience s certifikací ECOCERT COSMOS NATURAL.</DESCRIPTION>
-    <URL>https://www.voono.cz/e-shop/vlasova-pece/kondicionery/citrusovy-kondicioner/</URL>
-    <IMGURL>https://www.voono.cz/app/uploads/2026/06/citrus-edit-transparent.png</IMGURL>
-    <PRICE_VAT>675</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Kondicionéry a balzámy</CATEGORYTEXT>
-  <PRODUCTNO>400008</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>41047</ITEM_ID>
-    <PRODUCT>VOONO Šampon pro objem vlasů s keratinem - 390 ml</PRODUCT>
-    <PRODUCTNAME>VOONO Šampon pro objem vlasů s keratinem - 390 ml</PRODUCTNAME>
-    <DESCRIPTION>Jemný, ale účinný šampon pro vlasy, které potřebují více objemu, lehkosti a zdravější vzhled. Důkladně čistí vlasy i pokožku hlavy a pomáhá odstranit nečistoty a přebytečný maz, aniž by vlasy zbytečně zatěžoval. Díky hydrolyzovanému keratinu a hydratačnímu komplexu podporuje plnější vzhled vlasů, zanechává je hebké a hladké a pomáhá chránit vlasové vlákno před lámáním. Po umytí jsou vlasy svěží, lehké a viditelně objemnější.</DESCRIPTION>
-    <URL>https://www.voono.cz/e-shop/vlasova-pece/sampony/sampon-objem-vlasu-s-keratinem/</URL>
-    <IMGURL>https://www.voono.cz/app/uploads/2026/08/voono-keratin-volume-boost-shampoo-transparent-1.png</IMGURL>
-    <PRICE_VAT>665</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>8595654002026</EAN>
-    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Šampony</CATEGORYTEXT>
-  <PRODUCTNO>300013</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>43329</ITEM_ID>
-    <PRODUCT>VOONO Šampon pro objem a výživu vlasů 290ml</PRODUCT>
-    <PRODUCTNAME>VOONO Šampon pro objem a výživu vlasů 290ml</PRODUCTNAME>
-    <DESCRIPTION>Jemný přírodní šampon (290 ml) pro rychle se mastící vlasy a jemné vlasy bez objemu. Důkladně, a přitom šetrně čistí pokožku hlavy i kořínky, takže vlasy zůstávají déle svěží. Pšeničný protein posiluje vlasové vlákno a dodává vlasům objem. Nezatěžuje – bez silikonů a parabenů. Svěží vůně zeleného čaje a aloe, certifikace ECOCERT COSMOS NATURAL.</DESCRIPTION>
-    <URL>https://www.voono.cz/e-shop/ostatni/novinky/sampon-pro-objem-a-vyzivu-vlasu/</URL>
-    <IMGURL>https://www.voono.cz/app/uploads/2026/10/voono-nourish-and-volumize-shampoo-mockup.jpg</IMGURL>
-    <PRICE_VAT>599</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Šampony</CATEGORYTEXT>
-  <PRODUCTNO>3000013</PRODUCTNO><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>99</DELIVERY_PRICE><DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>89</DELIVERY_PRICE><DELIVERY_PRICE_COD>128</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>119</DELIVERY_PRICE><DELIVERY_PRICE_COD>158</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>120</DELIVERY_PRICE><DELIVERY_PRICE_COD>159</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>43977</ITEM_ID>
-    <PRODUCT>VOONO Vánoční kazeta – Vitamín C sérum &amp; SPF30 krém</PRODUCT>
-    <PRODUCTNAME>VOONO Vánoční kazeta – Vitamín C sérum &amp; SPF30 krém</PRODUCTNAME>
-    <DESCRIPTION>Dárek, který rozzáří pleť každé ráno. Vánoční kazeta spojuje rozjasňující sérum s vitamínem C a přírodní SPF 30 krém s lehkým krytím – dvoukrokovou ranní rutinu pro zářivou, sjednocenou a chráněnou pleť. V dárkovém balení o 20 % výhodněji než při nákupu zvlášť.</DESCRIPTION>
-    <URL>https://www.voono.cz/e-shop/pletova-pece/vanocni-kazeta-vitamin-c-spf30/</URL>
-    <IMGURL>https://www.voono.cz/app/uploads/2026/10/set-skin-care-vanocni.png</IMGURL>
-    <PRICE_VAT>1214</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Kosmetické sady</CATEGORYTEXT>
-  <PRICE_BEFORE_DISCOUNT>1518</PRICE_BEFORE_DISCOUNT><PRODUCTNO>800021</PRODUCTNO><EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE><FREE_GIFT_TEXT>Maska na vlasy Hair of Gaurí 100 g</FREE_GIFT_TEXT><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>43990</ITEM_ID>
-    <PRODUCT>VOONO Vánoční keratinová kazeta – šampon, kondicionér &amp; sprej</PRODUCT>
-    <PRODUCTNAME>VOONO Vánoční keratinová kazeta – šampon, kondicionér &amp; sprej</PRODUCTNAME>
-    <DESCRIPTION>Dárek pro plnější, hladší a zdravě vypadající vlasy. Vánoční kazeta spojuje šampon pro objem s keratinem , keratinový kondicionér a keratinový sprej – kompletní péči ve třech krocích, od mytí po finální úpravu. V dárkovém balení o 20 % výhodněji než při nákupu zvlášť.</DESCRIPTION>
-    <URL>https://www.voono.cz/e-shop/vlasova-pece/masky/vanocni-keratinova-kazeta/</URL>
-    <IMGURL>https://www.voono.cz/app/uploads/2026/10/keratin-vanocni-set.png</IMGURL>
-    <PRICE_VAT>1643</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <MANUFACTURER>VOONO</MANUFACTURER><CATEGORYTEXT>Kosmetika a drogerie | Kosmetika | Kosmetické sady</CATEGORYTEXT>
-  <PRICE_BEFORE_DISCOUNT>2054</PRICE_BEFORE_DISCOUNT><PRODUCTNO>800022</PRODUCTNO><EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE><FREE_GIFT_TEXT>Maska na vlasy Hair of Gaurí 100 g</FREE_GIFT_TEXT><DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD_PICKUP</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL_PARCELSHOP</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY><DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>0</DELIVERY_PRICE><DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD></DELIVERY></SHOPITEM>
 </SHOP>
