@@ -10,6 +10,7 @@
  },
  "klient": "detskelatky",
  "opravy": {
+  "doplnene_HEUREKA_CPC": 10,
   "ean_odstraneny": 0,
   "html_v_nazve": 0,
   "html_v_popise": 483,
