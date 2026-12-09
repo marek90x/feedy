@@ -21060,65 +21060,6 @@ kočárkovina (nepromokavý polyester)</DESCRIPTION>
     <ACCESSORY>17740</ACCESSORY>
 <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>Vzor</PARAM_NAME><VAL>květiny</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
-    <ITEM_ID>P00259</ITEM_ID>
-    <PRODUCTNAME>Dětské látky Bavlněná vaflovina starozelená 240 g/m² šíře 150 cm metráž</PRODUCTNAME>
-    <PRODUCT>Dětské látky Bavlněná vaflovina starozelená 240 g/m² šíře 150 cm metráž</PRODUCT>
-    <DESCRIPTION>Bavlněná vaflovina – starozelená
-Kvalitní bavlněná vaflovina ve starozelené barvě zaujme svou charakteristickou plastickou strukturou připomínající drobné vafličky. Materiál je příjemný na dotek, prodyšný a dobře savý, díky čemuž nabízí široké možnosti využití při šití pro děti i dospělé.
-Vaflovina je oblíbená především pro svůj krásný strukturovaný vzhled a praktické vlastnosti. Je měkká, vzdušná a díky své savosti se skvěle hodí také na výrobky, které přicházejí do kontaktu s vodou.
-Krásná starozelená barva působí přírodně, klidně a nadčasově. Tlumený zelený odstín se snadno kombinuje s béžovou, smetanovou, bílou, hnědou, režnou, hořčicovou i dalšími zemitými a neutrálními tóny.
-Ze starozelené bavlněné vafloviny můžete ušít například ručníky, osušky, župany, zavinovačky, dečky, bryndáčky, přebalovací podložky, dětské oblečení, košíky, organizéry i nejrůznější bytové a dětské doplňky.
-Příjemný a savý bavlněný materiál
-Vaflovina v sobě spojuje příjemný bavlněný materiál s výraznou plastickou strukturou . Díky své prodyšnosti a savosti je praktická pro každodenní použití a zároveň krásně vypadá i bez dalších vzorů.
-Proč si tuto vaflovinu zamilujete?
-příjemná a měkká na dotek
-bavlněný materiál
-prodyšná a vzdušná
-dobře savá
-charakteristická vaflová struktura
-přírodní a nadčasová starozelená barva
-krásný strukturovaný vzhled
-široké možnosti využití
-vhodná na dětské výrobky, oblečení i bytový textil
-Údržba
-Praní maximálně na 30 °C .
-Nebělit.
-Chemicky nečistit.
-Starozelená bavlněná vaflovina je skvělou volbou, pokud hledáte příjemnou, savou a krásně strukturovanou látku. Tlumený zelený odstín krásně vynikne na osuškách, županech, zavinovačkách, dětských doplňcích i nejrůznějších originálních výrobcích do domácnosti.</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/bavlnena-vaflovina-starozelena/</URL>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/17051_364368d5f9d54f-waffle-34.jpg?6901115e</IMGURL>
-    <PRICE_VAT>249,00</PRICE_VAT>
-    <VAT>21%</VAT>
-    <PARAM>
-        <PARAM_NAME>Materiál</PARAM_NAME>
-        <VAL>bavlna</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Gramáž</PARAM_NAME>
-        <VAL>240 g/m²</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Šířka</PARAM_NAME>
-        <VAL>150 cm</VAL>
-    </PARAM>
-    <MANUFACTURER>Dětské látky</MANUFACTURER><CATEGORYTEXT>Heureka.cz | Hobby | Galanterie a metráž | Metráž</CATEGORYTEXT>
-    <ISBN>P00259</ISBN>
-
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>Barva</PARAM_NAME><VAL>zelená</VAL></PARAM><PARAM><PARAM_NAME>Vzor</PARAM_NAME><VAL>jednobarevný</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
     <ITEM_ID>P00258</ITEM_ID>
     <PRODUCTNAME>Dětské látky Mušelín s hvězdičkami světle šedá 150 g/m² šíře 155 cm metráž</PRODUCTNAME>
     <PRODUCT>Dětské látky Mušelín s hvězdičkami světle šedá 150 g/m² šíře 155 cm metráž</PRODUCT>

@@ -18312,54 +18312,6 @@ Pevnost: Hustě tkaná a odolná</DESCRIPTION>
     <UNIT>cm</UNIT></PARAM>
     <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>vzor látky</PARAM_NAME><VAL>květiny</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
-    <PRODUCTNAME>Bavlněná vaflovina starozelená | Dětské látky</PRODUCTNAME>
-    <DESCRIPTION>Bavlněná vaflovina – starozelená
-Kvalitní bavlněná vaflovina ve starozelené barvě zaujme svou charakteristickou plastickou strukturou připomínající drobné vafličky. Materiál je příjemný na dotek, prodyšný a dobře savý, díky čemuž nabízí široké možnosti využití při šití pro děti i dospělé.
-Vaflovina je oblíbená především pro svůj krásný strukturovaný vzhled a praktické vlastnosti. Je měkká, vzdušná a díky své savosti se skvěle hodí také na výrobky, které přicházejí do kontaktu s vodou.
-Krásná starozelená barva působí přírodně, klidně a nadčasově. Tlumený zelený odstín se snadno kombinuje s béžovou, smetanovou, bílou, hnědou, režnou, hořčicovou i dalšími zemitými a neutrálními tóny.
-Ze starozelené bavlněné vafloviny můžete ušít například ručníky, osušky, župany, zavinovačky, dečky, bryndáčky, přebalovací podložky, dětské oblečení, košíky, organizéry i nejrůznější bytové a dětské doplňky.
-Příjemný a savý bavlněný materiál
-Vaflovina v sobě spojuje příjemný bavlněný materiál s</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/bavlnena-vaflovina-starozelena/</URL>
-    <PRICE_VAT>249,00</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <ITEM_ID>P00259</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/17051_364368d5f9d54f-waffle-34.jpg?6901115e</IMGURL>
-    <ITEMGROUP_ID>17051</ITEMGROUP_ID>
-    <SHOP_DEPOTS>14100943</SHOP_DEPOTS><CATEGORYTEXT>Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Látky</CUSTOM_LABEL_0>
-    <PRODUCT>Bavlněná vaflovina starozelená | Dětské látky</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-    <PARAM>
-        <PARAM_NAME>materiál látky</PARAM_NAME>
-        <VAL>bavlna</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>gramáž látky</PARAM_NAME>
-        <VAL>240</VAL>
-    <UNIT>g/m2</UNIT></PARAM>
-    <PARAM>
-        <PARAM_NAME>šířka</PARAM_NAME>
-        <VAL>150</VAL>
-    <UNIT>cm</UNIT></PARAM>
-    <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>zelená</VAL></PARAM><PARAM><PARAM_NAME>vzor látky</PARAM_NAME><VAL>jednobarevný</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
     <PRODUCTNAME>Mušelín s hvězdičkami – světle šedá | Dětské látky</PRODUCTNAME>
     <DESCRIPTION>Mušelín s hvězdičkami – světle šedý
 Krásně jemný, lehký a vzdušný mušelín ve světle šedé barvě s hvězdičkami, který zaujme svou typickou strukturou i něžným zdobením. Hvězdičky krásně doplňují neutrální světle šedý podklad a dodávají látce hravý a zároveň nadčasový vzhled.

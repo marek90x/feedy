@@ -2,7 +2,7 @@
  "bez_popisu": [
   "5317 Mušelínová plenka - malá - náhodná barva"
  ],
- "den": "2026-12-08",
+ "den": "2026-12-09",
  "kategoria": {
   "Dětské zboží | Dětská prostěradla": 29,
   "Dětské zboží | Dětské batohy": 4,
@@ -20,7 +20,6 @@
   "Dětské zboží | Hračky | Hračky a hrací potřeby pro nejmenší | Kolotoče nad postýlku": 1,
   "Dětské zboží | Hračky | Hry na zahradu | Hračky na písek": 3,
   "Dětské zboží | Hračky | Kreativní a výukové hračky | Dětská počítadla": 1,
-  "Dětské zboží | Hračky | Kreativní a výukové hračky | Vkládačky": 1,
   "Dětské zboží | Hračky | Panenky a doplňky | Domečky pro panenky": 1,
   "Dětské zboží | Hračky | Plyšáci": 32,
   "Dětské zboží | Kojenecké potřeby | Hnízdečka pro miminka": 66,
@@ -69,7 +68,7 @@
  },
  "klient": "hnizdecka",
  "opravy": {
-  "doplnene_MANUFACTURER": 1178,
+  "doplnene_MANUFACTURER": 1177,
   "ean_odstraneny": 0,
   "html_v_nazve": 0,
   "html_v_popise": 0,
@@ -91,6 +90,6 @@
    "5465"
   ]
  },
- "vystup_ponuk": 1200,
- "zdroj_ponuk": 1206
+ "vystup_ponuk": 1199,
+ "zdroj_ponuk": 1205
 }
