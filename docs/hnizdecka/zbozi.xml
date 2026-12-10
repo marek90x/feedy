@@ -26045,51 +26045,6 @@ Certifikace: OEKO-TEX® Standard 100, I. třída
     <VISIBILITY>1</VISIBILITY>
 <PARAM><PARAM_NAME>materiál bryndáku</PARAM_NAME><VAL>textil</VAL></PARAM><PARAM><PARAM_NAME>slintáček</PARAM_NAME><VAL>ano</VAL></PARAM><EXTRA_MESSAGE>custom</EXTRA_MESSAGE><CUSTOM_TEXT>Poctivá ruční česká výroba, ušito s láskou a osobním přístupem</CUSTOM_TEXT></SHOPITEM>
 <SHOPITEM>
-    <PRODUCTNAME>Mušelínový slintáček - medvědí holčičky</PRODUCTNAME>
-    <DESCRIPTION>Praktický a zároveň roztomilý doplněk pro každodenní nošení. 🤎 Mušelínový slintáček s něžným motivem medvědích holčiček pomáhá chránit oblečení miminka před slinami a drobným ušpiněním a zároveň krásně doplní jeho outfit.
-Mušelín ze 100% bavlny je lehoučký, vzdušný a příjemný na dotek, takže je ideální i pro citlivou dětskou pokožku. Slintáček využijete každý den doma, v kočárku i na cestách.
-Zapínání na patentky umožňuje pohodlné nasazení a přizpůsobení kolem krčku miminka. Motiv medvědích holčiček působí něžně a hravě a snadno jej sladíte s dalšími kousky dětského oblečení.
-Proč si ho zamilujete?
-• jemný a vzdušný mušelín
-• 100% bavlna
-• příjemný na citlivou dětskou pokožku
-• pomáhá chránit oblečení před slinami a ušpiněním
-• praktické zapínání na patentky
-• ideální na doma, do kočárku i na cesty
-• roztomilý motiv medvědích holčiček
-• krásný a praktický doplněk dětského outfitu
-Materiál: 100% bavlna – mušelín
-Rozměr: 40 × 20 × 20 cm
-Certifikace: OEKO-TEX® Standard 100, I.</DESCRIPTION>
-    <URL>https://www.hnizdeckaodbarunky.cz/muselinovy-slintacek-medvedi-holcicky/</URL>
-    <PRICE_VAT>150,00</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <SHOP_DEPOTS>211000</SHOP_DEPOTS>
-    <ITEM_ID>4138</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/4186_muselinovy-slintacek-medvedi-holcicky.png?67ed3a73</IMGURL>
-    <ITEMGROUP_ID>4186</ITEMGROUP_ID>
-    <MANUFACTURER>Hnízdečka od Barunky</MANUFACTURER><CATEGORYTEXT>Dětské zboží | Kojenecké potřeby | Kojení a výživa | Bryndáky</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Doplňky | Slintáček</CUSTOM_LABEL_0>
-    <PRODUCT>Mušelínový slintáček - medvědí holčičky</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>150,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>materiál bryndáku</PARAM_NAME><VAL>textil</VAL></PARAM><PARAM><PARAM_NAME>slintáček</PARAM_NAME><VAL>ano</VAL></PARAM><EXTRA_MESSAGE>custom</EXTRA_MESSAGE><CUSTOM_TEXT>Poctivá ruční česká výroba, ušito s láskou a osobním přístupem</CUSTOM_TEXT></SHOPITEM>
-<SHOPITEM>
     <PRODUCTNAME>Mušelínový slintáček - kytičky</PRODUCTNAME>
     <DESCRIPTION>Praktický a zároveň něžný doplněk pro každodenní nošení. 🤎 Mušelínový slintáček s krásným motivem kytiček pomáhá chránit oblečení miminka před slinami a drobným ušpiněním a zároveň krásně doplní jeho outfit.
 Mušelín ze 100% bavlny je lehoučký, vzdušný a příjemný na dotek, takže je ideální i pro citlivou dětskou pokožku. Slintáček využijete každý den doma, v kočárku i na cestách.
@@ -47352,7 +47307,7 @@ Díky pružné gumě, kterou jednoduše přetáhnete za autosedačku, zůstává
 Nepadací deka do vajíčka v krásné kombinaci pudrové minky a černých srdíček. ♥ Díky pružné gumě krásně drží na svém místě a nesjíždí. Využijete ji nejen</DESCRIPTION>
     <URL>https://www.hnizdeckaodbarunky.cz/nepromokava-nepadaci-deka-do-vajicka-se-zipem-pudrova-s-cernymi-srdicky/</URL>
     <PRICE_VAT>1490,00</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>21</DELIVERY_DATE>
     <SHOP_DEPOTS>211000</SHOP_DEPOTS>
     <ITEM_ID>5791</ITEM_ID>
     <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/5819-2_nepadaci-deka-srdicka.png?6af5ae2e</IMGURL>

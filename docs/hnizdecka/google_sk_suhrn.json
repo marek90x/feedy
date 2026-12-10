@@ -50,7 +50,7 @@
   "6393": 66,
   "6883": 32,
   "6899": 16,
-  "696": 11,
+  "696": 10,
   "6971": 26,
   "7068": 16,
   "7070": 10,
@@ -63,33 +63,33 @@
   "gtin_odstraneny": 0,
   "nazov_z_feedu": 103,
   "preorder_bez_datumu": 0,
-  "skupina_zrusena": 1026,
-  "znacka_doplnena": 1304
+  "skupina_zrusena": 1025,
+  "znacka_doplnena": 1303
  },
  "platforma": "google",
  "sklad": {
-  "in stock": 997,
+  "in stock": 995,
   "out of stock": 134,
-  "preorder": 199
+  "preorder": 200
  },
  "stitky": {
   "custom_label_1": {
-   "ostatne": 1221,
+   "ostatne": 1220,
    "sety_hnizdecka": 109
   },
   "custom_label_2": {
    "bez_predaja": 329,
-   "predava": 951,
+   "predava": 950,
    "top": 50
   },
   "custom_label_3": {
-   "na_objednavku": 199,
+   "na_objednavku": 200,
    "nedostupne": 134,
-   "skladem": 997
+   "skladem": 995
   },
   "custom_label_4": {
    "cudzia_znacka": 169,
-   "vlastna_vyroba": 1161
+   "vlastna_vyroba": 1160
   }
  },
  "vyradene": {
@@ -113,14 +113,14 @@
    "2185"
   ]
  },
- "vystup_ponuk": 1330,
- "zdroj_ponuk": 1335,
+ "vystup_ponuk": 1329,
+ "zdroj_ponuk": 1334,
  "znacky": {
   "(bez značky)": 2,
   "Agbo": 41,
   "Bukowski": 20,
   "Childhome": 6,
-  "Hnízdečka od Barunky": 1161,
+  "Hnízdečka od Barunky": 1160,
   "Infantino": 1,
   "Jollein": 19,
   "Little Dutch": 51,

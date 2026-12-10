@@ -9,15 +9,15 @@
   "nazov_prefix": 4,
   "nazov_z_feedu": 0,
   "preorder_bez_datumu": 0,
-  "preorder_datum_doplneny": 20,
+  "preorder_datum_doplneny": 21,
   "skupina_zrusena": 580,
   "znacka_doplnena": 583
  },
  "platforma": "google",
  "sklad": {
-  "in stock": 509,
-  "out of stock": 57,
-  "preorder": 20
+  "in stock": 506,
+  "out of stock": 59,
+  "preorder": 21
  },
  "stitky": {},
  "vyradene": {
@@ -32,10 +32,12 @@
    "P00974",
    "P00892",
    "P00832",
+   "16331",
    "P00482",
    "P01242",
    "P01245",
    "P01261",
+   "17837",
    "17944",
    "17946",
    "17957",
@@ -46,8 +48,7 @@
    "17965",
    "17966",
    "17968",
-   "P01297",
-   "P01298"
+   "P01297"
   ]
  },
  "vystup_ponuk": 586,

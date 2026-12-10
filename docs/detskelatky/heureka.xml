@@ -12457,65 +12457,6 @@ Kočárkovina</DESCRIPTION>
     <ACCESSORY>17738</ACCESSORY>
 <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>Vzor</PARAM_NAME><VAL>zvířata</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
-    <ITEM_ID>16331</ITEM_ID>
-    <PRODUCTNAME>Dětské látky Prémiová bavlna Drobné černé tečky 150 g/m² šíře 155 cm metráž</PRODUCTNAME>
-    <PRODUCT>Dětské látky Prémiová bavlna Drobné černé tečky 150 g/m² šíře 155 cm metráž</PRODUCT>
-    <DESCRIPTION>Prémiová bavlna – Drobné černé tečky (autorský vzor)
-Tato prémiová bavlna s autorským vzorem drobné černé tečky je univerzální a nadčasová , hodí se ke každé barvě a skvěle se kombinuje s ostatními vzory a barvami. Černé tečky na bílém pozadí dodají vašemu dětskému pokoji moderní a elegantní vzhled . Digitální tisk zajišťuje, že barvy zůstanou živé a syté i po několika praních. Tkanina je jemná, ale pevná , což ji činí ideální pro šití povlečení, závěsů, polštářků, hnízdeček a výbavičky pro miminka . Certifikováno Öko-Tex Standard 100 , což znamená, že je bezpečná pro děti .
-Vlastnosti materiálu:
-Materiál: Prémiová bavlna
-Vzor: Drobné černé tečky – univerzální design
-Tisk: Digitální reaktivní tisk pro dlouhou životnost barev
-Jemnost: Velmi jemná a hebká na dotek
-Pevnost: Hustě tkaná, odolná a pevná
-Údržba: Praní na max. 40°C, nebělit, chemicky nečistit
-Certifikace: Öko-Tex Standard 100, třída I (pro kojence a děti do 3 let)
-Použití:
-Povlečení, závěsy, polštářky
-Hrací podložky, mantinely a hnízdečka
-Výbavička pro miminko a dětské doplňky
-Další dostupné materiály:
-Bavlněný úplet</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/drobne-cerne-tecky-premiova-bavlna/</URL>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/16331_3624d90ea405f8-drobne-cerne-tecky-promo-1.jpg?69011158</IMGURL>
-    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/16331-1_h624d95625a645-medvedi-a-tecky-promo-foto-2.jpg?69011158</IMGURL_ALTERNATIVE>
-    <PRICE_VAT>339,00</PRICE_VAT>
-    <VAT>21%</VAT>
-    <PARAM>
-        <PARAM_NAME>Materiál</PARAM_NAME>
-        <VAL>bavlna</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Gramáž</PARAM_NAME>
-        <VAL>150 g/m²</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Šířka</PARAM_NAME>
-        <VAL>155 cm</VAL>
-    </PARAM>
-    <HEUREKA_CPC>12,00</HEUREKA_CPC><MANUFACTURER>Dětské látky</MANUFACTURER><CATEGORYTEXT>Heureka.cz | Hobby | Galanterie a metráž | Metráž</CATEGORYTEXT>
-
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <ACCESSORY>P01207</ACCESSORY>
-    <ACCESSORY>P00817</ACCESSORY>
-    <ACCESSORY>P00469</ACCESSORY>
-    <ACCESSORY>P00421</ACCESSORY>
-    <ACCESSORY>P00276</ACCESSORY>
-    <ACCESSORY>P01258</ACCESSORY>
-<PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>Vzor</PARAM_NAME><VAL>puntíky</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
     <ITEM_ID>16334</ITEM_ID>
     <PRODUCTNAME>Dětské látky Bavlněný náplet černý metráž 270 g/m² šíře 100 cm</PRODUCTNAME>
     <PRODUCT>Dětské látky Bavlněný náplet černý metráž 270 g/m² šíře 100 cm</PRODUCT>
@@ -15201,74 +15142,6 @@ Perte maximálně na 40 °C , nebělte a chemicky nečistěte.</DESCRIPTION>
         <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
     </DELIVERY>
     <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>Vzor</PARAM_NAME><VAL>zvířata</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
-    <ITEM_ID>P00623</ITEM_ID>
-    <PRODUCTNAME>Dětské látky Hladká minky sepia rose 380 g/m² šíře 160 cm metráž</PRODUCTNAME>
-    <PRODUCT>Dětské látky Hladká minky sepia rose 380 g/m² šíře 160 cm metráž</PRODUCT>
-    <DESCRIPTION>Nádherně hebká a hřejivá hladká Minky látka ve starorůžovém odstínu Sepia Rose je jako stvořená pro šití dětských dek, polštářků, hraček i nejrůznějších doplňků pro miminka. 🤎 Vyšší gramáž 380 g/m² dodává látce krásnou plnost, měkkost a příjemnou hřejivost.
-Hladký povrch bez plastických teček působí elegantně a jemně a je velmi příjemný na dotek. Starorůžový odstín Sepia Rose je něžný, nadčasový a krásně se kombinuje se smetanovou, béžovou, bílou i nejrůznějšími tištěnými vzory.
-Minky můžete použít samostatně nebo jako hebkou a hřejivou vrstvu v kombinaci s bavlnou, mušelínem či dalšími materiály. Skvěle se hodí zejména pro výrobky určené miminkům a malým dětem.
-Co z hladké Minky můžete ušít?
-• dětské deky a přikrývky
-• polštářky
-• hnízdečka a mantinely
-• muchláčky a mazlíčky
-• fusaky a podložky
-• dětské doplňky a hračky
-• další hebké a hřejivé výrobky
-Proč si ji zamilujete?
-• vyšší gramáž 380 g/m²
-• mimořádně hebká a příjemná na dotek
-• hladký a měkký povrch
-• krásně hřejivý materiál
-• elegantní starorůžový odstín Sepia Rose
-• snadno kombinovatelná s dalšími látkami
-• ideální pro šití výrobků pro miminka a děti
-Gramáž: 380 g/m²
-Certifikace: OEKO-TEX® Standard 100, I. třída
-Údržba:
-• praní na šetrný program při 30 °C
-• nebělit
-• nedoporučujeme sušit v sušičce
-• nežehlit
-Heboučká hladká Minky v krásném starorůžovém odstínu, která dodá vašim výrobkům měkkost, hřejivost a něžný vzhled.</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/hladka-minky-sepia-rose/</URL>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/16556_m61f9abbfcf08b-6.jpg?6901115a</IMGURL>
-    <PRICE_VAT>249,00</PRICE_VAT>
-    <VAT>21%</VAT>
-    <PARAM>
-        <PARAM_NAME>Barva</PARAM_NAME>
-        <VAL>růžová</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Materiál</PARAM_NAME>
-        <VAL>polyester</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Gramáž</PARAM_NAME>
-        <VAL>380 g/m²</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Šířka</PARAM_NAME>
-        <VAL>160 cm</VAL>
-    </PARAM>
-    <MANUFACTURER>Dětské látky</MANUFACTURER><CATEGORYTEXT>Heureka.cz | Hobby | Galanterie a metráž | Metráž</CATEGORYTEXT>
-    <ISBN>P00623</ISBN>
-
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
     <ITEM_ID>P00619</ITEM_ID>
     <PRODUCTNAME>Dětské látky Prémiová teplákovina tmavě šedá/grafit 260g šíře 170 cm metráž</PRODUCTNAME>
@@ -20776,66 +20649,6 @@ Hnědá bavlněná vaflovina je skvělou volbou, pokud hledáte příjemnou, sav
     </DELIVERY>
     <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>Barva</PARAM_NAME><VAL>hnědá</VAL></PARAM><PARAM><PARAM_NAME>Vzor</PARAM_NAME><VAL>jednobarevný</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
-    <ITEM_ID>P00282</ITEM_ID>
-    <PRODUCTNAME>Dětské látky Bavlněná vaflovina hořčicová 240 g/m² šíře 150 cm metráž</PRODUCTNAME>
-    <PRODUCT>Dětské látky Bavlněná vaflovina hořčicová 240 g/m² šíře 150 cm metráž</PRODUCT>
-    <DESCRIPTION>Bavlněná vaflovina – hořčicová
-Kvalitní bavlněná vaflovina v hořčicové barvě zaujme svou charakteristickou plastickou strukturou připomínající drobné vafličky. Materiál je příjemný na dotek, prodyšný a dobře savý, díky čemuž nabízí široké možnosti využití při šití pro děti i dospělé.
-Vaflovina je oblíbená především pro svůj krásný strukturovaný vzhled a praktické vlastnosti. Je měkká, vzdušná a díky své savosti se skvěle hodí také na výrobky, které přicházejí do kontaktu s vodou.
-Výrazná hořčicová barva působí hřejivě, přírodně a originálně. Krásně se kombinuje s béžovou, smetanovou, hnědou, režnou, starozelenou, šedou i dalšími zemitými a neutrálními odstíny.
-Z hořčicové bavlněné vafloviny můžete ušít například ručníky, osušky, župany, zavinovačky, dečky, bryndáčky, přebalovací podložky, dětské oblečení, košíky, organizéry i nejrůznější bytové a dětské doplňky.
-Příjemný a savý bavlněný materiál
-Vaflovina v sobě spojuje příjemný bavlněný materiál s výraznou plastickou strukturou . Díky své prodyšnosti a savosti je praktická pro každodenní použití a zároveň krásně vypadá i bez dalších vzorů.
-Proč si tuto vaflovinu zamilujete?
-příjemná a měkká na dotek
-bavlněný materiál
-prodyšná a vzdušná
-dobře savá
-charakteristická vaflová struktura
-hřejivá a výrazná hořčicová barva
-krásný strukturovaný vzhled
-široké možnosti využití
-vhodná na dětské výrobky, oblečení i bytový textil
-Údržba
-Praní maximálně na 30 °C .
-Nebělit.
-Chemicky nečistit.
-Hořčicová bavlněná vaflovina je skvělou volbou, pokud hledáte příjemnou, savou a krásně strukturovanou látku. Hřejivý hořčicový odstín krásně vynikne na osuškách, županech, zavinovačkách, dětských doplňcích i nejrůznějších originálních výrobcích do domácnosti.</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/bavlnena-vaflovina-horcicova/</URL>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/17027_e5f8892914ca86-wf-47-2.jpg?6901115e</IMGURL>
-    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/17027-1_75f880dbe07ea6-wf-47.jpg?6901115e</IMGURL_ALTERNATIVE>
-    <PRICE_VAT>249,00</PRICE_VAT>
-    <VAT>21%</VAT>
-    <PARAM>
-        <PARAM_NAME>Materiál</PARAM_NAME>
-        <VAL>bavlna</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Gramáž</PARAM_NAME>
-        <VAL>240 g/m²</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Šířka</PARAM_NAME>
-        <VAL>150 cm</VAL>
-    </PARAM>
-    <MANUFACTURER>Dětské látky</MANUFACTURER><CATEGORYTEXT>Heureka.cz | Hobby | Galanterie a metráž | Metráž</CATEGORYTEXT>
-    <ISBN>P00282</ISBN>
-
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>Barva</PARAM_NAME><VAL>žlutá</VAL></PARAM><PARAM><PARAM_NAME>Vzor</PARAM_NAME><VAL>jednobarevný</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
     <ITEM_ID>P00281</ITEM_ID>
     <PRODUCTNAME>Dětské látky Mušelín starorůžový 140 g/m² šíře 135 cm metráž</PRODUCTNAME>
     <PRODUCT>Dětské látky Mušelín starorůžový 140 g/m² šíře 135 cm metráž</PRODUCT>
@@ -24722,70 +24535,6 @@ Heboučká Minky v něžné světle růžové barvě, která dodá vašim výrob
     </DELIVERY>
     <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
-    <ITEM_ID>17837</ITEM_ID>
-    <PRODUCTNAME>Dětské látky Nepromokavý polyester kočárkovina, černá srdíčka na bílém podkladu, šíře 160 cm 150 g/m² metráž</PRODUCTNAME>
-    <PRODUCT>Dětské látky Nepromokavý polyester kočárkovina, černá srdíčka na bílém podkladu, šíře 160 cm 150 g/m² metráž</PRODUCT>
-    <DESCRIPTION>Kočárkovina z nepromokavého polyesteru s jemným vzorem černých srdíček na bílém podkladu je praktická, odolná a zároveň stylová látka, která se skvěle hodí pro každodenní použití. Díky svému nadčasovému designu působí elegantně a snadno se kombinuje s dalšími materiály.
-Tato nepromokavá látka ze 100% polyesteru je oblíbená mezi švadlenami i kreativci. Dobře se šije, drží tvar a zároveň je lehká, ale velmi pevná. Vodoodpudivá úprava zajišťuje ochranu proti vlhkosti, takže je ideální pro výrobky, které přicházejí do kontaktu s nepříznivým počasím nebo častým používáním.
-Na co se kočárkovina nejčastěji používá
-Nepromokavý polyester je ideální jako:
-látka na tašky a nákupní tašky
-látka na batohy a vaky
-materiál na fusaky do kočárku
-látka na rukávníky na kočárek
-organizéry do kočárku
-obaly a ochranné doplňky
-pelíšky nebo podložky pro domácí mazlíčky
-Díky své odolnosti je vhodná pro výrobky, které jsou vystavené vlhkosti, špíně i každodennímu používání.
-Hlavní vlastnosti kočárkoviny
-materiál: 100 % polyester
-voděodolná / nepromokavá úprava
-pevná a odolná tkanina
-lehký a praktický materiál
-snadná údržba
-dlouhá životnost
-vhodná pro domácí i profesionální šití
-Proč zvolit tuto kočárkovinu
-Pokud hledáte kvalitní nepromokavou látku s univerzálním a elegantním vzorem, černá srdíčka na bílém podkladu jsou skvělou volbou. Spojuje praktické vlastnosti s jednoduchým designem, který nikdy nevyjde z módy.
-Materiál: 100 % polyester Šíře látky: 160 cm</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/kocarkovina-srdicka/</URL>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/17837_o61d2db587bd2b-srdicka-1.jpg?69b94556</IMGURL>
-    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/17837-1_v61d2db5defd8b-srdicka-promo.jpg?69b94556</IMGURL_ALTERNATIVE>
-    <PRICE_VAT>319,00</PRICE_VAT>
-    <VAT>21%</VAT>
-    <PARAM>
-        <PARAM_NAME>Materiál</PARAM_NAME>
-        <VAL>polyester</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Gramáž</PARAM_NAME>
-        <VAL>150 g/m²</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Šířka</PARAM_NAME>
-        <VAL>155 cm</VAL>
-    </PARAM>
-    <MANUFACTURER>Dětské látky</MANUFACTURER><CATEGORYTEXT>Heureka.cz | Hobby | Galanterie a metráž | Metráž</CATEGORYTEXT>
-
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <ACCESSORY>P00679</ACCESSORY>
-    <ACCESSORY>P00481</ACCESSORY>
-    <ACCESSORY>P00281</ACCESSORY>
-    <ACCESSORY>P00169</ACCESSORY>
-<PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
     <ITEM_ID>P01270</ITEM_ID>
     <PRODUCTNAME>Dětské látky Bavlněný fleece premium navy (temně modrá) 260 g/m² šíře 150 cm metráž</PRODUCTNAME>
     <PRODUCT>Dětské látky Bavlněný fleece premium navy (temně modrá) 260 g/m² šíře 150 cm metráž</PRODUCT>
@@ -27246,7 +26995,7 @@ S kočárkovinou Medvídci s hvězdičkami na béžové ušijete sladěné dopl�
     <MANUFACTURER>Dětské látky</MANUFACTURER><CATEGORYTEXT>Heureka.cz | Hobby | Galanterie a metráž | Metráž</CATEGORYTEXT>
     <ISBN>P01119</ISBN>
 
-    <DELIVERY_DATE />
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <DELIVERY>
         <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
         <DELIVERY_PRICE>95,00</DELIVERY_PRICE>

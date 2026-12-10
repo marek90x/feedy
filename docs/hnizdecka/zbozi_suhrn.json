@@ -5,7 +5,7 @@
  "den": "2026-12-10",
  "doplnky": {
   "darcek_text": 125,
-  "vlastny_text": 1099
+  "vlastny_text": 1098
  },
  "dostupnost_nezmenena": [
   "4771_S ?"
@@ -32,7 +32,7 @@
   "Dětské zboží | Kojenecké potřeby | Hnízdečka pro miminka": 66,
   "Dětské zboží | Kojenecké potřeby | Hračky pro kojence | Hrací deky": 6,
   "Dětské zboží | Kojenecké potřeby | Kojenecké lahve a příslušenství | Pítka pro děti": 2,
-  "Dětské zboží | Kojenecké potřeby | Kojení a výživa | Bryndáky": 30,
+  "Dětské zboží | Kojenecké potřeby | Kojení a výživa | Bryndáky": 29,
   "Dětské zboží | Kojenecké potřeby | Kojení a výživa | Dětské nádobí | Dětské jídelní sady": 2,
   "Dětské zboží | Kojenecké potřeby | Kojení a výživa | Kojicí polštáře": 7,
   "Dětské zboží | Kojenecké potřeby | Spací pytle pro miminka": 12,
@@ -75,13 +75,13 @@
  },
  "klient": "hnizdecka",
  "opravy": {
-  "dodanie_mapa": 999,
-  "doplnene_MANUFACTURER": 1177,
+  "dodanie_mapa": 997,
+  "doplnene_MANUFACTURER": 1176,
   "ean_odstraneny": 0,
   "html_v_nazve": 0,
   "html_v_popise": 0,
   "kod_v_nazve": 0,
-  "param_doplneny": 971,
+  "param_doplneny": 969,
   "popis_doplneny": 0
  },
  "platforma": "zbozi",
@@ -98,6 +98,6 @@
    "5465"
   ]
  },
- "vystup_ponuk": 1199,
- "zdroj_ponuk": 1205
+ "vystup_ponuk": 1198,
+ "zdroj_ponuk": 1204
 }
