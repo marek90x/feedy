@@ -74,6 +74,7 @@
  },
  "klient": "hnizdecka",
  "opravy": {
+  "dodanie_mapa": 999,
   "doplnene_MANUFACTURER": 1177,
   "ean_odstraneny": 0,
   "html_v_nazve": 0,
