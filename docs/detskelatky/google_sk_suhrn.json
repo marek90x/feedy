@@ -9,15 +9,15 @@
   "nazov_prefix": 403,
   "nazov_z_feedu": 0,
   "preorder_bez_datumu": 0,
-  "preorder_datum_doplneny": 19,
+  "preorder_datum_doplneny": 20,
   "skupina_zrusena": 579,
   "znacka_doplnena": 582
  },
  "platforma": "google",
  "sklad": {
-  "in stock": 509,
+  "in stock": 508,
   "out of stock": 57,
-  "preorder": 19
+  "preorder": 20
  },
  "stitky": {},
  "vyradene": {
@@ -50,6 +50,7 @@
    "17965",
    "17966",
    "17968",
+   "P01297",
    "P01298"
   ]
  },

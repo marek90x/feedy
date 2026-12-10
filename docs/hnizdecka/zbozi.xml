@@ -228,7 +228,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Hnízdečko pro miminko - béžové s puntíky</PRODUCTNAME>
     <DESCRIPTION>Materiál: 50% bavlna, 50% polyester
@@ -399,7 +399,7 @@ Díky snímatelnému potahu na zip můžete zavinovačku snadno udržovat v čis
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Stabilizační polštářek - vlastní design</PRODUCTNAME>
     <DESCRIPTION>Stabilizační polštářek pro miminko – andělská křídla na míru podle vašeho stylu
@@ -2811,7 +2811,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Nepadací dečka do kočárku - vlastní design</PRODUCTNAME>
     <DESCRIPTION>Nepadací deka do kočárku je praktický a zároveň krásný doplněk, který zajistí miminku teplo i pohodlí při každé procházce. Díky promyšlenému střihu deka dobře drží na místě, neklouže a snadno se přizpůsobí vašemu kočárku.
@@ -3686,7 +3686,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Prostěradlo do kočárku / mojžíšovo koše - zajíčci</PRODUCTNAME>
     <DESCRIPTION>Prostěradlo do kočárku / Mojžíšova košíku – zajíčci
@@ -3966,7 +3966,7 @@ Materiál tvoří 50 % bavlna a 50 % polyester, výplň je z hypoalergenníh
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Vaflová osuška s oušky - béžová s puntíky</PRODUCTNAME>
     <DESCRIPTION>Nejen že roztomilé osušky dětem neskutečně sluší, ale jsou také velmi funkční. Díky jemné, velmi savé vaflovině miminko krásně usušíte a zároveň udržíte stále v teple. Materiál je velmi jemný, nadýchaný a navíc zklidňuje pokožku po koupeli.
@@ -4262,7 +4262,7 @@ Doporučuji</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Rukávník - vlastní design</PRODUCTNAME>
     <DESCRIPTION>Stylový a funkční doplněk, který udrží vaše ruce krásně v teple během procházek s miminkem. Náš rukávník je ušitý z pevného, kvalitního materiálu, který odolá jak větru, tak dešti i sněhu.
@@ -5077,7 +5077,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka - pudrová s puntíky</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -5118,7 +5118,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka - šedá s puntíky</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -5157,7 +5157,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka - růžová s puntíky</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -5196,7 +5196,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka - mentolová s puntíky</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -5235,7 +5235,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka - béžová s puntíky</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -5275,7 +5275,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka - béžová s medvídky</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -5325,7 +5325,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Set do postýlky - starozelený</PRODUCTNAME>
     <DESCRIPTION>Set do postýlky se skládá z hnízdečka, zavinovačky a copánkového mantinelu v kombinaci starozelené vafloviny a prémiové bavlny s puntíky.
@@ -5357,7 +5357,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>zelená</VAL></PARAM><PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>zelená</VAL></PARAM><PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Zimní fusak - květinky na modré</PRODUCTNAME>
     <DESCRIPTION>Krásně teploučký a hřejivý fusak do kočárku, který krásně zahřeje miminko a potěší maminku svým krásným designem a funkčností. Fusak využijete jak v korbičce, tak i ve sportovním kočárku.
@@ -7318,7 +7318,7 @@ Výplň : Duté vlákno + vatelín</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>polštářový</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>polštářový</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Dárkový poukaz Hodnota poukazu: 500,-</PRODUCTNAME>
     <DESCRIPTION>Dárkový poukaz pro miminko a maminku | 500 Kč / 1000 Kč / 2000 Kč
@@ -7415,7 +7415,7 @@ poukaz nelze kombinovat s aktuálními</DESCRIPTION>
         <PARAM_NAME>Hodnota poukazu</PARAM_NAME>
         <VAL>2000,-</VAL>
     </PARAM>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Capáčky pro miminko - bílé s medvídky Velikost: cca 0-6 měsíců (11cm)</PRODUCTNAME>
     <DESCRIPTION>Jak udržet nožičky v teple i v těch nejchladnějších dnech? Určitě hřejivými capáčky. Tyto naše mají navíc uvnitř krásně měkkoučký a hřejivý fleece, který zajistí naprosté pohodlí.
@@ -8022,7 +8022,7 @@ Výplň : Duté vlákno + vatelín</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>plochý</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>plochý</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Rostoucí tepláčky baggy - medvídci Velikost: 56</PRODUCTNAME>
     <DESCRIPTION>Roztomilé tepláčky, které díky vysokým nápletům vašemu miminku dlouho vydrží. Tepláčky můžete zkombinovat i s čepičkou, nákrčníkem, nebo capáčky.
@@ -8755,7 +8755,7 @@ Doporučujeme praní na šetrný program při 30 °C, nesušit v sušičce. Tent
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Set do postýlky - béžový s plochým mantinelem</PRODUCTNAME>
     <DESCRIPTION>Tento elegantní set do postýlky v naší nejoblíbenější kombinaci černých puntíků a béžového velvetu je nadčasový a praktický zároveň. Je vhodný pro holčičku i chlapečka a díky použitým materiálům působí luxusně a zároveň jemně.
@@ -8789,7 +8789,7 @@ Materiál: 50 % bavlna, 50 % polyester Výplň: 100 % hypoalergenní duté
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>plochý</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>plochý</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Plochý mantinel - černý puntík s pudrovým velvetem</PRODUCTNAME>
     <DESCRIPTION>Plochý mantinel do dětské postýlky – praktická ochrana bez zbytečného objemu
@@ -10393,7 +10393,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Rostoucí tepláčky baggy - jemné květinky Velikost: 62</PRODUCTNAME>
     <DESCRIPTION>Roztomilé tepláčky, které díky vysokým nápletům vašemu miminku dlouho vydrží. Tepláčky můžete zkombinovat i s čepičkou, nebo čelenkou. Tepláčky jsou šité z příjemného, žebrovaného úpletu.
@@ -10859,7 +10859,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Beránková deka -  kytičky</PRODUCTNAME>
     <DESCRIPTION>Dětská beránková deka z prémiové bavlny a měkkého beránka – ideální pro miminko do postýlky i kočárku
@@ -11243,7 +11243,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>plochý</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>plochý</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Set do postýlky - světle šedý s plochým mantinelem</PRODUCTNAME>
     <DESCRIPTION>Set do postýlky v naší nejoblíbenější kombinaci černých puntíků a světle šedého velvetu. U zavinovačky si lze vybrat ze tří variant. Klasická zavinovačka, péřová, nebo nadýchaná á la péřová, která je na první pohled stejná jako péřová, ale je vhodná i pro alergiky.
@@ -11280,7 +11280,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>šedá</VAL></PARAM><PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>plochý</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>šedá</VAL></PARAM><PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>plochý</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Mušelínové pončo - holčičí medvídci</PRODUCTNAME>
     <DESCRIPTION>Co obléknout malé vodomilce, když vyleze z vody? Ručník z ní za chvilku sklouzne a klasický župan může být v teplých dnech zbytečně hřejivý. 🤎 Mušelínové pončo je proto skvělým pomocníkem na léto, dovolenou i každé koupání.
@@ -15001,7 +15001,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>šedá</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>šedá</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Dárková krabička - holčičí medvídci</PRODUCTNAME>
     <DESCRIPTION>Rozněžněte nastávající nebo čerstvou maminku krásným, roztomilým a zároveň praktickým dárkem pro její malou holčičku. 🌸 Jednotlivé kousky jsme za Vás sladili do něžného motivu holčičích medvídků a vše krásně zabalili do elegantní papírové dárkové krabičky.
@@ -15508,7 +15508,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Capáčky pro miminko - beránkové hnědé Velikost: cca 0-6 měsíců (11cm)</PRODUCTNAME>
     <DESCRIPTION>Hřejivé capáčky pro miminka – měkoučké pohodlí do chladných dnů
@@ -15769,7 +15769,7 @@ Certifikace : Certifikace : Oeko - Tex</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>do kočárku</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>do kočárku</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>CHILDHOME PŘEBALOVACÍ TAŠKA MOMMY BAG CANVAS LEOPARD</PRODUCTNAME>
     <DESCRIPTION>Childhome Přebalovací taška Mommy Bag Canvas Leopard
@@ -15815,7 +15815,7 @@ Rozměry: 55 x 30 x 40 cm</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>CHILDHOME CESTOVNÍ TAŠKA FAMILY BAG CANVAS BLACK</PRODUCTNAME>
     <DESCRIPTION>Childhome Cestovní taška Family Bag Canvas Black
@@ -16084,7 +16084,7 @@ Tento praktický a stylový set do postýlky je ideální volbou pro výbavičku
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Hřejivý rukávník - černý s hnědou kožešinou</PRODUCTNAME>
     <DESCRIPTION>Stylový a funkční doplněk, který udrží vaše ruce krásně v teple během procházek s miminkem. Náš rukávník je ušitý z pevného, kvalitního materiálu, který odolá jak větru, tak dešti i sněhu.
@@ -16369,7 +16369,7 @@ Rozměry: 55 x 30 x 40 cm</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Little Dutch Láhev na pití 400 ml Květiny a motýli</PRODUCTNAME>
     <DESCRIPTION>Little Dutch Láhev na pití 400 ml Květiny a motýli
@@ -16605,7 +16605,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Beránková deka - pudrová vafle</PRODUCTNAME>
     <DESCRIPTION>Dětská beránková deka z bavlněné vafloviny a měkkého beránka – hebkost a styl v jednom
@@ -17000,7 +17000,7 @@ Tato podložka s dekou do kočárku je skvělým řešením pro zimní i podzimn
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Podložka do sportovního kočárku s připínací dekou - jemné květy s pudrovým fleecem</PRODUCTNAME>
     <DESCRIPTION>Podložka do sportovního kočárku s hřejivou dekou na zip je praktický doplněk, který zajistí vašemu miminku maximální pohodlí a teplo při každé procházce. Ideální volba pro rodiče, kteří chtějí ochránit svůj kočárek před opotřebením a zároveň dopřát dítěti měkké a komfortní sezení.
@@ -17042,7 +17042,7 @@ Tato podložka s dekou do kočárku je skvělým řešením pro zimní i podzimn
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Podložka do sportovního kočárku s připínací dekou - jarní zahrada s prošívaným růžovým velvetem</PRODUCTNAME>
     <DESCRIPTION>Podložka do sportovního kočárku s hřejivou dekou na zip je praktický doplněk, který zajistí vašemu miminku maximální pohodlí a teplo při každé procházce. Ideální volba pro rodiče, kteří chtějí ochránit svůj kočárek před opotřebením a zároveň dopřát dítěti měkké a komfortní sezení.
@@ -17085,7 +17085,7 @@ Tato podložka s dekou do kočárku je skvělým řešením pro zimní i podzimn
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Podložka do sportovního kočárku s připínací dekou - vlastní design</PRODUCTNAME>
     <DESCRIPTION>Podložka do sportovního kočárku s hřejivou dekou na zip – na míru podle vašeho designu Dopřejte svému miminku pohodlí a teplo při každé procházce a zároveň si navrhněte vzhled podle vlastních představ. V našem konfigurátoru si vyberete látky i barevné kombinace, které ladí k vašemu kočárku.
@@ -17139,7 +17139,7 @@ Navrhněte si svůj vlastní design a získejte jedinečnou podložku s dekou do
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Zimní čepička pro miminko - Teddy smetanová Velikost čepičky: 35 (0-2měsíce)</PRODUCTNAME>
     <DESCRIPTION>Krásná čepička z hřejivého teddy beránka, která miminko nejen zahřeje, ale zaručeně bude i krásně slušet :). Díky jedinečnému střihu s dolním lemem čepička po hlavičce neklouže a krásně drží tam, kde má.
@@ -18446,7 +18446,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>šedá</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>šedá</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka - elegantní květy na bílé</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -18485,7 +18485,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>bílá</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>bílá</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka s knoflíkem - teddy girl s pudrovým velvetem</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -18525,7 +18525,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová bavlněná zavinovačka - vaflová béžová s ovečkami</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -18565,7 +18565,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka - béžová s bílou bavlnou s béžovými puntíky</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -18604,7 +18604,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Nadýchaná zavinovačka á la péřová - béžová s medvídky</PRODUCTNAME>
     <DESCRIPTION>🍼 Zavinovačka pro miminko s antialergenní výplní a snímatelným potahem
@@ -20155,7 +20155,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Capáčky pro miminko - vaflové starorůžové Velikost: cca 0-6 měsíců (11cm)</PRODUCTNAME>
     <DESCRIPTION>Jak udržet nožičky v teple i v těch nejchladnějších dnech? Určitě hřejivými capáčky. Tyto naše mají navíc uvnitř krásně měkkoučký a hřejivý fleece, který zajistí naprosté pohodlí.
@@ -21216,7 +21216,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Dárková krabička - kytičky</PRODUCTNAME>
     <DESCRIPTION>Rozněžněte nastávající nebo čerstvou maminku krásným, něžným a zároveň praktickým dárkem pro její miminko. 🌸 Jednotlivé kousky jsme za Vás sladili do jemného květinového designu a vše krásně zabalili do elegantní papírové dárkové krabičky.
@@ -21560,7 +21560,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Hnízdečko pro miminko - světle modré se spícími medvídky</PRODUCTNAME>
     <DESCRIPTION>Materiál: 50% bavlna, 50% polyester
@@ -21630,7 +21630,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>modrá</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>modrá</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka - světle modrá se spícími medvídky</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -21672,7 +21672,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>modrá</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>modrá</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová bavlněná zavinovačka - smetanová s lesními zvířátky</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -21712,7 +21712,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Set do postýlky - světle modrý s medvídky</PRODUCTNAME>
     <DESCRIPTION>Set do postýlky v naší oblíbené kombinaci roztomilých medvídků a světle modré vafle. U zavinovačky si lze vybrat ze tří variant. Klasická zavinovačka, péřová, nebo nadýchaná á la péřová, která je na první pohled stejná jako péřová, ale je vhodná i pro alergiky.
@@ -21746,7 +21746,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>modrá</VAL></PARAM><PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>modrá</VAL></PARAM><PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Set do postýlky - starozelený s medvídky s copánkovým mantinelem</PRODUCTNAME>
     <DESCRIPTION>Set do postýlky pro miminko - prémiová bavlna s medvídky a starozelené vafle
@@ -21780,7 +21780,7 @@ Výplň: 100% hypoalergenní duté vlákno +</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>zelená</VAL></PARAM><PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>cop</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>zelená</VAL></PARAM><PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>cop</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Set do postýlky - pudrový s medvídky</PRODUCTNAME>
     <DESCRIPTION>Set do postýlky v roztomilém vzoru v kombinaci se sametovým velvetem. U zavinovačky si lze vybrat ze tří variant. Klasická zavinovačka, péřová, nebo nadýchaná á la péřová, která je na první pohled stejná jako péřová, ale je vhodná i pro alergiky.
@@ -21812,7 +21812,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Set do postýlky - růžový s jarní zahradou</PRODUCTNAME>
     <DESCRIPTION>Set do postýlky se skládá z krásného hnízdečka, zavinovačky (vyberte druh) a plochého mantinelu v kombinaci růžové vafloviny a prémiové bavlny. Hnízdečko má rozměr ležící plochy 70x35 cm.
@@ -21843,7 +21843,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Hnízdečko pro miminko - vaflové starozelené s medvídky</PRODUCTNAME>
     <DESCRIPTION>Materiál: 100% bavlna
@@ -21954,7 +21954,7 @@ Certifikace : Oeko -</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>zelená</VAL></PARAM><PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>polštářový</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>zelená</VAL></PARAM><PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>polštářový</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Set do postýlky - béžový s medvědy s klasickou, nebo péřovou zavinovačkou</PRODUCTNAME>
     <DESCRIPTION>Roztomilý set do postýlky s motivem medvídků v kombinaci s béžovým velvetem je ideální výbavou pro miminko od narození. Set obsahuje vše, co potřebujete pro bezpečný, měkký a stylový začátek – hnízdečko, copánkový mantinel a zavinovačku s možností výběru varianty.
@@ -21988,7 +21988,7 @@ Tento krásný set se vzorem</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Set do postýlky - šedo-růžový s klasickou, nebo péřovou zavinovačkou</PRODUCTNAME>
     <DESCRIPTION>Set do postýlky v jemné kombinaci pudrové, šedé a bílé. U zavinovačky si lze vybrat ze tří variant. Klasická zavinovačka, péřová, nebo nadýchaná á la péřová, která je na první pohled stejná jako péřová, ale je vhodná i pro alergiky.
@@ -22021,7 +22021,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Set do postýlky - světle šedý s medvídky</PRODUCTNAME>
     <DESCRIPTION>Set do postýlky se skládá z krásného hnízdečka, zavinovačky (vyberte druh) a copánkového mantinelu o délce 1,8m v kombinaci světle šedé vafloviny a prémiové bavlny. Hnízdečko má rozměr ležící plochy 70x35 cm.
@@ -22051,7 +22051,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>šedá</VAL></PARAM><PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>šedá</VAL></PARAM><PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová bavlněná zavinovačka - bílá madeira s mušelínem</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -22090,7 +22090,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>bílá</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>bílá</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka - pudrová s pivoňkami</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -22130,7 +22130,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Dekorační polštářek - mickey bílý se starorůžovou mašlí</PRODUCTNAME>
     <DESCRIPTION>Dekorační polštářek Mickey s mašlí – roztomilý a stylový doplněk do vašeho interiéru
@@ -23041,7 +23041,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Hnízdečko pro miminko - vaflové béžové</PRODUCTNAME>
     <DESCRIPTION>Materiál: 100% bavlna
@@ -23138,7 +23138,7 @@ U zavinovačky je vždy automaticky látková mašle</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka - malinová se zvířátky</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -23179,7 +23179,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Hnízdečko pro miminko - vaflové setarozelené s puntíky</PRODUCTNAME>
     <DESCRIPTION>Materiál: 100% bavlna
@@ -23251,7 +23251,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Hnízdečko pro miminko - světle modré Teddy boy</PRODUCTNAME>
     <DESCRIPTION>Materiál: 50% bavlna, 50% polyester
@@ -23478,7 +23478,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>bílá</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>bílá</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Klasická zavinovačka - malinová s medvědími holčičkami</PRODUCTNAME>
     <DESCRIPTION>Materiál: 50% bavlna, 50% polyester
@@ -23816,7 +23816,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Pratelná vložka do hnízdečka - melinová s holčičími medvídky</PRODUCTNAME>
     <DESCRIPTION>Materiál - 50%bavlna + 50%polyester
@@ -24107,7 +24107,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Plochý mantinel - zajíčci s béžovou vaflí</PRODUCTNAME>
     <DESCRIPTION>Plochý mantinel do dětské postýlky – praktická ochrana bez zbytečného objemu
@@ -24356,7 +24356,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Jarní / podzimní fusak do kočárku - vlastní design</PRODUCTNAME>
     <DESCRIPTION>Vytvořte si fusak přesně podle vašich představ! Tento jarní fusak do kočárku vám nabízí možnost výběru látek jak na vnější, tak na vnitřní straně. Na výběr máte širokou paletu materiálů, jako je jemný mušelín, hřejivý minky, elegantní velvet nebo tradiční bavlna – všechno záleží na vašem vkusu a potřebách.
@@ -24870,7 +24870,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Přírodní pletená deka - pudrově růžová</PRODUCTNAME>
     <DESCRIPTION>Tato pletená deka z kvalitní kombinace 50 % bavlny a 50 % bambusu je ideální volbou pro celoroční použití. Díky své lehkosti, prodyšnosti a jemnosti je perfektní nejen pro chladnější dny, ale i pro teplé letní noci. Bambusové vlákno má vynikající schopnost regulovat teplotu, což znamená, že vás nebude přehřívat ani v horkých měsících. Navíc má antibakteriální vlastnosti, které udržují deku svěží a hygienickou. Tento materiál je šetrný k pokožce a zajišťuje pohodlí pro celou rodinu, včetně dětí a miminek, které si mohou užívat jeho příjemnou hebkost.
@@ -25186,7 +25186,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Klasická zavinovačka - malinová se zvířátky</PRODUCTNAME>
     <DESCRIPTION>Materiál: 50% bavlna, 50% polyester
@@ -25508,7 +25508,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Set do postýlky - vaflový růžový s puntíkem</PRODUCTNAME>
     <DESCRIPTION>Set do postýlky v elegantní kombinaci černého puntíků s růžovou vaflí. U zavinovačky si lze vybrat ze tří variant. Klasická zavinovačka, péřová, nebo nadýchaná á la péřová, která je na první pohled stejná jako péřová, ale je vhodná i pro alergiky.
@@ -25542,7 +25542,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Little Dutch Konvička na zalévání Forest Friends</PRODUCTNAME>
     <DESCRIPTION>Little Dutch Konvička na zalévání Forest Friends
@@ -26263,7 +26263,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Deka pro miminko - pudrová se zajíčky</PRODUCTNAME>
     <DESCRIPTION>Lehounká dečka bez zateplení s jemným motivem. Tato dečka může miminko doprovázet prakticky kdekoliv. Ať už doma v postýlce, v kočárku, v autě, nebo nadovolené. Použít můžete i jako hrací, či přebalovací podložku. Dečka má rozměr 70x100cm, takže děťátku nějakou dobu určitě vydrží:)
@@ -27965,7 +27965,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>hnědá</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>hnědá</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová bavlněná zavinovačka - podzimní lístky s mušelínem</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -28004,7 +28004,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Copánkový mantinel - podzimní lístky se starorůžovým a bílým velvetem</PRODUCTNAME>
     <DESCRIPTION>Copánkový mantinel do dětské postýlky – bezpečí, styl a pohodlí pro vaše miminko
@@ -28082,7 +28082,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová bavlněná zavinovačka - ovečky s béžovým mušelínem</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -28121,7 +28121,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Hnízdečko pro miminko - podzimní lístky s béžovou vaflí</PRODUCTNAME>
     <DESCRIPTION>Materiál: 100% bavlna
@@ -28227,7 +28227,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>hnědá</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>hnědá</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Pratelná vložka do hnízdečka - lístky s béžovou vaflí</PRODUCTNAME>
     <DESCRIPTION>Materiál - 100%bavlna
@@ -28550,7 +28550,7 @@ Tento set obsahuje základní výbavu pro miminko na jednom místě, která by r
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Plochý mantinel - černý puntík se světle šedým velvetem</PRODUCTNAME>
     <DESCRIPTION>Plochý mantinel do dětské postýlky – praktická ochrana bez zbytečného objemu
@@ -29960,7 +29960,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>zelená</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>zelená</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Mušelínové prostěradlo do kočárku - béžové</PRODUCTNAME>
     <DESCRIPTION>Prostěradlo do kočárku nebo Mojžíšova košíku je základem pohodlí Vašeho miminka. 🤎 Béžové mušelínové prostěradlo je ušité ze 100% bavlny, která je krásně měkká, vzdušná a příjemná k citlivé dětské pokožce.
@@ -30360,7 +30360,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Beránková deka - medvídci na obláčku s bílým beránkem</PRODUCTNAME>
     <DESCRIPTION>Dětská beránková deka z prémiové bavlny a měkkého beránka – ideální pro miminko do postýlky i kočárku
@@ -30916,7 +30916,7 @@ Je ideální jako doplněk k našim domečkovým postýlkám a skvěle ladí s d
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Set do postýlky - béžový s medvídky na obláčku</PRODUCTNAME>
     <DESCRIPTION>Set do postýlky v roztomilém designu medvídků v kombinaci s elegantním béžovým velvetem přináší vše, co vaše miminko potřebuje pro klidný spánek a pohodlí. Součástí sady je:
@@ -30954,7 +30954,7 @@ Tento praktický a stylový set do postýlky je ideální volbou pro výbavičku
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Jarní / podzimní fusak do kočárku - béžová pletenina s bílým beránkem</PRODUCTNAME>
     <DESCRIPTION>Jarní fusak do kočárku s beránkem a béžovou pleteninou
@@ -31244,7 +31244,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Podložka do sportovního kočárku s připínací dekou - jarní zahrada s prošívaným šedým velvetem</PRODUCTNAME>
     <DESCRIPTION>Podložka do sportovního kočárku s hřejivou dekou na zip je praktický doplněk, který zajistí vašemu miminku maximální pohodlí a teplo při každé procházce. Ideální volba pro rodiče, kteří chtějí ochránit svůj kočárek před opotřebením a zároveň dopřát dítěti měkké a komfortní sezení.
@@ -31283,7 +31283,7 @@ Tato podložka s dekou do kočárku je skvělým řešením pro zimní i podzimn
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>šedá</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>šedá</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Zimní sada pro dívky - čepice a nákrčník s bambulí Bria - béžová Velikost: 44-46</PRODUCTNAME>
     <DESCRIPTION>Zimní sada pro dívky: čepice a nákrčník Bria
@@ -31886,7 +31886,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Plenkovník - sušené kvítí</PRODUCTNAME>
     <DESCRIPTION>Plenkovník je nepostradatelným a velmi praktickým pomocníkem, při každodenní péči o miminko. Ideální na cestování s kočárkem, na výlety, nebo třeba k doktorovi. Všechno budete mít hezky na jednom místě a při ruce.:)
@@ -32309,7 +32309,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová bavlněná zavinovačka - lístky s béžovým mušelínem</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -32348,7 +32348,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Set do postýlky - béžový s bílou bavlnou</PRODUCTNAME>
     <DESCRIPTION>Set do postýlky pro miminko s copánkovým mantinelem v sobě spojuje jemnost, bezpečí a nadčasový design. Kombinace béžové vaflové látky a bílé bavlny působí elegantně a čistě, zatímco cop se srdíčky dodává setu něžný detail, který si zamilujete.
@@ -32393,7 +32393,7 @@ Výplň: 100%</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>materiál potahu</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Superballoon Dekorační závěsný balón - šedo-bílý Velikost balonku: S - 28cm x 16cm</PRODUCTNAME>
     <DESCRIPTION>Oživte dětský pokojíček originální dekorací – závěsným dekoračním horkovzdušným balónem. Tato jedinečná dekorace do pokojíčku pro miminko i větší děti vnese do interiéru hravou atmosféru, kouzlo dobrodružství a pocit lehkosti. Balon se skvěle hodí jako závěsná dekorace nad postýlku, kolébku nebo hrací koutek, a to jak do boho stylu, skandinávského interiéru, tak i do moderně laděného pokoje.
@@ -32484,7 +32484,7 @@ Dostupný v různých velikostech – skvěle vypadají i ve více kusech vedle<
         <PARAM_NAME>Velikost balonku</PARAM_NAME>
         <VAL>L - 50cm x 30cm</VAL>
     </PARAM>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Superballoon Dekorační závěsný balón - šedo-bílo-růžový Velikost balonku: S - 28cm x 16cm</PRODUCTNAME>
     <DESCRIPTION>Oživte dětský pokojíček originální dekorací – závěsným dekoračním horkovzdušným balónem. Tato jedinečná dekorace do pokojíčku pro miminko i větší děti vnese do interiéru hravou atmosféru, kouzlo dobrodružství a pocit lehkosti. Balon se skvěle hodí jako závěsná dekorace nad postýlku, kolébku nebo hrací koutek, a to jak do boho stylu, skandinávského interiéru, tak i do moderně laděného pokoje.
@@ -32614,7 +32614,7 @@ Dostupný v různých velikostech – skvěle vypadají i ve více kusech vedle<
         <PARAM_NAME>Velikost balonku</PARAM_NAME>
         <VAL>L - 50cm x 30cm</VAL>
     </PARAM>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Superballoon Dekorační závěsný balón - béžovo-smetanový Velikost balonku: S - 28cm x 16cm</PRODUCTNAME>
     <DESCRIPTION>Oživte dětský pokojíček originální dekorací – závěsným dekoračním horkovzdušným balónem. Tato jedinečná dekorace do pokojíčku pro miminko i větší děti vnese do interiéru hravou atmosféru, kouzlo dobrodružství a pocit lehkosti. Balon se skvěle hodí jako závěsná dekorace nad postýlku, kolébku nebo hrací koutek, a to jak do boho stylu, skandinávského interiéru, tak i do moderně laděného pokoje.
@@ -32707,7 +32707,7 @@ Dostupný v různých velikostech – skvěle vypadají i ve více kusech vedle<
         <PARAM_NAME>Velikost balonku</PARAM_NAME>
         <VAL>L - 50cm x 30cm</VAL>
     </PARAM>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Superballoon Dekorační závěsný balón - růžovo-bílý Velikost balonku: M - 33cm x 20cm</PRODUCTNAME>
     <DESCRIPTION>Oživte dětský pokojíček originální dekorací – závěsným dekoračním horkovzdušným balónem. Tato jedinečná dekorace do pokojíčku pro miminko i větší děti vnese do interiéru hravou atmosféru, kouzlo dobrodružství a pocit lehkosti. Balon se skvěle hodí jako závěsná dekorace nad postýlku, kolébku nebo hrací koutek, a to jak do boho stylu, skandinávského interiéru, tak i do moderně laděného pokoje.
@@ -32796,7 +32796,7 @@ Dostupný v různých velikostech – skvěle vypadají i ve více kusech vedle<
         <PARAM_NAME>Velikost balonku</PARAM_NAME>
         <VAL>L - 50cm x 30cm</VAL>
     </PARAM>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Little Dutch Stojan na cukroví s doplňky dřevěný</PRODUCTNAME>
     <DESCRIPTION>Little Dutch Stojan na cukroví s doplňky dřevěný
@@ -34106,7 +34106,7 @@ Materiál tvoří 50 % bavlna a 50 % polyester, výplň je z hypoalergenníh
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka - spící lesní zvířátka</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -34146,7 +34146,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Copánkový mantinel - béžový s bílou vaflí a spícími lesními zvířátky</PRODUCTNAME>
     <DESCRIPTION>Copánkový mantinel do dětské postýlky – bezpečí, styl a pohodlí pro vaše miminko
@@ -34221,7 +34221,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka z jemného ultrasoftu s bílým mušelínem a volánkem</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -34260,7 +34260,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>bílá</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>bílá</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Hnízdečko pro miminko - béžový velvet s lístky</PRODUCTNAME>
     <DESCRIPTION>Materiál: 50% bavlna, 50% polyester
@@ -34902,7 +34902,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka - sušené kvítí s béžovým velvetem</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -34941,7 +34941,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka - labutě s pudrovou bavlnou</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -34980,7 +34980,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka - béžová s medvědy</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -35019,7 +35019,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová bavlněná zavinovačka - starozelená se zvířátky</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -35058,7 +35058,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>zelená</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>zelená</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Beránková deka -  škola kouzel s hnědým beránkem</PRODUCTNAME>
     <DESCRIPTION>Dětská beránková deka z prémiové bavlny a měkkého beránka – ideální pro miminko do postýlky i kočárku
@@ -35570,7 +35570,7 @@ Druh</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>cop</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>cop</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Set do postýlky - podzimní lístky s tmavým starorůžovým velvetem</PRODUCTNAME>
     <DESCRIPTION>Set do postýlky se skládá z krásného hnízdečka a zavinovačky (vyberte druh) v kombinaci béžové vafloviny a bílé bavlny. Hnízdečko má rozměr ležící plochy 70x35 cm.
@@ -35601,7 +35601,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Nepropustný kryt na matraci - dětská postýlka</PRODUCTNAME>
     <DESCRIPTION>Nepropustný kryt na matraci do dětské postýlky
@@ -36238,7 +36238,7 @@ Materiál: 50 % bavlna, 50 % polyester Výplň: 100 % hypoalergenní duté
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>šedá</VAL></PARAM><PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>plochý</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>šedá</VAL></PARAM><PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>plochý</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Set do postýlky - podzimní lístky s pudrovým velvetem a copánkovým mantinelem</PRODUCTNAME>
     <DESCRIPTION>Set do postýlky v jemném vzoru v kombinaci s pudrovým velvetem. U zavinovačky si lze vybrat ze tří variant. Klasická zavinovačka, péřová, nebo nadýchaná á la péřová, která je na první pohled stejná jako péřová, ale je vhodná i pro alergiky.
@@ -36272,7 +36272,7 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>cop</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>cop</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Deka do vajíčka s obšitými otvory pro bezpečnostní pásy – karamelová s lístky</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 85x85 (+/- 3cm)
@@ -36984,7 +36984,7 @@ Tato podložka s dekou do kočárku je skvělým řešením pro zimní i podzimn
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>modrá</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>modrá</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Podložka do sportovního kočárku s připínací dekou - květy na černé s bordó plyšem</PRODUCTNAME>
     <DESCRIPTION>Podložka do sportovního kočárku s hřejivou dekou na zip je praktický doplněk, který zajistí vašemu miminku maximální pohodlí a teplo při každé procházce. Ideální volba pro rodiče, kteří chtějí ochránit svůj kočárek před opotřebením a zároveň dopřát dítěti měkké a komfortní sezení.
@@ -37023,7 +37023,7 @@ Tato podložka s dekou do kočárku je skvělým řešením pro zimní i podzimn
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Plenkovník - labutě a pivoňky</PRODUCTNAME>
     <DESCRIPTION>Plenkovník je praktickým pomocníkem, který by neměl chybět ve výbavičce žádné maminky. 🌸 Díky němu budete mít vše potřebné k přebalování miminka přehledně uložené na jednom místě a vždy po ruce.
@@ -37170,7 +37170,7 @@ Tato podložka s dekou do kočárku je skvělým řešením pro zimní i podzimn
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Madeirová čelenka - pudrově růžová</PRODUCTNAME>
     <DESCRIPTION>Stylová a hlavně pohodlná čelenka z madeirového úpletu, která Vaší princezně opravdu sedne. Uvázání je na mašli, takže lze libovolně stáhnout, podle obvodu hlavičky.
@@ -37283,7 +37283,7 @@ Tato podložka s dekou do kočárku je skvělým řešením pro zimní i podzimn
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Podložka do sportovního kočárku s připínací dekou - černý puntík s karamelovým velvetem</PRODUCTNAME>
     <DESCRIPTION>Podložka do sportovního kočárku s hřejivou dekou na zip je praktický doplněk, který zajistí vašemu miminku maximální pohodlí a teplo při každé procházce. Ideální volba pro rodiče, kteří chtějí ochránit svůj kočárek před opotřebením a zároveň dopřát dítěti měkké a komfortní sezení.
@@ -37322,7 +37322,7 @@ Tato podložka s dekou do kočárku je skvělým řešením pro zimní i podzimn
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Podložka do sportovního kočárku s připínací dekou - pivoňky s prošívaným velvetem</PRODUCTNAME>
     <DESCRIPTION>Podložka do sportovního kočárku s hřejivou dekou na zip je praktický doplněk, který zajistí vašemu miminku maximální pohodlí a teplo při každé procházce. Ideální volba pro rodiče, kteří chtějí ochránit svůj kočárek před opotřebením a zároveň dopřát dítěti měkké a komfortní sezení.
@@ -37361,7 +37361,7 @@ Tato podložka s dekou do kočárku je skvělým řešením pro zimní i podzimn
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Podložka do sportovního kočárku s připínací dekou - magnolie s bílou</PRODUCTNAME>
     <DESCRIPTION>Podložka do sportovního kočárku s hřejivou dekou na zip je praktický doplněk, který zajistí vašemu miminku maximální pohodlí a teplo při každé procházce. Ideální volba pro rodiče, kteří chtějí ochránit svůj kočárek před opotřebením a zároveň dopřát dítěti měkké a komfortní sezení.
@@ -37400,7 +37400,7 @@ Tato podložka s dekou do kočárku je skvělým řešením pro zimní i podzimn
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>bílá</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>bílá</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Bavlněný set do kočárku - pivoňky s růžovým mušelínem</PRODUCTNAME>
     <DESCRIPTION>Jemný bavlněný set do kočárku v kombinaci s vaflí je ideální volbou pro horké letní dny. Bavlna je jemná,měkká a vaflovina savá a extra příjemná hlavně v horkých dnech.
@@ -38263,7 +38263,7 @@ Tato podložka s dekou do kočárku je skvělým řešením pro zimní i podzimn
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Podložka do sportovního kočárku s připínací dekou - eukalypt</PRODUCTNAME>
     <DESCRIPTION>Podložka do sportovního kočárku s hřejivou dekou na zip je praktický doplněk, který zajistí vašemu miminku maximální pohodlí a teplo při každé procházce. Ideální volba pro rodiče, kteří chtějí ochránit svůj kočárek před opotřebením a zároveň dopřát dítěti měkké a komfortní sezení.
@@ -38302,7 +38302,7 @@ Tato podložka s dekou do kočárku je skvělým řešením pro zimní i podzimn
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Podložka do sportovního kočárku s připínací dekou - zajíček a měsíc s béžovou</PRODUCTNAME>
     <DESCRIPTION>Podložka do sportovního kočárku s hřejivou dekou na zip je praktický doplněk, který zajistí vašemu miminku maximální pohodlí a teplo při každé procházce. Ideální volba pro rodiče, kteří chtějí ochránit svůj kočárek před opotřebením a zároveň dopřát dítěti měkké a komfortní sezení.
@@ -38341,7 +38341,7 @@ Tato podložka s dekou do kočárku je skvělým řešením pro zimní i podzimn
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Mušelínový slintáček - náhodná barva/vzor</PRODUCTNAME>
     <DESCRIPTION>Mušelínové slintáčky pro miminka jsou dokonalým doplňkem pro každodenní nošení. Vyrobené z vysoce kvalitní mušelínové bavlny, tyto slintáčky jsou nejen neuvěřitelně měkké a jemné k citlivé dětské pokožce, ale i velmi savé a praktické. Skvěle absorbují vlhkost, což je ideální při slinění nebo při krmení. Díky lehkosti a prodyšnosti mušelínu udrží vaše miminko v pohodlí po celý den, aniž by se přehřálo.
@@ -38419,7 +38419,7 @@ Tato podložka s dekou do kočárku je skvělým řešením pro zimní i podzimn
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Mušelínová plenka - malá - náhodná barva</PRODUCTNAME>
     <DESCRIPTION />
@@ -41931,7 +41931,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová bavlněná zavinovačka - černý puntík se světle šedou vaflí</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -41970,7 +41970,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová bavlněná zavinovačka - černý puntík s pudrovým mušelínem</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -42009,7 +42009,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová bavlněná zavinovačka - světle šedá se zvířátky</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -42048,7 +42048,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>šedá</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>šedá</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová bavlněná zavinovačka - spící medvídci s béžovou bavlnou</PRODUCTNAME>
     <DESCRIPTION>Rozměr: 80x80 cm
@@ -42087,7 +42087,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Dětské mušelínové šatičky - jahůdky Velikost šatiček: 62-68</PRODUCTNAME>
     <DESCRIPTION>Letní bavlněné šatičky z mušelínu – lehké, vzdušné a pohodlné
@@ -43407,7 +43407,7 @@ Tento praktický a stylový set do postýlky je ideální volbou pro výbavičku
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>hnědá</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>hnědá</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Klasická zavinovačka - karamelová s medvídky s hvězdičkami</PRODUCTNAME>
     <DESCRIPTION>Materiál: 50% bavlna, 50% polyester
@@ -43486,7 +43486,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>hnědá</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>hnědá</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Hnízdečko pro miminko - karamelové s medvídky</PRODUCTNAME>
     <DESCRIPTION>Materiál: 50% bavlna, 50% polyester
@@ -44792,7 +44792,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>mocca</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>mocca</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Nepadací deka do vajíčka - béžové buklé s béžovým velvetem</PRODUCTNAME>
     <DESCRIPTION>Nepadací deka do vajíčka s uchycením na autosedačku
@@ -46517,7 +46517,7 @@ Materiál: 50 % bavlna, 50 % polyester Výplň: 100 % hypoalergenní duté
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>polštářový</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>typ mantinelu</PARAM_NAME><VAL>polštářový</VAL></PARAM><PARAM><PARAM_NAME>sada</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Hnízdečko pro miminko - béžové cappucino s medvídky</PRODUCTNAME>
     <DESCRIPTION>Materiál: 50% bavlna, 50% polyester
@@ -46622,7 +46622,7 @@ Každá zavinovačka s péřovou výplní má praktický snímatelný potah na z
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>mocca</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>mocca</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Cestovní přebalovací podložka - sušené kvítí</PRODUCTNAME>
     <DESCRIPTION>Přebalit miminko pohodlně a čistě, ať jste kdekoliv. 🤎 Cestovní přebalovací podložka s jemným motivem sušeného kvítí je praktickým pomocníkem na procházky, výlety, dovolenou i každodenní přebalování mimo domov.
@@ -47184,7 +47184,7 @@ Proč si naši podložku s dekou zamilujete?
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Podložka do sportovního kočárku s připínací dekou - Srdíčka s prošívaným béžovým velvetem</PRODUCTNAME>
     <DESCRIPTION>Podložka do sportovního kočárku s nepadací dekou na zip – Srdíčka s prošívaným béžovým velvetem
@@ -47224,7 +47224,7 @@ Proč si naši podložku s dekou</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM></SHOPITEM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Péřová zavinovačka - béžový velvet s béžovými lístky na bílé</PRODUCTNAME>
     <DESCRIPTION>Péřová zavinovačka – béžový velvet s béžovými lístky na bílé
@@ -47268,7 +47268,7 @@ Povlak: 50 % bavlna,</DESCRIPTION>
     </DELIVERY>
     <EXTRA_MESSAGE>free_gift</EXTRA_MESSAGE>
     <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
+<FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Hnízdečko pro miminko - hnědé vaflové s volánkem</PRODUCTNAME>
     <DESCRIPTION>Hnízdečko pro miminko – hnědé vaflové s volánkem
