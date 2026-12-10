@@ -5,7 +5,7 @@
   "5465",
   "631"
  ],
- "den": "2026-12-09",
+ "den": "2026-12-10",
  "kategoria": {
   "100": 8,
   "1242": 2,
@@ -68,8 +68,8 @@
  },
  "platforma": "google",
  "sklad": {
-  "in stock": 998,
-  "out of stock": 133,
+  "in stock": 997,
+  "out of stock": 134,
   "preorder": 199
  },
  "stitky": {
@@ -84,8 +84,8 @@
   },
   "custom_label_3": {
    "na_objednavku": 199,
-   "nedostupne": 133,
-   "skladem": 998
+   "nedostupne": 134,
+   "skladem": 997
   },
   "custom_label_4": {
    "cudzia_znacka": 169,

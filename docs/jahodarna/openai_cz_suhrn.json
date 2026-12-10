@@ -1,5 +1,5 @@
 {
- "den": "2026-12-09",
+ "den": "2026-12-10",
  "kategoria": {
   "Cibuloviny a hlízy": 1037,
   "Prostokořenné sazenice květin a trvalek": 206,
@@ -14,7 +14,7 @@
   "znacka_doplnena": 1494
  },
  "platforma": "openai",
- "pribudlo": 1,
+ "pribudlo": 0,
  "sklad": {
   "in_stock": 1550,
   "out_of_stock": 104
@@ -22,7 +22,7 @@
  "stiahnute_bez_dat": 0,
  "stiahnute_bez_dat_id": [],
  "stiahnute_out_of_stock": 104,
- "ubudlo": 3,
+ "ubudlo": 0,
  "v_kanali_id": [
   "1010",
   "1034",
