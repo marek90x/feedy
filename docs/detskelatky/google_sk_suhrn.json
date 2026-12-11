@@ -1,5 +1,5 @@
 {
- "den": "2026-12-10",
+ "den": "2026-12-11",
  "kategoria": {
   "(bez kategórie)": 585
  },
@@ -9,20 +9,15 @@
   "nazov_prefix": 403,
   "nazov_z_feedu": 0,
   "preorder_bez_datumu": 0,
-  "preorder_datum_doplneny": 21,
+  "preorder_datum_doplneny": 20,
   "skupina_zrusena": 579,
   "znacka_doplnena": 582
  },
  "platforma": "google",
- "poplach": {
-  "dovod": "po úprave ostalo 429 ponúk, minimum je 450",
-  "od": "2026-12-11 15:22 UTC",
-  "posledny": "2026-12-11 15:22 UTC"
- },
  "sklad": {
   "in stock": 505,
-  "out of stock": 59,
-  "preorder": 21
+  "out of stock": 60,
+  "preorder": 20
  },
  "stitky": {},
  "vyradene": {
@@ -41,7 +36,6 @@
    "P00974",
    "P00892",
    "P00832",
-   "16331",
    "P00482",
    "P01242",
    "P01245",
