@@ -1,35 +1,36 @@
 {
  "bez_popisu": [],
- "den": "2026-12-10",
+ "den": "2026-12-11",
  "kategoria": {
-  "Heureka.cz | Hobby | Galanterie a metráž | Metráž": 429,
-  "Heureka.cz | Hobby | Galanterie a metráž | Textilní galanterie | Měkká galanterie | Nášivky": 18,
-  "Heureka.cz | Hobby | Galanterie a metráž | Textilní galanterie | Měkká galanterie | Prýmky, stuhy, mašle, lemovky": 42,
+  "Heureka.cz | Hobby | Galanterie a metráž | Metráž": 365,
+  "Heureka.cz | Hobby | Galanterie a metráž | Textilní galanterie | Měkká galanterie | Nášivky": 16,
+  "Heureka.cz | Hobby | Galanterie a metráž | Textilní galanterie | Měkká galanterie | Prýmky, stuhy, mašle, lemovky": 34,
   "Heureka.cz | Hobby | Galanterie a metráž | Výplňový materiál": 2,
-  "Heureka.cz | Hobby | Zábava | Originální dárky | Dárkové poukazy": 6
+  "Heureka.cz | Hobby | Zábava | Originální dárky | Dárkové poukazy": 5
  },
  "klient": "detskelatky",
  "opravy": {
-  "doplnene_HEUREKA_CPC": 9,
+  "doplnene_HEUREKA_CPC": 10,
   "ean_odstraneny": 0,
   "html_v_nazve": 0,
-  "html_v_popise": 478,
-  "kod_v_nazve": 658,
-  "nazov_doplneny": 429,
-  "nazov_rucne": 17,
-  "param_doplneny": 760,
-  "param_premenovany": 1195,
-  "param_vyhodeny": 507,
-  "pole_vymazane": 857,
+  "html_v_popise": 406,
+  "kod_v_nazve": 556,
+  "nazov_doplneny": 365,
+  "nazov_rucne": 16,
+  "param_doplneny": 654,
+  "param_premenovany": 1023,
+  "param_vyhodeny": 431,
+  "pole_vymazane": 723,
   "popis_doplneny": 0
  },
  "platforma": "heureka",
  "vyradene": {
+  "URL nefunguje": 75,
   "doplatok dopravy, nie produkt": 1,
   "látky na objednávku (DELIVERY_DATE -1, všeobecný názov; Marek 12. 11.)": 378,
   "názov na webe patrí inému variantu (14. 11.: pejsci = Zaječí balerína, stuha starorůžová = béžová, vaflový béžový = Mauve, husa na zádech 12×12 = Husa s mládětem); vrátiť po oprave webu": 4,
   "střihy (Marek 12. 11.)": 7
  },
- "vystup_ponuk": 497,
+ "vystup_ponuk": 422,
  "zdroj_ponuk": 887
 }

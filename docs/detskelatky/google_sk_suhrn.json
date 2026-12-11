@@ -14,6 +14,11 @@
   "znacka_doplnena": 582
  },
  "platforma": "google",
+ "poplach": {
+  "dovod": "po úprave ostalo 429 ponúk, minimum je 450",
+  "od": "2026-12-11 15:22 UTC",
+  "posledny": "2026-12-11 15:22 UTC"
+ },
  "sklad": {
   "in stock": 505,
   "out of stock": 59,
