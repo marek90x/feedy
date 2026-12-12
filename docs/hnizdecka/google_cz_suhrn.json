@@ -1,12 +1,12 @@
 {
- "cas": "2026-12-11T19:41:20Z",
+ "cas": "2026-12-12T03:18:51Z",
  "chyba_v_zdroji": [
   "4078",
   "4323",
   "5465",
   "631"
  ],
- "den": "2026-12-11",
+ "den": "2026-12-12",
  "kategoria": {
   "100": 8,
   "1242": 2,
@@ -79,8 +79,8 @@
    "sety_hnizdecka": 109
   },
   "custom_label_2": {
-   "bez_predaja": 329,
-   "predava": 950,
+   "bez_predaja": 324,
+   "predava": 955,
    "top": 50
   },
   "custom_label_3": {
