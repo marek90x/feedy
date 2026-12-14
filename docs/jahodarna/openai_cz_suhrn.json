@@ -1,8 +1,8 @@
 {
- "cas": "2026-12-13T21:53:27Z",
- "den": "2026-12-13",
+ "cas": "2026-12-14T14:23:02Z",
+ "den": "2026-12-14",
  "kategoria": {
-  "Cibuloviny a hlízy": 1029,
+  "Cibuloviny a hlízy": 1038,
   "Prostokořenné sazenice květin a trvalek": 206,
   "Růže": 155,
   "Sazenice jahodníku": 131,
@@ -12,18 +12,18 @@
  "opravy": {
   "gtin_odstraneny": 9,
   "popis_z_parametrov": 0,
-  "znacka_doplnena": 1486
+  "znacka_doplnena": 1495
  },
  "platforma": "openai",
- "pribudlo": 0,
+ "pribudlo": 9,
  "sklad": {
-  "in_stock": 1542,
-  "out_of_stock": 112
+  "in_stock": 1551,
+  "out_of_stock": 111
  },
  "stiahnute_bez_dat": 0,
  "stiahnute_bez_dat_id": [],
- "stiahnute_out_of_stock": 112,
- "ubudlo": 4,
+ "stiahnute_out_of_stock": 111,
+ "ubudlo": 0,
  "v_kanali_id": [
   "1010",
   "1034",
@@ -1678,12 +1678,20 @@
   "9987",
   "9989",
   "9991",
-  "9992"
+  "9992",
+  "SET-HVEZDNIK-APPLEBLOSSOM-BILA",
+  "SET-HVEZDNIK-APPLEBLOSSOM-GRAFIT",
+  "SET-HVEZDNIK-AQUARO-BILA",
+  "SET-HVEZDNIK-AQUARO-GRAFIT",
+  "SET-HVEZDNIK-DOUBLEDREAM-BILA",
+  "SET-HVEZDNIK-DOUBLEDREAM-GRAFIT",
+  "SET-HVEZDNIK-PAPILIO-BILA",
+  "SET-HVEZDNIK-PAPILIO-GRAFIT"
  ],
  "vyradene": {
   "letničky nie sú trvalky": 12,
   "mimo vybraných kategórií": 2207,
-  "nie je skladom": 725,
+  "nie je skladom": 724,
   "príslušenstvo (náradie, hnojivá, kvetináče), nie rastliny": 8
  },
  "vyradene_id": {
@@ -1914,7 +1922,6 @@
    "79565",
    "79658",
    "78-3404",
-   "78-3413",
    "78-3415",
    "78-3417",
    "80114",
@@ -2439,10 +2446,10 @@
    "80520"
   ]
  },
- "vystup_ponuk": 1542,
- "zdroj_ponuk": 4494,
+ "vystup_ponuk": 1551,
+ "zdroj_ponuk": 4502,
  "znacky": {
-  "Jahodárna Brozany": 1486,
+  "Jahodárna Brozany": 1495,
   "Kordes Roses": 55,
   "SEMO": 1
  }

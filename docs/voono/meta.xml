@@ -36,7 +36,7 @@
       <g:additional_image_link>https://www.voono.cz/app/uploads/2026/08/37.png</g:additional_image_link>
       <g:additional_image_link>https://www.voono.cz/app/uploads/2026/03/benefity-cz-kondicioner.png</g:additional_image_link>
       <g:additional_image_link>https://www.voono.cz/app/uploads/2025/11/cz-keratin-benefit.png</g:additional_image_link>
-      <g:availability>out of stock</g:availability>
+      <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>2054.00 CZK</g:price>
       <g:sale_price>1643.00 CZK</g:sale_price>
@@ -1357,26 +1357,6 @@ Zlevněno z důvodu odchylky ve vůni, účinnost a složení beze změny.</g:de
       <g:price>299.00 CZK</g:price>
       <g:brand>VOONO</g:brand>
       <g:gtin>8595654000015</g:gtin>
-      <g:google_product_category>2814</g:google_product_category>
-      <g:product_type>Barvy na vlasy &gt; Henna</g:product_type>
-      <g:custom_label_0>bez akce</g:custom_label_0>
-      <g:custom_label_1>červená a měděná</g:custom_label_1>
-    </item>
-    <item>
-      <g:id>3797</g:id>
-      <g:item_group_id>3423</g:item_group_id>
-      <g:title>VOONO Henna barva na vlasy Copper 500 g s obalem</g:title>
-      <g:description>Oproti tmavšímu odstínu Orange budou tvoje vlasy výraznější, zářivější, naprosto ohnivé.</g:description>
-      <g:link>https://www.voono.cz/e-shop/vlasova-pece/barvy/henna-copper/?attribute_pa_baleni=s-obalem&amp;attribute_pa_objem=500-g</g:link>
-      <g:image_link>https://www.voono.cz/app/uploads/2023/11/coppe500g_bila_odraz-3.png</g:image_link>
-      <g:additional_image_link>https://www.voono.cz/app/uploads/2025/05/voono-bannery-pro-e-shop-vlasy-usp-barvy-cz.png</g:additional_image_link>
-      <g:additional_image_link>https://www.voono.cz/app/uploads/2024/01/henna-copper.jpg</g:additional_image_link>
-      <g:additional_image_link>https://www.voono.cz/app/uploads/2017/05/navrh-bez-nazvu-17.png</g:additional_image_link>
-      <g:availability>out of stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:price>649.00 CZK</g:price>
-      <g:brand>VOONO</g:brand>
-      <g:gtin>8595654000343</g:gtin>
       <g:google_product_category>2814</g:google_product_category>
       <g:product_type>Barvy na vlasy &gt; Henna</g:product_type>
       <g:custom_label_0>bez akce</g:custom_label_0>

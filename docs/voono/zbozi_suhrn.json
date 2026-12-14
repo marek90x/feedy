@@ -1,13 +1,13 @@
 {
  "bez_popisu": [],
- "cas": "2026-12-13T21:58:18Z",
- "den": "2026-12-13",
+ "cas": "2026-12-14T14:27:14Z",
+ "den": "2026-12-14",
  "doplnky": {
   "darcek": 7,
-  "doprava_platena": 79,
+  "doprava_platena": 78,
   "doprava_zdarma": 15,
   "povodna_cena": 8,
-  "productno": 91
+  "productno": 90
  },
  "kategoria": {
   "Kosmetika a drogerie | Kosmetika | Kosmetické sady": 7,
@@ -18,7 +18,7 @@
   "Kosmetika a drogerie | Kosmetika | Pleťová kosmetika | Čištění a odličování pleti a očí | Odličování pleti a očí | Odličovače": 1,
   "Kosmetika a drogerie | Kosmetika | Pleťová kosmetika | Čištění a odličování pleti a očí | Čištění pleti a očí | Pleťové peelingy": 1,
   "Kosmetika a drogerie | Kosmetika | Pleťová kosmetika | Čištění a odličování pleti a očí | Čištění pleti a očí | Pleťové vody a tonika": 1,
-  "Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Barvy na vlasy": 40,
+  "Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Barvy na vlasy": 39,
   "Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Kondicionéry a balzámy": 8,
   "Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Stylingové přípravky": 2,
   "Kosmetika a drogerie | Kosmetika | Vlasová kosmetika | Vlasová regenerace": 9,
@@ -30,18 +30,20 @@
  "opravy": {
   "ean_odstraneny": 25,
   "ean_rucne": 2,
-  "html_v_nazve": 39,
-  "html_v_popise": 52,
-  "kod_v_nazve": 94,
-  "nazov_rozsireny": 186,
+  "html_v_nazve": 38,
+  "html_v_popise": 51,
+  "kod_v_nazve": 93,
+  "nazov_rozsireny": 184,
   "popis_doplneny": 42,
-  "sklad_z_webu": 3
+  "sklad_z_webu": 1
  },
  "platforma": "zbozi",
  "vyradene": {
   "1000 g (B2B)": 22,
+  "URL nefunguje": 1,
+  "nie je na webe (Woo)": 1,
   "pomôcky (len kozmetika, Marek 6. 11.)": 7
  },
- "vystup_ponuk": 94,
- "zdroj_ponuk": 123
+ "vystup_ponuk": 93,
+ "zdroj_ponuk": 124
 }
