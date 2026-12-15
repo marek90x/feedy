@@ -1,5 +1,5 @@
 {
- "cas": "2026-12-15T11:21:44Z",
+ "cas": "2026-12-15T14:00:39Z",
  "den": "2026-12-15",
  "kategoria": {
   "(bez kategórie)": 586
@@ -10,15 +10,15 @@
   "nazov_prefix": 4,
   "nazov_z_feedu": 0,
   "preorder_bez_datumu": 0,
-  "preorder_datum_doplneny": 21,
+  "preorder_datum_doplneny": 22,
   "skupina_zrusena": 580,
   "znacka_doplnena": 583
  },
  "platforma": "google",
  "sklad": {
-  "in stock": 501,
+  "in stock": 500,
   "out of stock": 64,
-  "preorder": 21
+  "preorder": 22
  },
  "stitky": {},
  "vyradene": {
@@ -34,6 +34,7 @@
    "P00892",
    "P00832",
    "16331",
+   "P00595",
    "P01242",
    "P01245",
    "P01261",

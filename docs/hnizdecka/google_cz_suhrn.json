@@ -1,5 +1,5 @@
 {
- "cas": "2026-12-15T11:26:49Z",
+ "cas": "2026-12-15T14:06:56Z",
  "chyba_v_zdroji": [
   "4078",
   "4323",
@@ -12,7 +12,7 @@
   "1242": 2,
   "1247": 1,
   "1253": 37,
-  "1259": 25,
+  "1259": 24,
   "2125": 31,
   "2314": 31,
   "2541": 4,
@@ -47,32 +47,32 @@
   "gtin_odstraneny": 0,
   "nazov_z_feedu": 0,
   "preorder_bez_datumu": 0,
-  "skupina_zrusena": 1024,
+  "skupina_zrusena": 1023,
   "znacka_doplnena": 0
  },
  "platforma": "google",
  "sklad": {
-  "in stock": 997,
+  "in stock": 995,
   "out of stock": 133,
-  "preorder": 195
+  "preorder": 196
  },
  "stitky": {
   "custom_label_1": {
-   "ostatne": 1220,
+   "ostatne": 1219,
    "sety_hnizdecka": 105
   },
   "custom_label_2": {
-   "bez_predaja": 324,
+   "bez_predaja": 323,
    "predava": 951,
    "top": 50
   },
   "custom_label_3": {
-   "na_objednavku": 195,
+   "na_objednavku": 196,
    "nedostupne": 133,
-   "skladem": 997
+   "skladem": 995
   },
   "custom_label_4": {
-   "cudzia_znacka": 126,
+   "cudzia_znacka": 125,
    "vlastna_vyroba": 1199
   }
  },
@@ -90,10 +90,10 @@
    "5317"
   ]
  },
- "vystup_ponuk": 1325,
- "zdroj_ponuk": 1329,
+ "vystup_ponuk": 1324,
+ "zdroj_ponuk": 1328,
  "znacky": {
-  "Bukowski Design": 19,
+  "Bukowski Design": 18,
   "Childhome": 6,
   "Hnízdečka od Barunky": 1199,
   "Infantino": 1,

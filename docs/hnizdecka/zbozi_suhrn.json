@@ -3,7 +3,7 @@
   "5317 Hnízdečka od Barunky Mušelínová plenka - malá - náhodná barva",
   "5776 Hnízdečka od Barunky Doplatek dopravy"
  ],
- "cas": "2026-12-15T11:26:58Z",
+ "cas": "2026-12-15T14:07:09Z",
  "den": "2026-12-15",
  "doplnky": {
   "darcek_text": 125,
@@ -26,7 +26,7 @@
   "Dětské zboží | Hračky | Hry na zahradu | Hračky na písek": 3,
   "Dětské zboží | Hračky | Kreativní a výukové hračky | Dětská počítadla": 1,
   "Dětské zboží | Hračky | Panenky a doplňky | Domečky pro panenky": 1,
-  "Dětské zboží | Hračky | Plyšáci": 7,
+  "Dětské zboží | Hračky | Plyšáci": 6,
   "Dětské zboží | Kojenecké potřeby | Hračky pro kojence | Hrací deky": 6,
   "Dětské zboží | Kojenecké potřeby | Kojenecké lahve a příslušenství | Pítka pro děti": 2,
   "Dětské zboží | Kojenecké potřeby | Kojení a výživa | Dětské nádobí | Dětské jídelní sady": 2,
@@ -47,7 +47,7 @@
  },
  "klient": "hnizdecka",
  "opravy": {
-  "dodanie_mapa": 998,
+  "dodanie_mapa": 996,
   "ean_odstraneny": 0,
   "html_v_nazve": 0,
   "html_v_popise": 0,
@@ -67,6 +67,6 @@
    "5465"
   ]
  },
- "vystup_ponuk": 1196,
- "zdroj_ponuk": 1200
+ "vystup_ponuk": 1195,
+ "zdroj_ponuk": 1199
 }
