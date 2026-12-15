@@ -3,18 +3,18 @@
   "5317 Hnízdečka od Barunky Mušelínová plenka - malá - náhodná barva",
   "5776 Hnízdečka od Barunky Doplatek dopravy"
  ],
- "cas": "2026-12-14T14:19:43Z",
- "den": "2026-12-14",
+ "cas": "2026-12-15T11:07:09Z",
+ "den": "2026-12-15",
  "doplnky": {
   "darcek_text": 125,
-  "vlastny_text": 1140
+  "vlastny_text": 1141
  },
  "dostupnost_nezmenena": [
   "4771_S ?"
  ],
  "kategoria": {
   "Dětské zboží | Dětské batohy": 4,
-  "Dětské zboží | Dětské deky": 801,
+  "Dětské zboží | Dětské deky": 802,
   "Dětské zboží | Dětský nábytek | Dekorace do dětského pokoje | Ostatní dekorace do dětského pokoje": 9,
   "Dětské zboží | Dětský nábytek | Dětské postele a kolébky | Mantinely do postýlky": 62,
   "Dětské zboží | Dětský nábytek | Dětské postele a kolébky | Nebesa nad postýlku": 10,
@@ -47,12 +47,12 @@
  },
  "klient": "hnizdecka",
  "opravy": {
-  "dodanie_mapa": 996,
+  "dodanie_mapa": 998,
   "ean_odstraneny": 0,
   "html_v_nazve": 0,
   "html_v_popise": 0,
   "kod_v_nazve": 0,
-  "param_doplneny": 1017,
+  "param_doplneny": 1019,
   "popis_doplneny": 0
  },
  "platforma": "zbozi",
@@ -67,6 +67,6 @@
    "5465"
   ]
  },
- "vystup_ponuk": 1195,
- "zdroj_ponuk": 1199
+ "vystup_ponuk": 1196,
+ "zdroj_ponuk": 1200
 }

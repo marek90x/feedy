@@ -1,12 +1,12 @@
 {
- "cas": "2026-12-14T14:19:31Z",
+ "cas": "2026-12-15T11:06:55Z",
  "chyba_v_zdroji": [
   "4078",
   "4323",
   "5465",
   "631"
  ],
- "den": "2026-12-14",
+ "den": "2026-12-15",
  "kategoria": {
   "100": 8,
   "1242": 2,
@@ -52,9 +52,9 @@
  },
  "platforma": "google",
  "sklad": {
-  "in stock": 995,
-  "out of stock": 134,
-  "preorder": 196
+  "in stock": 997,
+  "out of stock": 133,
+  "preorder": 195
  },
  "stitky": {
   "custom_label_1": {
@@ -62,14 +62,14 @@
    "sety_hnizdecka": 105
   },
   "custom_label_2": {
-   "bez_predaja": 323,
-   "predava": 952,
+   "bez_predaja": 324,
+   "predava": 951,
    "top": 50
   },
   "custom_label_3": {
-   "na_objednavku": 196,
-   "nedostupne": 134,
-   "skladem": 995
+   "na_objednavku": 195,
+   "nedostupne": 133,
+   "skladem": 997
   },
   "custom_label_4": {
    "cudzia_znacka": 126,

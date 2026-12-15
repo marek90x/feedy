@@ -1,6 +1,6 @@
 {
- "cas": "2026-12-14T14:25:56Z",
- "den": "2026-12-14",
+ "cas": "2026-12-15T11:15:28Z",
+ "den": "2026-12-15",
  "kategoria": {
   "Cibuľoviny a hľuzy": 1085,
   "Ruže": 151,
@@ -15,7 +15,7 @@
   "znacka_doplnena": 1350
  },
  "platforma": "openai",
- "pribudlo": 1,
+ "pribudlo": 0,
  "sklad": {
   "in_stock": 1499,
   "out_of_stock": 111
@@ -2297,7 +2297,7 @@
  ],
  "vyradene": {
   "letničky nie sú trvalky": 6,
-  "mimo vybraných kategórií": 1926,
+  "mimo vybraných kategórií": 1930,
   "nie je skladom": 535,
   "príslušenstvo (náradie, hnojivá, kvetináče), nie rastliny": 21,
   "príslušenstvo zaradené medzi rastlinami": 2
@@ -2877,7 +2877,7 @@
   ]
  },
  "vystup_ponuk": 1499,
- "zdroj_ponuk": 3989,
+ "zdroj_ponuk": 3993,
  "znacky": {
   "Jahodárna Brozany": 1379,
   "Kordes Roses": 119,

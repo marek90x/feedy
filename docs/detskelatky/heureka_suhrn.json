@@ -1,7 +1,7 @@
 {
  "bez_popisu": [],
- "cas": "2026-12-14T14:16:17Z",
- "den": "2026-12-14",
+ "cas": "2026-12-15T11:02:41Z",
+ "den": "2026-12-15",
  "kategoria": {
   "Heureka.cz | Hobby | Galanterie a metráž | Metráž": 425,
   "Heureka.cz | Hobby | Galanterie a metráž | Textilní galanterie | Měkká galanterie | Nášivky": 17,
@@ -15,13 +15,13 @@
   "ean_odstraneny": 0,
   "html_v_nazve": 0,
   "html_v_popise": 473,
-  "kod_v_nazve": 654,
+  "kod_v_nazve": 652,
   "nazov_doplneny": 425,
   "nazov_rucne": 16,
   "param_doplneny": 753,
   "param_premenovany": 1186,
   "param_vyhodeny": 504,
-  "pole_vymazane": 850,
+  "pole_vymazane": 849,
   "popis_doplneny": 0
  },
  "platforma": "heureka",

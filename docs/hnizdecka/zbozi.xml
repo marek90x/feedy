@@ -420,7 +420,7 @@ Možnost výběru vlastního designu – látky, vzory, barvy podle vašeho vkus
 Tvar andělských křídel – funkční i vizuálně krásný
 Výplň pouze v bočních částech – střed bez výplně pro bezpečné použití od narození
 Pomáhá předcházet zploštění hlavičky miminka
-Vhodný do kočárku, postýlky, hnízdečka i</DESCRIPTION>
+Vhodný do kočárku, postýlky,</DESCRIPTION>
     <URL>https://www.hnizdeckaodbarunky.cz/stabilizacni-polstarek-vlastni-design/</URL>
     <PRICE_VAT>390,00</PRICE_VAT>
     <DELIVERY_DATE>21</DELIVERY_DATE>
@@ -4149,7 +4149,7 @@ Rozměr: 75x75 cm
 Doporučuji prát na šetrný program na 30 stupňů, nebělit, nesušit v sušičce a chemicky nečistit</DESCRIPTION>
     <URL>https://www.hnizdeckaodbarunky.cz/vaflova-osuska-s-ousky-modra-s-dinosaury/</URL>
     <PRICE_VAT>620,00</PRICE_VAT>
-    <DELIVERY_DATE>21</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <SHOP_DEPOTS>211000</SHOP_DEPOTS>
     <ITEM_ID>740</ITEM_ID>
     <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/978-2_vaflova-osuska-pro-miminko-modra-s-dinosaury.png?6717578e</IMGURL>
@@ -28953,6 +28953,51 @@ Rychlozavinovačka na suchý zip – Pokud hledáte rychlé a pohodlné zabalen�
     <VISIBILITY>1</VISIBILITY>
 <PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><EXTRA_MESSAGE>custom</EXTRA_MESSAGE><CUSTOM_TEXT>Poctivá ruční česká výroba, ušito s láskou a osobním přístupem</CUSTOM_TEXT></SHOPITEM>
 <SHOPITEM>
+    <PRODUCTNAME>Hnízdečka od Barunky Mušelínová plena - srdíčka na bílé</PRODUCTNAME>
+    <DESCRIPTION>Lehoučká, stylová a především multifunkční – taková je naše mušelínová plena. Ta krásně slouží nejen jako podložka, ale třeba také jako jemná letní přikrývka. Maminky ji využijí mimo jiné jako záclonku během kojení, když s miminkem potřebují trochu soukromí. Mušelínové plenky u nás najdete jednorázové i tištěné. Stačí si jen vybrat. Naše zákaznice se shodují, že mušelínová plena v žádné výbavičce nesmí chybět a také že jedna rozhodně nestačí!
+Použití:
+- pro zakrytí a soukromí při kojení
+- na utření pusinky miminka
+- podložka při přebalování
+- na stínění v kočárku
+- jako osuška po koupání
+- lehká přikrývka v kočárku/postýlce
+Materiál: 100% bavlna
+Rozměr: 60x60cm
+- praní na šetrný program na 30 stupňů
+- nebělit
+- nesušit v sušičce
+Certifikace: Certifikace: Oeko - Tex Standard 100. I. třída</DESCRIPTION>
+    <URL>https://www.hnizdeckaodbarunky.cz/muselinova-plena-srdicka-na-bile/</URL>
+    <PRICE_VAT>250,00</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <SHOP_DEPOTS>211000</SHOP_DEPOTS>
+    <ITEM_ID>4410</ITEM_ID>
+    <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/4414_muselinova-plenka-srdicka.png?682a144b</IMGURL>
+    <ITEMGROUP_ID>4414</ITEMGROUP_ID>
+    <MANUFACTURER>Hnízdečka od Barunky</MANUFACTURER>
+    <CATEGORYTEXT>Dětské zboží | Dětské deky</CATEGORYTEXT>
+    <CUSTOM_LABEL_0>Doplňky | Mušelínová plena</CUSTOM_LABEL_0>
+    <PRODUCT>Hnízdečka od Barunky Mušelínová plena - srdíčka na bílé</PRODUCT>
+    <DELIVERY>
+        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS</DELIVERY_ID>
+        <DELIVERY_PRICE>150,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <VISIBILITY>1</VISIBILITY>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>bílá</VAL></PARAM><PARAM><PARAM_NAME>materiál deky</PARAM_NAME><VAL>bavlna</VAL></PARAM><EXTRA_MESSAGE>custom</EXTRA_MESSAGE><CUSTOM_TEXT>Poctivá ruční česká výroba, ušito s láskou a osobním přístupem</CUSTOM_TEXT></SHOPITEM>
+<SHOPITEM>
     <PRODUCTNAME>Hnízdečka od Barunky Hnízdečko pro miminko - béžové s mušelínem a volánkem</PRODUCTNAME>
     <DESCRIPTION>Materiál: 50% bavlna, 50% polyester
 Rozměr: 70x35 cm (ležící plocha)
@@ -32100,51 +32145,6 @@ Elastický materiál zajišťuje, že se zimní komplet Larina dokonale přizpů
         <VAL>48-50</VAL>
     </PARAM>
 <PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><EXTRA_MESSAGE>custom</EXTRA_MESSAGE><CUSTOM_TEXT>Poctivá ruční česká výroba, ušito s láskou a osobním přístupem</CUSTOM_TEXT></SHOPITEM>
-<SHOPITEM>
-    <PRODUCTNAME>Hnízdečka od Barunky Komplet zimní dívčí: čepice a tunel bílý s bambulou Abigail Velikost: 40-42</PRODUCTNAME>
-    <DESCRIPTION>Klíčové vlastnosti:
-- Roztomilá, dívčí záplata
-- módní tečkovaný vzor
-- na dotek příjemná bambule z příze
-- stuha pro dokonalé uchycení na hlavě dítěte
-- šátek k omotání kolem krku dítěte
-Výjimečná kvalita a pohodlí
-Dívčí zimní set, který se skládá z čepice a šály, je ideální volbou pro chladné dny. Je vyrobena z vysoce kvalitních materiálů a poskytuje nejen teplo, ale také pohodlí při nošení. Čepice má hladkou strukturu a je podšitá měkkým fleecem pro větší ochranu před chladem.
-Stylový design a funkčnost
-Tato zimní souprava vyniká nejen kvalitním zpracováním, ale také stylovým designem. Nášivka z ekokůže dodává soupravě nádech elegance, zatímco bambule z příze je módním akcentem, který podtrhuje její půvab. Čepice má uzel pro lepší přilnutí k hlavě a poskytuje dodatečnou ochranu před chladným větrem. Šála, která je součástí soupravy, dokonale ladí s čepicí a vytváří tak ucelený a atraktivní vzhled. Ve výsledku sada nejen chrání před chladem, ale je také skvělým doplňkem zimního</DESCRIPTION>
-    <URL>https://www.hnizdeckaodbarunky.cz/komplet-zimni-divci-cepice-a-tunel-bily-s-bambulou-abigail/?variantId=5698</URL>
-    <PRICE_VAT>540,00</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <SHOP_DEPOTS>211000</SHOP_DEPOTS>
-    <ITEM_ID>4699_40</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/4699_komplet-zimni-divci--cepice-a-tunel-bily-s-bambulou-abigail.jpg?68b1d4e1</IMGURL>
-    <ITEMGROUP_ID>4699</ITEMGROUP_ID>
-    <MANUFACTURER>Hnízdečka od Barunky</MANUFACTURER>
-    <CATEGORYTEXT>Dětské zboží | Dětské deky</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Pro maminky &amp; oblečení | Pletené čepice a sety dětské</CUSTOM_LABEL_0>
-    <PRODUCT>Hnízdečka od Barunky Komplet zimní dívčí: čepice a tunel bílý s bambulou Abigail Velikost: 40-42</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>150,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-    <PARAM>
-        <PARAM_NAME>Velikost</PARAM_NAME>
-        <VAL>40-42</VAL>
-    </PARAM>
-<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>bílá</VAL></PARAM><EXTRA_MESSAGE>custom</EXTRA_MESSAGE><CUSTOM_TEXT>Poctivá ruční česká výroba, ušito s láskou a osobním přístupem</CUSTOM_TEXT></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Hnízdečka od Barunky Komplet zimní dívčí: čepice a tunel bílý s bambulou Abigail Velikost: 38-40</PRODUCTNAME>
     <DESCRIPTION>Klíčové vlastnosti:
@@ -49095,4 +49095,49 @@ Barva: bílá s hnědým</DESCRIPTION>
     </DELIVERY>
     <VISIBILITY>1</VISIBILITY>
 <EXTRA_MESSAGE>custom</EXTRA_MESSAGE><CUSTOM_TEXT>Poctivá ruční česká výroba, ušito s láskou a osobním přístupem</CUSTOM_TEXT></SHOPITEM>
+<SHOPITEM>
+    <PRODUCTNAME>Hnízdečka od Barunky Komplet zimní dívčí: čepice a tunel bílý s bambulou Abigail Velikost: 42-44</PRODUCTNAME>
+    <DESCRIPTION>Klíčové vlastnosti:
+- Roztomilá, dívčí záplata
+- módní tečkovaný vzor
+- na dotek příjemná bambule z příze
+- stuha pro dokonalé uchycení na hlavě dítěte
+- šátek k omotání kolem krku dítěte
+Výjimečná kvalita a pohodlí
+Dívčí zimní set, který se skládá z čepice a šály, je ideální volbou pro chladné dny. Je vyrobena z vysoce kvalitních materiálů a poskytuje nejen teplo, ale také pohodlí při nošení. Čepice má hladkou strukturu a je podšitá měkkým fleecem pro větší ochranu před chladem.
+Stylový design a funkčnost
+Tato zimní souprava vyniká nejen kvalitním zpracováním, ale také stylovým designem. Nášivka z ekokůže dodává soupravě nádech elegance, zatímco bambule z příze je módním akcentem, který podtrhuje její půvab. Čepice má uzel pro lepší přilnutí k hlavě a poskytuje dodatečnou ochranu před chladným větrem. Šála, která je součástí soupravy, dokonale ladí s čepicí a vytváří tak ucelený a atraktivní vzhled. Ve výsledku sada nejen chrání před chladem, ale je také skvělým doplňkem zimního</DESCRIPTION>
+    <URL>https://www.hnizdeckaodbarunky.cz/komplet-zimni-divci-cepice-a-tunel-bily-s-bambulou-abigail/?variantId=7362</URL>
+    <PRICE_VAT>540,00</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <SHOP_DEPOTS>211000</SHOP_DEPOTS>
+    <ITEM_ID>4699_42-</ITEM_ID>
+    <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/4699_komplet-zimni-divci--cepice-a-tunel-bily-s-bambulou-abigail.jpg?68b1d4e1</IMGURL>
+    <ITEMGROUP_ID>4699</ITEMGROUP_ID>
+    <MANUFACTURER>Hnízdečka od Barunky</MANUFACTURER>
+    <CATEGORYTEXT>Dětské zboží | Dětské deky</CATEGORYTEXT>
+    <CUSTOM_LABEL_0>Pro maminky &amp; oblečení | Pletené čepice a sety dětské</CUSTOM_LABEL_0>
+    <PRODUCT>Hnízdečka od Barunky Komplet zimní dívčí: čepice a tunel bílý s bambulou Abigail Velikost: 42-44</PRODUCT>
+    <DELIVERY>
+        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS</DELIVERY_ID>
+        <DELIVERY_PRICE>150,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <VISIBILITY>1</VISIBILITY>
+    <PARAM>
+        <PARAM_NAME>Velikost</PARAM_NAME>
+        <VAL>42-44</VAL>
+    </PARAM>
+<PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>bílá</VAL></PARAM><EXTRA_MESSAGE>custom</EXTRA_MESSAGE><CUSTOM_TEXT>Poctivá ruční česká výroba, ušito s láskou a osobním přístupem</CUSTOM_TEXT></SHOPITEM>
 </SHOP>
