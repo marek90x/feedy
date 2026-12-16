@@ -1,10 +1,10 @@
 {
  "bez_popisu": [],
- "cas": "2026-12-16T08:52:27Z",
+ "cas": "2026-12-16T21:24:27Z",
  "den": "2026-12-16",
  "kategoria": {
   "Barvy na vlasy > Bez henny": 3,
-  "Barvy na vlasy > Henna": 14,
+  "Barvy na vlasy > Henna": 15,
   "Barvy na vlasy > Indigo, Cassia a ostatní": 4,
   "Dárkové sady": 7,
   "Ostatní > Psí kosmetika": 1,
@@ -20,9 +20,9 @@
  },
  "klient": "voono",
  "opravy": {
-  "cena_z_webu": 4,
+  "cena_z_webu": 1,
   "gtin_odstraneny": 4,
-  "nazov_rozsireny": 72,
+  "nazov_rozsireny": 73,
   "obrazky_z_webu": 13,
   "popis_z_webu": 0,
   "sklad_z_webu": 0
@@ -31,7 +31,7 @@
  "stitky": {
   "custom_label_0": {
    "akce": 8,
-   "bez akce": 65
+   "bez akce": 66
   },
   "custom_label_1": {
    "bezbarvá": 1,
@@ -40,23 +40,19 @@
    "mix": 1,
    "předpigmentace": 1,
    "černá": 2,
-   "červená a měděná": 5
+   "červená a měděná": 6
   }
  },
  "vyradene": {
   "1000 g (B2B)": 22,
   "URL nefunguje": 1,
   "dárkový poukaz": 2,
-  "nie je na webe (Woo)": 1,
   "pomôcky (len kozmetika, Marek 6. 11.)": 7,
   "varianty bez obalu (spoločná fotka vrecka bez odtieňa, Marek 6. 11.)": 18
  },
- "vystup_ponuk": 73,
+ "vystup_ponuk": 74,
  "zdroj_ponuk": 124,
  "zmeny_cien": [
-  "3321 Chestnut - S obalem, 100 g: feed 209.30/209.30, web 299.00/299.00",
-  "3736 Strawberry Blonde - S obalem, 100 g: feed 209.30/209.30, web 299.00/299.00",
-  "3764 Henna Soft Black - S obalem, 100 g: feed 209.30/209.30, web 299.00/299.00",
   "3788 Indigo - S obalem, 100 g: feed 209.30/209.30, web 299.00/299.00"
  ]
 }

@@ -1,8 +1,8 @@
 {
- "cas": "2026-12-16T08:48:24Z",
+ "cas": "2026-12-16T21:19:44Z",
  "den": "2026-12-16",
  "kategoria": {
-  "Cibuloviny a hlízy": 1040,
+  "Cibuloviny a hlízy": 1039,
   "Prostokořenné sazenice květin a trvalek": 206,
   "Růže": 155,
   "Sazenice jahodníku": 131,
@@ -12,18 +12,18 @@
  "opravy": {
   "gtin_odstraneny": 9,
   "popis_z_parametrov": 0,
-  "znacka_doplnena": 1497
+  "znacka_doplnena": 1496
  },
  "platforma": "openai",
- "pribudlo": 0,
+ "pribudlo": 1,
  "sklad": {
-  "in_stock": 1553,
-  "out_of_stock": 109
+  "in_stock": 1552,
+  "out_of_stock": 110
  },
  "stiahnute_bez_dat": 0,
  "stiahnute_bez_dat_id": [],
- "stiahnute_out_of_stock": 109,
- "ubudlo": 0,
+ "stiahnute_out_of_stock": 110,
+ "ubudlo": 2,
  "v_kanali_id": [
   "1010",
   "1034",
@@ -1691,7 +1691,7 @@
  "vyradene": {
   "letničky nie sú trvalky": 12,
   "mimo vybraných kategórií": 2211,
-  "nie je skladom": 722,
+  "nie je skladom": 723,
   "príslušenstvo (náradie, hnojivá, kvetináče), nie rastliny": 8
  },
  "vyradene_id": {
@@ -2057,6 +2057,7 @@
    "80852",
    "80854",
    "80858",
+   "80864",
    "80876",
    "26264",
    "26267",
@@ -2411,12 +2412,12 @@
    "29969",
    "29975",
    "29981",
-   "29984",
    "29987",
    "29993",
    "30002",
    "30008",
    "30020",
+   "30032",
    "30050",
    "VANOCE-HVEZDNIK-01",
    "VANOCE-HVEZDNIK-02",
@@ -2444,10 +2445,10 @@
    "80520"
   ]
  },
- "vystup_ponuk": 1553,
+ "vystup_ponuk": 1552,
  "zdroj_ponuk": 4506,
  "znacky": {
-  "Jahodárna Brozany": 1497,
+  "Jahodárna Brozany": 1496,
   "Kordes Roses": 55,
   "SEMO": 1
  }

@@ -1805,54 +1805,6 @@ Materiál má certifikaci OEKO-TEX® STANDARD 100, třída I, která stanovuje p
     <UNIT>cm</UNIT></PARAM>
     <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>modrá</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
-    <PRODUCTNAME>Hladká minky - moka</PRODUCTNAME>
-    <DESCRIPTION>Minky fleece je tak hebký, prostě ideální na dětské přikrývky, polštářky aj. Lze jej skvěle kombinovat s tištěnou bavlnou nebo může být použit samostatně. Tkanina je jednostranná a její jedinečnost ucítíte na první dotek. Materiál je samozřejmě certifikován pro děti (Oeko-Tex Standard I.třídy). Čištění a údržba: praní na 30° nesušit v sušičce nežehlit</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/minky-hladke-moka/</URL>
-    <PRICE_VAT>249,00</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <ITEM_ID>P01198</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/15548_m673cb1642a67d-moka.jpg?69011151</IMGURL>
-    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/15548-1_g673cb1649d7fb-img-24742.jpg?69011151</IMGURL_ALTERNATIVE>
-    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/15548-2_i673cb1655d651-img-24762.jpg?69011151</IMGURL_ALTERNATIVE>
-    <ITEMGROUP_ID>15548</ITEMGROUP_ID>
-    <SHOP_DEPOTS>14100943</SHOP_DEPOTS><CATEGORYTEXT>Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Látky</CUSTOM_LABEL_0>
-    <PRODUCT>Hladká minky - moka</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-    <PARAM>
-        <PARAM_NAME>barva</PARAM_NAME>
-        <VAL>mocca</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>materiál látky</PARAM_NAME>
-        <VAL>polyester</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>gramáž látky</PARAM_NAME>
-        <VAL>380</VAL>
-    <UNIT>g/m2</UNIT></PARAM>
-    <PARAM>
-        <PARAM_NAME>šířka</PARAM_NAME>
-        <VAL>160</VAL>
-    <UNIT>cm</UNIT></PARAM>
-    <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
     <PRODUCTNAME>Bavlněná vaflovina tmavě zelená | Dětské látky</PRODUCTNAME>
     <DESCRIPTION>Bavlněná vaflovina – tmavě zelená
 Kvalitní bavlněná vaflovina v tmavě zelené barvě zaujme svou charakteristickou plastickou strukturou připomínající drobné vafličky. Materiál je příjemný na dotek, prodyšný a dobře savý, díky čemuž nabízí široké možnosti využití při šití pro děti i dospělé.
@@ -2383,6 +2335,56 @@ Tisk: Digitální reaktivní tisk s vysokou stálostí</DESCRIPTION>
     <SHOP_DEPOTS>14100943</SHOP_DEPOTS><CATEGORYTEXT>Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil</CATEGORYTEXT>
     <CUSTOM_LABEL_0>Látky | Prémiová bavlna (plátno)</CUSTOM_LABEL_0>
     <PRODUCT>Prémiová bavlna – Zvířátka a duhy | dětská látka na povlečení a dekorace</PRODUCT>
+    <DELIVERY>
+        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS</DELIVERY_ID>
+        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <VISIBILITY>1</VISIBILITY>
+    <PARAM>
+        <PARAM_NAME>materiál látky</PARAM_NAME>
+        <VAL>bavlna</VAL>
+    </PARAM>
+    <PARAM>
+        <PARAM_NAME>gramáž látky</PARAM_NAME>
+        <VAL>150</VAL>
+    <UNIT>g/m2</UNIT></PARAM>
+    <PARAM>
+        <PARAM_NAME>šířka</PARAM_NAME>
+        <VAL>155</VAL>
+    <UNIT>cm</UNIT></PARAM>
+    <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>vzor látky</PARAM_NAME><VAL>zvířata</VAL></PARAM></SHOPITEM>
+<SHOPITEM>
+    <PRODUCTNAME>Prémiová bavlna – Teddy Boy (hnědo-modří medvídci) | dětská látka na povlečení a dekorace</PRODUCTNAME>
+    <DESCRIPTION>Prémiová bavlna – Teddy Boy (hnědo-modří medvídci, autorský vzor)
+Tato prémiová bavlna s autorským vzorem Teddy Boy přináší do dětského pokoje roztomilý a hravý motiv medvídků v odstínech hnědé a modré, který působí veselě a nadčasově. Vzor je univerzální a snadno kombinovatelný s dalšími barvami, ideální pro dětské pokoje i výbavičky pro miminka.
+Látka je potištěna digitálním reaktivním tiskem, který zajišťuje trvalou sytost barev i po mnoha praních. Prémiová bavlna je oproti klasické bavlně jemnější, hebčí a méně se mačká, zároveň je hustě tkaná a pevná, ideální pro šití povlečení, závěsů, polštářků, mantinelů, hnízdeček, hracích podložek nebo výbavičky pro miminko.
+Materiál má certifikaci Öko-Tex Standard 100 – třída I, což znamená, že je bezpečný i pro kojence a děti do 3 let.
+Vlastnosti materiálu:
+Materiál: Prémiová bavlna
+Vzor: Teddy Boy – hnědo-modří medvídci, univerzální motiv
+Tisk: Digitální reaktivní tisk s vysokou stálostí barev
+Jemnost: Velmi hebká a</DESCRIPTION>
+    <URL>https://www.detske-latky.cz/teddy-boy-premiova-bavlna/</URL>
+    <PRICE_VAT>339,00</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <ITEM_ID>P01178</ITEM_ID>
+    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/15596_r66b24a6fada1b-teddy-boy-promo.jpg?69011151</IMGURL>
+    <ITEMGROUP_ID>15596</ITEMGROUP_ID>
+    <SHOP_DEPOTS>14100943</SHOP_DEPOTS><CATEGORYTEXT>Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil</CATEGORYTEXT>
+    <CUSTOM_LABEL_0>Látky | Prémiová bavlna (plátno)</CUSTOM_LABEL_0>
+    <PRODUCT>Prémiová bavlna – Teddy Boy (hnědo-modří medvídci) | dětská látka na povlečení a dekorace</PRODUCT>
     <DELIVERY>
         <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
         <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
@@ -4442,59 +4444,6 @@ Materiál má certifikaci OEKO-TEX® STANDARD 100, třída I, která stanovuje n
         <VAL>150</VAL>
     <UNIT>cm</UNIT></PARAM>
     <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
-    <PRODUCTNAME>Nepromokavý polyester/kočárkovina Lesní zvířátka a větvičky | Dětské látky</PRODUCTNAME>
-    <DESCRIPTION>Lesní zvířátka a větvičky – nepromokavý polyester / kočárkovina
-Vneste do svého šití kousek přírody! Nepromokavá kočárkovina Lesní zvířátka a větvičky spojuje hravý zvířecí motiv s jemnými rostlinnými prvky. Krásně vynikne na dětských i kočárkových doplňcích a dodá jim útulný lesní vzhled.
-Tato pevná polyesterová tkanina s vodoodpudivými vlastnostmi pomáhá chránit před vlhkostí a větrem. Je odolná, snadno se udržuje a hodí se na praktické výrobky pro každodenní používání doma i na cestách.
-Proč si tuto kočárkovinu zamilujete? ♥
-♥ Hravý motiv lesních zvířátek doplněný větvičkami
-♥ Nadčasový přírodní design
-♥ Pevný a odolný materiál s vodoodpudivými vlastnostmi
-♥ Široké využití na dětské a kočárkové doplňky
-♥ Snadná údržba
-♥ Certifikace OEKO-TEX® STANDARD 100
-Kvalita a bezpečnost
-Tkanina má certifikaci OEKO-TEX® STANDARD 100, která potvrzuje testování textilie na škodlivé látky podle stanovených limitů. Při výběru tak můžete klást důraz na vzhled i kvalitu použitého</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/lesni-zviratka-a-vetvicky-nepromokavy-polyester-kocarkovina/</URL>
-    <PRICE_VAT>310,00</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <ITEM_ID>P01084</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/15800_t6550ad56737c0-lesni-zviratka-a-vetvicky-promo-polyester.jpg?69011153</IMGURL>
-    <ITEMGROUP_ID>15800</ITEMGROUP_ID>
-    <SHOP_DEPOTS>14100943</SHOP_DEPOTS><CATEGORYTEXT>Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Látky | Nepromokavý polyester/kočárkovina | Nepromokavý polyester/kočárkovina tištěná</CUSTOM_LABEL_0>
-    <PRODUCT>Nepromokavý polyester/kočárkovina Lesní zvířátka a větvičky | Dětské látky</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-    <PARAM>
-        <PARAM_NAME>materiál látky</PARAM_NAME>
-        <VAL>kočárkovina</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>gramáž látky</PARAM_NAME>
-        <VAL>190</VAL>
-    <UNIT>g/m2</UNIT></PARAM>
-    <PARAM>
-        <PARAM_NAME>šířka</PARAM_NAME>
-        <VAL>160</VAL>
-    <UNIT>cm</UNIT></PARAM>
-    <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>vzor látky</PARAM_NAME><VAL>zvířata</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Prémiová bavlna – Lesní zvířátka a větvičky | jemná látka na povlečení, závěsy a dětskou výbavičku</PRODUCTNAME>
     <DESCRIPTION>Prémiová bavlna – Lesní zvířátka a větvičky (autorský vzor)
@@ -14019,60 +13968,6 @@ Co si z kočárkoviny můžete</DESCRIPTION>
     <UNIT>cm</UNIT></PARAM>
     <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>vzor látky</PARAM_NAME><VAL>zvířata</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
-    <PRODUCTNAME>Nepromokavý polyester/kočárkovina Eukalypt | Dětské látky</PRODUCTNAME>
-    <DESCRIPTION>Eukalypt – nepromokavý polyester / kočárkovina
-Vneste do svého šití kousek přírody s nádherným motivem eukalyptových lístků. ♥ Nepromokavá kočárkovina Eukalypt zaujme jemným botanickým vzorem, který působí elegantně, svěže a nadčasově. Díky svému přírodnímu designu je ideální pro šití dětských doplňků, ale také praktických výrobků pro každodenní použití.
-Kočárkovina je pevná polyesterová tkanina s vodoodpudivými vlastnostmi, která pomáhá chránit před vlhkostí a větrem. Snadno se udržuje a nabízí široké možnosti využití.
-Proč si tuto kočárkovinu zamilujete? ♥
-♥ Něžný motiv eukalyptových lístků inspirovaný přírodou
-♥ Elegantní a nadčasový botanický design
-♥ Vodoodpudivý materiál vhodný pro každodenní použití
-♥ Pevná a odolná polyesterová tkanina
-♥ Ideální pro šití kočárkových a dětských doplňků
-♥ Certifikace OEKO-TEX® STANDARD 100 – materiál testovaný na škodlivé látky
-♥ Snadná údržba a široké možnosti využití
-Bezpečnost a kvalita s certifikací OEKO-TEX® STANDARD 100
-Kvalita</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/eukalypt-nepromokavy-polyester-kocarkovina/</URL>
-    <PRICE_VAT>319,00</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <ITEM_ID>P00544</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/16691_e6172e15051ef8-eukalypty-a-motyli-polyester.jpg?6901115b</IMGURL>
-    <ITEMGROUP_ID>16691</ITEMGROUP_ID>
-    <SHOP_DEPOTS>14100943</SHOP_DEPOTS><CATEGORYTEXT>Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Látky | Nepromokavý polyester/kočárkovina | Nepromokavý polyester/kočárkovina tištěná</CUSTOM_LABEL_0>
-    <PRODUCT>Nepromokavý polyester/kočárkovina Eukalypt | Dětské látky</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-    <PARAM>
-        <PARAM_NAME>materiál látky</PARAM_NAME>
-        <VAL>kočárkovina</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>gramáž látky</PARAM_NAME>
-        <VAL>190</VAL>
-    <UNIT>g/m2</UNIT></PARAM>
-    <PARAM>
-        <PARAM_NAME>šířka</PARAM_NAME>
-        <VAL>155</VAL>
-    <UNIT>cm</UNIT></PARAM>
-    <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>vzor látky</PARAM_NAME><VAL>květiny</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
     <PRODUCTNAME>Nepromokavý polyester/kočárkovina Dinosauři v listech | Dětské látky</PRODUCTNAME>
     <DESCRIPTION>Dinosauři v listech – nepromokavý polyester / kočárkovina
 Vydejte se do světa dinosaurů ukrytých mezi zelenými lístky! ♥ Nepromokavá kočárkovina Dinosauři v listech přináší hravý motiv inspirovaný pravěkou přírodou, který si zamilují malí dobrodruzi. Skvěle se hodí pro šití originálních dětských doplňků i praktických výrobků pro každodenní použití.
@@ -16346,52 +16241,6 @@ Tato velmi jemná a vzdušná látka je vhodná jak na šití povlaků, dekorac�
     <SHOP_DEPOTS>14100943</SHOP_DEPOTS><CATEGORYTEXT>Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil</CATEGORYTEXT>
     <CUSTOM_LABEL_0>Látky</CUSTOM_LABEL_0>
     <PRODUCT>Mušelín hořčicový – 100% bavlna, jemná a prodyšná látka</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-    <PARAM>
-        <PARAM_NAME>materiál látky</PARAM_NAME>
-        <VAL>bavlna</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>gramáž látky</PARAM_NAME>
-        <VAL>140</VAL>
-    <UNIT>g/m2</UNIT></PARAM>
-    <PARAM>
-        <PARAM_NAME>šířka</PARAM_NAME>
-        <VAL>135</VAL>
-    <UNIT>cm</UNIT></PARAM>
-    <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
-    <PRODUCTNAME>Mušelín starozelený – 100% bavlna, jemná a prodyšná látka</PRODUCTNAME>
-    <DESCRIPTION>Starozelený mušelín je lehká, měkká a vzdušná mušelínová látka ze 100% bavlny, která vyniká svou přírodní a nadčasovou barvou. Díky typické jemně mačkané struktuře není potřeba žehlení, což z něj dělá velmi praktický materiál pro každodenní šití.
-Tento mušelín v tlumené starozelené barvě je ideální pro šití dětského i dospělého oblečení – například šatů, halenek, košil, šátků nebo letních overálů. Skvěle se hodí také na výrobu plenek, dek, zavinovaček či lehkých přikrývek. Materiál je velmi příjemný na dotek, hypoalergenní a vysoce prodyšný, takže poskytuje maximální komfort i během teplých letních dnů.
-Tato velmi jemná a vzdušná mušelínová látka je vhodná jak na šití povlaků, dekorací, polštářků aj., tak je široce používaná i k šití nejen dětského oblečení. Je extrémně příjemná a vzdušná obzvlášť v letních měsících. Látka je opatřena certifikátem nezávadnosti Oeko-Tex Standard 100 I. třídy a je tak vhodná i pro kojence a batolata.
-Složení:
-100% bavlna (mušelín / double</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/dvojita-gazovina-starozeleny/</URL>
-    <PRICE_VAT>229,00</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <ITEM_ID>P00366</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/16910_062bb0d726d06a-starozelena-b.jpg?6901115d</IMGURL>
-    <ITEMGROUP_ID>16910</ITEMGROUP_ID>
-    <SHOP_DEPOTS>14100943</SHOP_DEPOTS><CATEGORYTEXT>Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Látky</CUSTOM_LABEL_0>
-    <PRODUCT>Mušelín starozelený – 100% bavlna, jemná a prodyšná látka</PRODUCT>
     <DELIVERY>
         <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
         <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
