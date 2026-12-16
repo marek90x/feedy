@@ -1,6 +1,6 @@
 {
  "bez_popisu": [],
- "cas": "2026-12-16T03:09:41Z",
+ "cas": "2026-12-16T08:52:27Z",
  "den": "2026-12-16",
  "kategoria": {
   "Barvy na vlasy > Bez henny": 3,
@@ -20,10 +20,10 @@
  },
  "klient": "voono",
  "opravy": {
-  "cena_z_webu": 7,
+  "cena_z_webu": 4,
   "gtin_odstraneny": 4,
   "nazov_rozsireny": 72,
-  "obrazky_z_webu": 14,
+  "obrazky_z_webu": 13,
   "popis_z_webu": 0,
   "sklad_z_webu": 0
  },
@@ -56,10 +56,7 @@
  "zmeny_cien": [
   "3321 Chestnut - S obalem, 100 g: feed 209.30/209.30, web 299.00/299.00",
   "3736 Strawberry Blonde - S obalem, 100 g: feed 209.30/209.30, web 299.00/299.00",
-  "3512 Amla: feed 244.30/244.30, web 349.00/349.00",
   "3764 Henna Soft Black - S obalem, 100 g: feed 209.30/209.30, web 299.00/299.00",
-  "3769 Henna Rose Brown - S obalem, 100 g: feed 209.30/209.30, web 299.00/299.00",
-  "3788 Indigo - S obalem, 100 g: feed 209.30/209.30, web 299.00/299.00",
-  "3426 Maska na vlasy Hair of Gaurí: feed 244.30/244.30, web 349.00/349.00"
+  "3788 Indigo - S obalem, 100 g: feed 209.30/209.30, web 299.00/299.00"
  ]
 }

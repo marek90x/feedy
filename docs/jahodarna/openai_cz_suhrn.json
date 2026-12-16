@@ -1,6 +1,6 @@
 {
- "cas": "2026-12-16T03:07:34Z",
- "den": "2026-12-15",
+ "cas": "2026-12-16T08:48:24Z",
+ "den": "2026-12-16",
  "kategoria": {
   "Cibuloviny a hlízy": 1040,
   "Prostokořenné sazenice květin a trvalek": 206,
@@ -15,7 +15,7 @@
   "znacka_doplnena": 1497
  },
  "platforma": "openai",
- "pribudlo": 2,
+ "pribudlo": 0,
  "sklad": {
   "in_stock": 1553,
   "out_of_stock": 109
@@ -1688,7 +1688,6 @@
   "SET-HVEZDNIK-PAPILIO-BILA",
   "SET-HVEZDNIK-PAPILIO-GRAFIT"
  ],
- "vypadky_zdroja": 1,
  "vyradene": {
   "letničky nie sú trvalky": 12,
   "mimo vybraných kategórií": 2211,
