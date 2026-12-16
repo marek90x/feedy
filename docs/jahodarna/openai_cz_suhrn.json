@@ -1,5 +1,5 @@
 {
- "cas": "2026-12-15T14:10:55Z",
+ "cas": "2026-12-16T03:07:34Z",
  "den": "2026-12-15",
  "kategoria": {
   "Cibuloviny a hlízy": 1040,
@@ -1688,6 +1688,7 @@
   "SET-HVEZDNIK-PAPILIO-BILA",
   "SET-HVEZDNIK-PAPILIO-GRAFIT"
  ],
+ "vypadky_zdroja": 1,
  "vyradene": {
   "letničky nie sú trvalky": 12,
   "mimo vybraných kategórií": 2211,
