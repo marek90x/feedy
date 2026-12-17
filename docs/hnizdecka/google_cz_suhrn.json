@@ -1,5 +1,5 @@
 {
- "cas": "2026-12-17T13:18:01Z",
+ "cas": "2026-12-17T22:15:41Z",
  "chyba_v_zdroji": [
   "4078",
   "4323",
@@ -52,8 +52,8 @@
  },
  "platforma": "google",
  "sklad": {
-  "in stock": 994,
-  "out of stock": 133,
+  "in stock": 993,
+  "out of stock": 134,
   "preorder": 197
  },
  "stitky": {
@@ -68,8 +68,8 @@
   },
   "custom_label_3": {
    "na_objednavku": 197,
-   "nedostupne": 133,
-   "skladem": 994
+   "nedostupne": 134,
+   "skladem": 993
   },
   "custom_label_4": {
    "cudzia_znacka": 125,
