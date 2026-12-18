@@ -1,6 +1,6 @@
 {
- "cas": "2026-12-17T22:22:41Z",
- "den": "2026-12-17",
+ "cas": "2026-12-18T05:42:06Z",
+ "den": "2026-12-18",
  "kategoria": {
   "Cibuľoviny a hľuzy": 1082,
   "Ruže": 151,
@@ -15,7 +15,7 @@
   "znacka_doplnena": 1347
  },
  "platforma": "openai",
- "pribudlo": 2,
+ "pribudlo": 0,
  "sklad": {
   "in_stock": 1496,
   "out_of_stock": 114
@@ -74,7 +74,7 @@
   "16227"
  ],
  "stiahnute_out_of_stock": 114,
- "ubudlo": 5,
+ "ubudlo": 0,
  "v_kanali_id": [
   "1010",
   "1034",
