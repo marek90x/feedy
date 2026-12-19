@@ -1,5 +1,5 @@
 {
- "cas": "2026-12-19T17:17:26Z",
+ "cas": "2026-12-19T21:31:15Z",
  "chyba_v_zdroji": [
   "4078",
   "4323",
@@ -78,6 +78,7 @@
    "vlastna_vyroba": 1158
   }
  },
+ "vypadky_zdroja": 1,
  "vyradene": {
   "chýba obrázok": 2,
   "chýba popis": 2
