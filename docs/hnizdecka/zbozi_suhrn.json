@@ -3,18 +3,18 @@
   "5317 Hnízdečka od Barunky Mušelínová plenka - malá - náhodná barva",
   "5776 Hnízdečka od Barunky Doplatek dopravy"
  ],
- "cas": "2026-12-19T12:20:56Z",
+ "cas": "2026-12-19T13:23:52Z",
  "den": "2026-12-19",
  "doplnky": {
   "darcek_text": 125,
-  "vlastny_text": 1141
+  "vlastny_text": 1100
  },
  "dostupnost_nezmenena": [
   "4771_S ?"
  ],
  "kategoria": {
   "Dětské zboží | Dětské batohy": 4,
-  "Dětské zboží | Dětské deky": 802,
+  "Dětské zboží | Dětské deky": 761,
   "Dětské zboží | Dětský nábytek | Dekorace do dětského pokoje | Ostatní dekorace do dětského pokoje": 9,
   "Dětské zboží | Dětský nábytek | Dětské postele a kolébky | Mantinely do postýlky": 62,
   "Dětské zboží | Dětský nábytek | Dětské postele a kolébky | Nebesa nad postýlku": 10,
@@ -43,7 +43,9 @@
   "Kultura a zábava | Volný čas | Společenské hry | Karetní hry | Pexesa": 1,
   "Kultura a zábava | Volný čas | Výtvarné potřeby | Výtvarné sady": 1,
   "Oblečení a móda | Dětská móda | Kojenecké oblečení | Kojenecká trička a košile": 4,
-  "Oblečení a móda | Dětská móda | Kojenecké oblečení | Kojenecké body, dupačky, overaly | Kojenecké body": 4
+  "Oblečení a móda | Dětská móda | Kojenecké oblečení | Kojenecké body, dupačky, overaly | Kojenecké body": 4,
+  "Oblečení a móda | Dětská móda | Kojenecké oblečení | Kojenecké čepice": 40,
+  "Oblečení a móda | Módní doplňky | Šátky a šály | Šátky": 1
  },
  "klient": "hnizdecka",
  "opravy": {
@@ -52,15 +54,10 @@
   "html_v_nazve": 0,
   "html_v_popise": 0,
   "kod_v_nazve": 0,
-  "param_doplneny": 1019,
+  "param_doplneny": 1018,
   "popis_doplneny": 0
  },
  "platforma": "zbozi",
- "poplach": {
-  "dovod": "2 ponúk nemá v konfigurácii cieľovú kategóriu: 3595 Agbo Tunel zimní dětský šedý 100% extrafine merino vlna Vanilla; 3596 Agbo Tunel zimný dívčí růžový 100% extrafine merino vlna Vanilla",
-  "od": "2026-12-19 12:20 UTC",
-  "posledny": "2026-12-19 12:20 UTC"
- },
  "vyradene": {
   "dostupnosť 6 - 8 týdnů (Bára 30. 11. 2026: mimo všetkých feedov, kým nemá inú dostupnosť)": 4
  },

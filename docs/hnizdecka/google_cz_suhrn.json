@@ -1,5 +1,5 @@
 {
- "cas": "2026-12-19T12:20:45Z",
+ "cas": "2026-12-19T13:23:37Z",
  "chyba_v_zdroji": [
   "4078",
   "4323",
@@ -13,6 +13,7 @@
   "1247": 1,
   "1253": 37,
   "1259": 24,
+  "177": 3,
   "2125": 31,
   "2314": 31,
   "2541": 4,
@@ -27,9 +28,10 @@
   "5411": 6,
   "5412": 14,
   "543612": 6,
-  "543664": 660,
+  "543664": 619,
   "543665": 125,
   "549": 3,
+  "5625": 38,
   "5628": 7,
   "573": 3,
   "576": 18,
@@ -51,11 +53,6 @@
   "znacka_doplnena": 0
  },
  "platforma": "google",
- "poplach": {
-  "dovod": "2 ponúk nemá v konfigurácii cieľovú kategóriu: 3595 Agbo Tunel zimní dětský šedý 100% extrafine merino vlna Vanilla | Pro maminky & oblečení > Pletené čepice a sety dětské; 3596 Agbo Tunel zimný dívčí růžový 100% extrafine merino vlna Vanilla | Pro maminky & oblečení > Pletené čepice a sety dětské",
-  "od": "2026-12-19 12:20 UTC",
-  "posledny": "2026-12-19 12:20 UTC"
- },
  "sklad": {
   "in stock": 992,
   "out of stock": 134,
@@ -77,8 +74,8 @@
    "skladem": 992
   },
   "custom_label_4": {
-   "cudzia_znacka": 125,
-   "vlastna_vyroba": 1199
+   "cudzia_znacka": 166,
+   "vlastna_vyroba": 1158
   }
  },
  "vyradene": {
@@ -98,9 +95,10 @@
  "vystup_ponuk": 1324,
  "zdroj_ponuk": 1328,
  "znacky": {
+  "Agbo": 41,
   "Bukowski Design": 18,
   "Childhome": 6,
-  "Hnízdečka od Barunky": 1199,
+  "Hnízdečka od Barunky": 1158,
   "Infantino": 1,
   "Jollein": 19,
   "Little Dutch": 51,
