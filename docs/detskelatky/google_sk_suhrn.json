@@ -1,6 +1,6 @@
 {
- "cas": "2026-12-19T03:12:50Z",
- "den": "2026-12-18",
+ "cas": "2026-12-19T05:19:20Z",
+ "den": "2026-12-19",
  "kategoria": {
   "(bez kategórie)": 585
  },
@@ -21,7 +21,6 @@
   "preorder": 25
  },
  "stitky": {},
- "vypadky_zdroja": 1,
  "vyradene": {
   "doplatok dopravy za 0,01 Kč, nie produkt (ako vo feede Zboží)": 1,
   "nulová cena": 1

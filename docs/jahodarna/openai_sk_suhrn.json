@@ -1,6 +1,6 @@
 {
- "cas": "2026-12-19T03:23:38Z",
- "den": "2026-12-18",
+ "cas": "2026-12-19T05:31:09Z",
+ "den": "2026-12-19",
  "kategoria": {
   "Cibuľoviny a hľuzy": 1081,
   "Ruže": 151,
@@ -74,7 +74,7 @@
   "16227"
  ],
  "stiahnute_out_of_stock": 115,
- "ubudlo": 1,
+ "ubudlo": 0,
  "v_kanali_id": [
   "1010",
   "1034",
@@ -2295,7 +2295,6 @@
   "9989",
   "9991"
  ],
- "vypadky_zdroja": 1,
  "vyradene": {
   "letničky nie sú trvalky": 6,
   "mimo vybraných kategórií": 1936,

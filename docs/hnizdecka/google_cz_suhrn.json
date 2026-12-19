@@ -1,12 +1,12 @@
 {
- "cas": "2026-12-19T03:17:29Z",
+ "cas": "2026-12-19T05:23:52Z",
  "chyba_v_zdroji": [
   "4078",
   "4323",
   "5465",
   "631"
  ],
- "den": "2026-12-18",
+ "den": "2026-12-19",
  "kategoria": {
   "100": 8,
   "1242": 2,
@@ -62,8 +62,8 @@
    "sety_hnizdecka": 105
   },
   "custom_label_2": {
-   "bez_predaja": 323,
-   "predava": 951,
+   "bez_predaja": 309,
+   "predava": 965,
    "top": 50
   },
   "custom_label_3": {
@@ -76,7 +76,6 @@
    "vlastna_vyroba": 1199
   }
  },
- "vypadky_zdroja": 1,
  "vyradene": {
   "chýba obrázok": 2,
   "chýba popis": 2
