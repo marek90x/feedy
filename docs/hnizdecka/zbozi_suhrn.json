@@ -3,7 +3,7 @@
   "5317 Hnízdečka od Barunky Mušelínová plenka - malá - náhodná barva",
   "5776 Hnízdečka od Barunky Doplatek dopravy"
  ],
- "cas": "2026-12-19T05:24:05Z",
+ "cas": "2026-12-19T12:20:56Z",
  "den": "2026-12-19",
  "doplnky": {
   "darcek_text": 125,
@@ -56,6 +56,11 @@
   "popis_doplneny": 0
  },
  "platforma": "zbozi",
+ "poplach": {
+  "dovod": "2 ponúk nemá v konfigurácii cieľovú kategóriu: 3595 Agbo Tunel zimní dětský šedý 100% extrafine merino vlna Vanilla; 3596 Agbo Tunel zimný dívčí růžový 100% extrafine merino vlna Vanilla",
+  "od": "2026-12-19 12:20 UTC",
+  "posledny": "2026-12-19 12:20 UTC"
+ },
  "vyradene": {
   "dostupnosť 6 - 8 týdnů (Bára 30. 11. 2026: mimo všetkých feedov, kým nemá inú dostupnosť)": 4
  },

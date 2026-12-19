@@ -1,5 +1,5 @@
 {
- "cas": "2026-12-19T05:23:52Z",
+ "cas": "2026-12-19T12:20:45Z",
  "chyba_v_zdroji": [
   "4078",
   "4323",
@@ -51,6 +51,11 @@
   "znacka_doplnena": 0
  },
  "platforma": "google",
+ "poplach": {
+  "dovod": "2 ponúk nemá v konfigurácii cieľovú kategóriu: 3595 Agbo Tunel zimní dětský šedý 100% extrafine merino vlna Vanilla | Pro maminky & oblečení > Pletené čepice a sety dětské; 3596 Agbo Tunel zimný dívčí růžový 100% extrafine merino vlna Vanilla | Pro maminky & oblečení > Pletené čepice a sety dětské",
+  "od": "2026-12-19 12:20 UTC",
+  "posledny": "2026-12-19 12:20 UTC"
+ },
  "sklad": {
   "in stock": 992,
   "out of stock": 134,
