@@ -3,7 +3,7 @@
   "5317 Hnízdečka od Barunky Mušelínová plenka - malá - náhodná barva",
   "5776 Hnízdečka od Barunky Doplatek dopravy"
  ],
- "cas": "2026-12-18T22:09:19Z",
+ "cas": "2026-12-19T03:20:34Z",
  "den": "2026-12-18",
  "doplnky": {
   "darcek_text": 125,
@@ -56,6 +56,7 @@
   "popis_doplneny": 0
  },
  "platforma": "zbozi",
+ "vypadky_zdroja": 1,
  "vyradene": {
   "dostupnosť 6 - 8 týdnů (Bára 30. 11. 2026: mimo všetkých feedov, kým nemá inú dostupnosť)": 4
  },
