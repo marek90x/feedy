@@ -1,10 +1,10 @@
 {
  "bez_popisu": [],
- "cas": "2026-12-20T12:26:23Z",
+ "cas": "2026-12-20T21:42:56Z",
  "den": "2026-12-20",
  "kategoria": {
   "Heureka.cz | Hobby | Galanterie a metráž | Metráž": 418,
-  "Heureka.cz | Hobby | Galanterie a metráž | Textilní galanterie | Měkká galanterie | Nášivky": 17,
+  "Heureka.cz | Hobby | Galanterie a metráž | Textilní galanterie | Měkká galanterie | Nášivky": 16,
   "Heureka.cz | Hobby | Galanterie a metráž | Textilní galanterie | Měkká galanterie | Prýmky, stuhy, mašle, lemovky": 42,
   "Heureka.cz | Hobby | Galanterie a metráž | Výplňový materiál": 2,
   "Heureka.cz | Hobby | Zábava | Originální dárky | Dárkové poukazy": 6
@@ -14,14 +14,14 @@
   "doplnene_HEUREKA_CPC": 8,
   "ean_odstraneny": 0,
   "html_v_nazve": 0,
-  "html_v_popise": 466,
+  "html_v_popise": 465,
   "kod_v_nazve": 646,
   "nazov_doplneny": 418,
-  "nazov_rucne": 16,
-  "param_doplneny": 742,
+  "nazov_rucne": 15,
+  "param_doplneny": 740,
   "param_premenovany": 1165,
   "param_vyhodeny": 497,
-  "pole_vymazane": 838,
+  "pole_vymazane": 837,
   "popis_doplneny": 0
  },
  "platforma": "heureka",
@@ -31,6 +31,6 @@
   "názov na webe patrí inému variantu (14. 11.: pejsci = Zaječí balerína, stuha starorůžová = béžová, vaflový béžový = Mauve, husa na zádech 12×12 = Husa s mládětem); vrátiť po oprave webu": 4,
   "střihy (Marek 12. 11.)": 7
  },
- "vystup_ponuk": 485,
- "zdroj_ponuk": 875
+ "vystup_ponuk": 484,
+ "zdroj_ponuk": 874
 }
