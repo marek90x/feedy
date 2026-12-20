@@ -1,12 +1,12 @@
 {
- "cas": "2026-12-19T21:31:15Z",
+ "cas": "2026-12-20T05:13:27Z",
  "chyba_v_zdroji": [
   "4078",
   "4323",
   "5465",
   "631"
  ],
- "den": "2026-12-19",
+ "den": "2026-12-20",
  "kategoria": {
   "100": 8,
   "1242": 2,
@@ -78,7 +78,6 @@
    "vlastna_vyroba": 1158
   }
  },
- "vypadky_zdroja": 1,
  "vyradene": {
   "chýba obrázok": 2,
   "chýba popis": 2
