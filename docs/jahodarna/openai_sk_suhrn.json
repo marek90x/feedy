@@ -1,10 +1,10 @@
 {
- "cas": "2026-12-21T05:59:18Z",
+ "cas": "2026-12-21T15:46:05Z",
  "den": "2026-12-21",
  "kategoria": {
-  "Cibuľoviny a hľuzy": 1078,
+  "Cibuľoviny a hľuzy": 1079,
   "Ruže": 151,
-  "Sadenice jahôd": 103,
+  "Sadenice jahôd": 102,
   "Trvalky": 19,
   "Voľnokorenné sadenice kvetov a trvaliek": 141
  },
@@ -12,10 +12,10 @@
  "opravy": {
   "gtin_odstraneny": 9,
   "popis_z_parametrov": 0,
-  "znacka_doplnena": 1343
+  "znacka_doplnena": 1344
  },
  "platforma": "openai",
- "pribudlo": 0,
+ "pribudlo": 1,
  "sklad": {
   "in_stock": 1492,
   "out_of_stock": 118
@@ -2540,6 +2540,7 @@
    "80344",
    "80393",
    "80422",
+   "80411",
    "24534",
    "80548",
    "78-3483",
@@ -2603,7 +2604,6 @@
    "26063",
    "80848",
    "80858",
-   "80864",
    "80876",
    "80881",
    "26264",

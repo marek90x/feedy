@@ -1,11 +1,11 @@
 {
- "cas": "2026-12-21T05:55:53Z",
+ "cas": "2026-12-21T15:42:07Z",
  "den": "2026-12-21",
  "kategoria": {
-  "Cibuloviny a hlízy": 1036,
+  "Cibuloviny a hlízy": 1037,
   "Prostokořenné sazenice květin a trvalek": 206,
   "Růže": 155,
-  "Sazenice jahodníku": 131,
+  "Sazenice jahodníku": 130,
   "Trvalky": 21
  },
  "klient": "jahodarna",
@@ -15,7 +15,7 @@
   "znacka_doplnena": 1493
  },
  "platforma": "openai",
- "pribudlo": 0,
+ "pribudlo": 1,
  "sklad": {
   "in_stock": 1549,
   "out_of_stock": 114
@@ -1942,6 +1942,7 @@
    "80344",
    "80393",
    "80398",
+   "80411",
    "80422",
    "24534",
    "80547",
@@ -2061,7 +2062,6 @@
    "80852",
    "80854",
    "80858",
-   "80864",
    "80876",
    "26264",
    "26267",

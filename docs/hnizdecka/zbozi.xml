@@ -10606,6 +10606,47 @@ Nedoporučuji sušit v sušičce.</DESCRIPTION>
     <VISIBILITY>1</VISIBILITY>
 <PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>materiál deky</PARAM_NAME><VAL>bavlna</VAL></PARAM><PARAM><PARAM_NAME>do postýlky</PARAM_NAME><VAL>ano</VAL></PARAM><FREE_GIFT_TEXT>Mušelínový slintáček (náhodná barva a vzor) zdarma k nákupu od 2 000 Kč</FREE_GIFT_TEXT><EXTRA_MESSAGE>custom</EXTRA_MESSAGE><CUSTOM_TEXT>Poctivá ruční česká výroba, ušito s láskou a osobním přístupem</CUSTOM_TEXT></SHOPITEM>
 <SHOPITEM>
+    <PRODUCTNAME>Hnízdečka od Barunky Rostoucí tepláčky baggy - jemné květinky Velikost: 56</PRODUCTNAME>
+    <DESCRIPTION>Roztomilé tepláčky, které díky vysokým nápletům vašemu miminku dlouho vydrží. Tepláčky můžete zkombinovat i s čepičkou, nebo čelenkou. Tepláčky jsou šité z příjemného, žebrovaného úpletu.
+Materiál : 94%bavlna , 6%elasten
+Certifikace : Oeko - Tex Standard 100. I. třída
+Praní : na šetrný program na 30 °C
+Nedoporučuji sušit v sušičce.</DESCRIPTION>
+    <URL>https://www.hnizdeckaodbarunky.cz/rostouci-teplacky-baggy-jemne-kvetinky/?variantId=2908</URL>
+    <PRICE_VAT>390,00</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <SHOP_DEPOTS>211000</SHOP_DEPOTS>
+    <ITEM_ID>2413_56</ITEM_ID>
+    <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/2413-1_teplacky-kyticky.png?66fd657a</IMGURL>
+    <IMGURL_ALTERNATIVE>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/2413_teplacky-kyticky--1.png?66fd657a</IMGURL_ALTERNATIVE>
+    <ITEMGROUP_ID>2413</ITEMGROUP_ID>
+    <MANUFACTURER>Hnízdečka od Barunky</MANUFACTURER>
+    <CATEGORYTEXT>Dětské zboží | Dětské deky</CATEGORYTEXT>
+    <CUSTOM_LABEL_0>Pro maminky &amp; oblečení | Tepláčky baggy</CUSTOM_LABEL_0>
+    <PRODUCT>Hnízdečka od Barunky Rostoucí tepláčky baggy - jemné květinky Velikost: 56</PRODUCT>
+    <DELIVERY>
+        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS</DELIVERY_ID>
+        <DELIVERY_PRICE>150,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <VISIBILITY>1</VISIBILITY>
+    <PARAM>
+        <PARAM_NAME>Velikost</PARAM_NAME>
+        <VAL>56</VAL>
+    </PARAM>
+<EXTRA_MESSAGE>custom</EXTRA_MESSAGE><CUSTOM_TEXT>Poctivá ruční česká výroba, ušito s láskou a osobním přístupem</CUSTOM_TEXT></SHOPITEM>
+<SHOPITEM>
     <PRODUCTNAME>Hnízdečka od Barunky Rostoucí tepláčky baggy - jemné květinky Velikost: 62</PRODUCTNAME>
     <DESCRIPTION>Roztomilé tepláčky, které díky vysokým nápletům vašemu miminku dlouho vydrží. Tepláčky můžete zkombinovat i s čepičkou, nebo čelenkou. Tepláčky jsou šité z příjemného, žebrovaného úpletu.
 Materiál : 94%bavlna , 6%elasten
@@ -35273,42 +35314,6 @@ Díky nepropustnému materiálu můžete taštičku bez obav použít i na vlhk�
     </DELIVERY>
     <VISIBILITY>1</VISIBILITY>
 <EXTRA_MESSAGE>custom</EXTRA_MESSAGE><CUSTOM_TEXT>Poctivá ruční česká výroba, ušito s láskou a osobním přístupem</CUSTOM_TEXT></SHOPITEM>
-<SHOPITEM>
-    <PRODUCTNAME>BK WYATT bílý medvěd v hnědých kalhotách (35 cm) Bukowski Design</PRODUCTNAME>
-    <DESCRIPTION>BK WYATT – bílý medvěd v hnědých kalhotách (35 cm)
-Roztomilý plyšový medvěd Wyatt od švédské značky Bukowski Design je přesně ten typ mazlíčka, který si získá srdce dětí i dospělých. Je heboučký, krásně zpracovaný a díky svým stylovým hnědým kalhotám působí jako malý elegantní kamarád připravený na každé dobrodružství.
-Medvídek Wyatt má své vlastní jméno, jak je pro Bukowski Design typické, a je navržen s důrazem na jemnost, bezpečnost a nadčasový design. Je vyrobený z měkkého kvalitního plyše a má příjemně měkkou polyesterovou výplň – ideální na mazlení, spaní nebo jako dekorace do dětského pokojíčku.
-Hračka splňuje bezpečnostní normy a je vhodná pro děti od 6 měsíců+. Na údržbu je jednoduchý – stačí ruční praní na 30 °C, aby zůstal čistý a hebký jako nový.
-Medvídek Wyatt je perfektním dárkem k narození miminka, narozeninám nebo jako krásný dárek „jen tak“.</DESCRIPTION>
-    <URL>https://www.hnizdeckaodbarunky.cz/bk-wyatt-bily-medved-v-hnedych-kalhotach--35-cm--bukowski-design/</URL>
-    <PRICE_VAT>890,00</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <SHOP_DEPOTS>211000</SHOP_DEPOTS>
-    <ITEM_ID>4935</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.hnizdeckaodbarunky.cz/user/shop/orig/5017_medvidek-bukowski.png?6936d3b8</IMGURL>
-    <ITEMGROUP_ID>5017</ITEMGROUP_ID>
-    <MANUFACTURER>Bukowski Design</MANUFACTURER>
-    <CATEGORYTEXT>Dětské zboží | Hračky | Plyšáci</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Hračky a doplňky | Bukowski</CUSTOM_LABEL_0>
-    <PRODUCT>BK WYATT bílý medvěd v hnědých kalhotách (35 cm) Bukowski Design</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>150,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-</SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Hnízdečka od Barunky Zimní fusak - černý s hnědou kožešinou</PRODUCTNAME>
     <DESCRIPTION>Krásně teploučký a hřejivý fusak do kočárku, který krásně zahřeje miminko a potěší maminku svým krásným designem a funkčností. Fusak využijete jak v korbičce, tak i ve sportovním kočárku.
