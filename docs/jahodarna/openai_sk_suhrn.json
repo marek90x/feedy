@@ -1,5 +1,5 @@
 {
- "cas": "2026-12-22T14:23:51Z",
+ "cas": "2026-12-22T23:24:16Z",
  "den": "2026-12-22",
  "kategoria": {
   "Cibuľoviny a hľuzy": 1080,
@@ -2295,6 +2295,7 @@
   "9989",
   "9991"
  ],
+ "vypadky_zdroja": 1,
  "vyradene": {
   "letničky nie sú trvalky": 6,
   "mimo vybraných kategórií": 1936,
