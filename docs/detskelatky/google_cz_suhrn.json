@@ -1,5 +1,5 @@
 {
- "cas": "2026-12-22T12:57:15Z",
+ "cas": "2026-12-22T14:08:33Z",
  "den": "2026-12-22",
  "kategoria": {
   "(bez kategórie)": 586
@@ -16,12 +16,11 @@
  },
  "platforma": "google",
  "sklad": {
-  "in stock": 492,
-  "out of stock": 68,
+  "in stock": 493,
+  "out of stock": 67,
   "preorder": 26
  },
  "stitky": {},
- "vypadky_zdroja": 1,
  "vyradene": {
   "doplatok dopravy za 0,01 Kč, nie produkt (ako vo feede Zboží)": 1
  },

@@ -1,5 +1,5 @@
 {
- "cas": "2026-12-22T13:03:22Z",
+ "cas": "2026-12-22T14:15:30Z",
  "chyba_v_zdroji": [
   "4078",
   "4323",
@@ -37,7 +37,7 @@
   "576": 18,
   "6267": 1,
   "6899": 16,
-  "696": 11,
+  "696": 12,
   "7068": 16,
   "7070": 10,
   "7072": 63,
@@ -49,36 +49,35 @@
   "gtin_odstraneny": 0,
   "nazov_z_feedu": 0,
   "preorder_bez_datumu": 0,
-  "skupina_zrusena": 1023,
+  "skupina_zrusena": 1024,
   "znacka_doplnena": 0
  },
  "platforma": "google",
  "sklad": {
   "in stock": 991,
-  "out of stock": 134,
+  "out of stock": 135,
   "preorder": 199
  },
  "stitky": {
   "custom_label_1": {
-   "ostatne": 1219,
+   "ostatne": 1220,
    "sety_hnizdecka": 105
   },
   "custom_label_2": {
-   "bez_predaja": 309,
+   "bez_predaja": 310,
    "predava": 965,
    "top": 50
   },
   "custom_label_3": {
    "na_objednavku": 199,
-   "nedostupne": 134,
+   "nedostupne": 135,
    "skladem": 991
   },
   "custom_label_4": {
    "cudzia_znacka": 166,
-   "vlastna_vyroba": 1158
+   "vlastna_vyroba": 1159
   }
  },
- "vypadky_zdroja": 1,
  "vyradene": {
   "chýba obrázok": 2,
   "chýba popis": 2
@@ -93,13 +92,13 @@
    "5317"
   ]
  },
- "vystup_ponuk": 1324,
- "zdroj_ponuk": 1328,
+ "vystup_ponuk": 1325,
+ "zdroj_ponuk": 1329,
  "znacky": {
   "Agbo": 41,
   "Bukowski Design": 18,
   "Childhome": 6,
-  "Hnízdečka od Barunky": 1158,
+  "Hnízdečka od Barunky": 1159,
   "Infantino": 1,
   "Jollein": 19,
   "Little Dutch": 51,

@@ -1,9 +1,9 @@
 {
  "bez_popisu": [],
- "cas": "2026-12-22T13:01:51Z",
+ "cas": "2026-12-22T14:11:29Z",
  "den": "2026-12-22",
  "kategoria": {
-  "Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil": 418,
+  "Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil": 419,
   "Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Nažehlovací záplaty": 16,
   "Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Ostatní galanterie": 44,
   "Kultura a zábava | Volný čas | Oslavy a dárky | Dárkové poukazy": 6
@@ -15,20 +15,19 @@
   "html_v_popise": 0,
   "kod_v_nazve": 4,
   "nazov_rucne": 13,
-  "param_doplneny": 927,
-  "param_premenovany": 1235,
-  "param_vyhodeny": 534,
-  "pole_vymazane": 774,
+  "param_doplneny": 928,
+  "param_premenovany": 1238,
+  "param_vyhodeny": 535,
+  "pole_vymazane": 776,
   "popis_doplneny": 0
  },
  "platforma": "zbozi",
- "vypadky_zdroja": 1,
  "vyradene": {
   "doplatok dopravy, nie produkt": 1,
   "látky na objednávku (DELIVERY_DATE -1, všeobecný názov; Marek 12. 11.)": 378,
   "názov na webe patrí inému variantu (14. 11.: pejsci = Zaječí balerína, stuha starorůžová = béžová, vaflový béžový = Mauve, husa na zádech 12×12 = Husa s mládětem); vrátiť po oprave webu": 4,
   "střihy (Marek 12. 11.)": 7
  },
- "vystup_ponuk": 484,
- "zdroj_ponuk": 874
+ "vystup_ponuk": 485,
+ "zdroj_ponuk": 875
 }
