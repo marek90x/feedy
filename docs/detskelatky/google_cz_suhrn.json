@@ -1,6 +1,6 @@
 {
- "cas": "2026-12-22T23:11:56Z",
- "den": "2026-12-22",
+ "cas": "2026-12-23T06:06:29Z",
+ "den": "2026-12-23",
  "kategoria": {
   "(bez kategórie)": 586
  },
@@ -10,18 +10,17 @@
   "nazov_prefix": 4,
   "nazov_z_feedu": 0,
   "preorder_bez_datumu": 0,
-  "preorder_datum_doplneny": 26,
+  "preorder_datum_doplneny": 27,
   "skupina_zrusena": 580,
   "znacka_doplnena": 583
  },
  "platforma": "google",
  "sklad": {
-  "in stock": 493,
+  "in stock": 492,
   "out of stock": 67,
-  "preorder": 26
+  "preorder": 27
  },
  "stitky": {},
- "vypadky_zdroja": 1,
  "vyradene": {
   "doplatok dopravy za 0,01 Kč, nie produkt (ako vo feede Zboží)": 1
  },
@@ -38,6 +37,7 @@
    "16331",
    "P00595",
    "P00544",
+   "P00419",
    "P00366",
    "P01242",
    "P01245",
