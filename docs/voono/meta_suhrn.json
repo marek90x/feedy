@@ -1,6 +1,6 @@
 {
  "bez_popisu": [],
- "cas": "2026-12-24T06:27:32Z",
+ "cas": "2026-12-24T14:11:56Z",
  "den": "2026-12-24",
  "kategoria": {
   "Barvy na vlasy > Bez henny": 3,
@@ -20,7 +20,7 @@
  },
  "klient": "voono",
  "opravy": {
-  "cena_z_webu": 4,
+  "cena_z_webu": 3,
   "gtin_odstraneny": 4,
   "nazov_rozsireny": 73,
   "obrazky_z_webu": 13,
@@ -54,7 +54,6 @@
  "zdroj_ponuk": 124,
  "zmeny_cien": [
   "43329 Šampon pro objem a výživu vlasů 290ml: feed 419.30/419.30, web 599.00/599.00",
-  "3512 Amla: feed 244.30/244.30, web 349.00/349.00",
   "3454 Hydratační kondicionér pro poškozené vlasy 250ml: feed 300.30/300.30, web 429.00/429.00",
   "3450 Hydratační šampon pro poškozené vlasy 250ml: feed 272.30/272.30, web 389.00/389.00"
  ]
