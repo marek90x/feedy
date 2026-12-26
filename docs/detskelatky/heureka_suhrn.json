@@ -1,6 +1,6 @@
 {
  "bez_popisu": [],
- "cas": "2026-12-25T23:02:03Z",
+ "cas": "2026-12-26T03:15:01Z",
  "den": "2026-12-25",
  "kategoria": {
   "Heureka.cz | Hobby | Galanterie a metráž | Metráž": 418,
@@ -25,6 +25,7 @@
   "popis_doplneny": 0
  },
  "platforma": "heureka",
+ "vypadky_zdroja": 1,
  "vyradene": {
   "doplatok dopravy, nie produkt": 1,
   "látky na objednávku (DELIVERY_DATE -1, všeobecný názov; Marek 12. 11.)": 378,
