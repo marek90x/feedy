@@ -3,7 +3,7 @@
   "5317 Hnízdečka od Barunky Mušelínová plenka - malá - náhodná barva",
   "5776 Hnízdečka od Barunky Doplatek dopravy"
  ],
- "cas": "2026-12-26T13:16:49Z",
+ "cas": "2026-12-26T21:59:25Z",
  "den": "2026-12-26",
  "doplnky": {
   "darcek_text": 125,
@@ -49,7 +49,7 @@
  },
  "klient": "hnizdecka",
  "opravy": {
-  "dodanie_mapa": 992,
+  "dodanie_mapa": 991,
   "ean_odstraneny": 0,
   "html_v_nazve": 0,
   "html_v_popise": 0,
