@@ -1,5 +1,5 @@
 {
- "cas": "2026-12-26T03:22:40Z",
+ "cas": "2026-12-26T06:09:13Z",
  "den": "2026-12-25",
  "kategoria": {
   "Cibuloviny a hlízy": 1036,
@@ -15,6 +15,11 @@
   "znacka_doplnena": 1492
  },
  "platforma": "openai",
+ "poplach": {
+  "dovod": "zdrojový feed sa nedá stiahnuť alebo prečítať: HTTP Error 403: Forbidden",
+  "od": "2026-12-26 06:09 UTC",
+  "posledny": "2026-12-26 06:09 UTC"
+ },
  "pribudlo": 0,
  "sklad": {
   "in_stock": 1548,
@@ -1689,7 +1694,7 @@
   "SET-HVEZDNIK-PAPILIO-BILA",
   "SET-HVEZDNIK-PAPILIO-GRAFIT"
  ],
- "vypadky_zdroja": 1,
+ "vypadky_zdroja": 2,
  "vyradene": {
   "letničky nie sú trvalky": 12,
   "mimo vybraných kategórií": 2211,

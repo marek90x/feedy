@@ -1,5 +1,5 @@
 {
- "cas": "2026-12-26T03:18:05Z",
+ "cas": "2026-12-26T06:04:36Z",
  "chyba_v_zdroji": [
   "4078",
   "4323",
@@ -53,6 +53,11 @@
   "znacka_doplnena": 0
  },
  "platforma": "google",
+ "poplach": {
+  "dovod": "feed s názvami sa nedá stiahnuť alebo prečítať: HTTP Error 403: Forbidden",
+  "od": "2026-12-26 06:04 UTC",
+  "posledny": "2026-12-26 06:04 UTC"
+ },
  "sklad": {
   "in stock": 991,
   "out of stock": 135,
@@ -78,7 +83,7 @@
    "vlastna_vyroba": 1159
   }
  },
- "vypadky_zdroja": 1,
+ "vypadky_zdroja": 2,
  "vyradene": {
   "chýba obrázok": 2,
   "chýba popis": 2

@@ -1,6 +1,6 @@
 {
  "bez_popisu": [],
- "cas": "2026-12-26T03:15:01Z",
+ "cas": "2026-12-26T06:01:30Z",
  "den": "2026-12-25",
  "kategoria": {
   "Heureka.cz | Hobby | Galanterie a metráž | Metráž": 418,
@@ -25,7 +25,12 @@
   "popis_doplneny": 0
  },
  "platforma": "heureka",
- "vypadky_zdroja": 1,
+ "poplach": {
+  "dovod": "zdrojový feed sa nedá stiahnuť alebo prečítať: HTTP Error 403: Forbidden",
+  "od": "2026-12-26 06:01 UTC",
+  "posledny": "2026-12-26 06:01 UTC"
+ },
+ "vypadky_zdroja": 2,
  "vyradene": {
   "doplatok dopravy, nie produkt": 1,
   "látky na objednávku (DELIVERY_DATE -1, všeobecný názov; Marek 12. 11.)": 378,

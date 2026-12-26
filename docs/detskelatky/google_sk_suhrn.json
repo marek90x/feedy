@@ -1,5 +1,5 @@
 {
- "cas": "2026-12-26T03:13:30Z",
+ "cas": "2026-12-26T05:59:58Z",
  "den": "2026-12-25",
  "kategoria": {
   "(bez kategórie)": 585
@@ -15,13 +15,18 @@
   "znacka_doplnena": 582
  },
  "platforma": "google",
+ "poplach": {
+  "dovod": "zdrojový feed sa nedá stiahnuť alebo prečítať: HTTP Error 403: Forbidden",
+  "od": "2026-12-26 05:59 UTC",
+  "posledny": "2026-12-26 05:59 UTC"
+ },
  "sklad": {
   "in stock": 491,
   "out of stock": 67,
   "preorder": 27
  },
  "stitky": {},
- "vypadky_zdroja": 1,
+ "vypadky_zdroja": 2,
  "vyradene": {
   "doplatok dopravy za 0,01 Kč, nie produkt (ako vo feede Zboží)": 1,
   "nulová cena": 1
