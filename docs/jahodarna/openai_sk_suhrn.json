@@ -1,8 +1,8 @@
 {
- "cas": "2026-12-26T06:10:45Z",
- "den": "2026-12-25",
+ "cas": "2026-12-26T13:22:49Z",
+ "den": "2026-12-26",
  "kategoria": {
-  "Cibuľoviny a hľuzy": 1078,
+  "Cibuľoviny a hľuzy": 1077,
   "Ruže": 151,
   "Sadenice jahôd": 102,
   "Trvalky": 19,
@@ -12,18 +12,13 @@
  "opravy": {
   "gtin_odstraneny": 9,
   "popis_z_parametrov": 0,
-  "znacka_doplnena": 1343
+  "znacka_doplnena": 1342
  },
  "platforma": "openai",
- "poplach": {
-  "dovod": "zdrojový feed sa nedá stiahnuť alebo prečítať: HTTP Error 403: Forbidden",
-  "od": "2026-12-26 06:10 UTC",
-  "posledny": "2026-12-26 06:10 UTC"
- },
  "pribudlo": 0,
  "sklad": {
-  "in_stock": 1491,
-  "out_of_stock": 119
+  "in_stock": 1490,
+  "out_of_stock": 120
  },
  "stiahnute_bez_dat": 608,
  "stiahnute_bez_dat_id": [
@@ -78,7 +73,7 @@
   "16224",
   "16227"
  ],
- "stiahnute_out_of_stock": 119,
+ "stiahnute_out_of_stock": 120,
  "ubudlo": 1,
  "v_kanali_id": [
   "1010",
@@ -2300,11 +2295,10 @@
   "9989",
   "9991"
  ],
- "vypadky_zdroja": 2,
  "vyradene": {
   "letničky nie sú trvalky": 6,
   "mimo vybraných kategórií": 1936,
-  "nie je skladom": 539,
+  "nie je skladom": 540,
   "príslušenstvo (náradie, hnojivá, kvetináče), nie rastliny": 21,
   "príslušenstvo zaradené medzi rastlinami": 2
  },
@@ -2826,6 +2820,7 @@
    "29984",
    "29987",
    "29993",
+   "30002",
    "30008",
    "30020",
    "30032",
@@ -2886,10 +2881,10 @@
    "80379"
   ]
  },
- "vystup_ponuk": 1491,
+ "vystup_ponuk": 1490,
  "zdroj_ponuk": 3995,
  "znacky": {
-  "Jahodárna Brozany": 1371,
+  "Jahodárna Brozany": 1370,
   "Kordes Roses": 119,
   "Semo": 1
  }

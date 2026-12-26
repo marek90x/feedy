@@ -1,8 +1,8 @@
 {
- "cas": "2026-12-26T06:09:13Z",
- "den": "2026-12-25",
+ "cas": "2026-12-26T13:19:54Z",
+ "den": "2026-12-26",
  "kategoria": {
-  "Cibuloviny a hlízy": 1036,
+  "Cibuloviny a hlízy": 1035,
   "Prostokořenné sazenice květin a trvalek": 206,
   "Růže": 155,
   "Sazenice jahodníku": 130,
@@ -12,22 +12,17 @@
  "opravy": {
   "gtin_odstraneny": 9,
   "popis_z_parametrov": 0,
-  "znacka_doplnena": 1492
+  "znacka_doplnena": 1491
  },
  "platforma": "openai",
- "poplach": {
-  "dovod": "zdrojový feed sa nedá stiahnuť alebo prečítať: HTTP Error 403: Forbidden",
-  "od": "2026-12-26 06:09 UTC",
-  "posledny": "2026-12-26 06:09 UTC"
- },
  "pribudlo": 0,
  "sklad": {
-  "in_stock": 1548,
-  "out_of_stock": 115
+  "in_stock": 1547,
+  "out_of_stock": 116
  },
  "stiahnute_bez_dat": 0,
  "stiahnute_bez_dat_id": [],
- "stiahnute_out_of_stock": 115,
+ "stiahnute_out_of_stock": 116,
  "ubudlo": 1,
  "v_kanali_id": [
   "1010",
@@ -1694,11 +1689,10 @@
   "SET-HVEZDNIK-PAPILIO-BILA",
   "SET-HVEZDNIK-PAPILIO-GRAFIT"
  ],
- "vypadky_zdroja": 2,
  "vyradene": {
   "letničky nie sú trvalky": 12,
   "mimo vybraných kategórií": 2211,
-  "nie je skladom": 727,
+  "nie je skladom": 728,
   "príslušenstvo (náradie, hnojivá, kvetináče), nie rastliny": 8
  },
  "vyradene_id": {
@@ -2426,6 +2420,7 @@
    "29984",
    "29987",
    "29993",
+   "30002",
    "30008",
    "30020",
    "30032",
@@ -2456,10 +2451,10 @@
    "80520"
   ]
  },
- "vystup_ponuk": 1548,
+ "vystup_ponuk": 1547,
  "zdroj_ponuk": 4506,
  "znacky": {
-  "Jahodárna Brozany": 1492,
+  "Jahodárna Brozany": 1491,
   "Kordes Roses": 55,
   "SEMO": 1
  }
