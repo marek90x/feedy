@@ -12724,63 +12724,6 @@ nečistit chemicky</DESCRIPTION>
     <ACCESSORY>16367</ACCESSORY>
 <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>Barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>Vzor</PARAM_NAME><VAL>jednobarevný</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
-    <ITEM_ID>16361</ITEM_ID>
-    <PRODUCTNAME>Dětské látky Bavlněný náplet světle béžový metráž 270 g/m² šíře 100 cm</PRODUCTNAME>
-    <PRODUCT>Dětské látky Bavlněný náplet světle béžový metráž 270 g/m² šíře 100 cm</PRODUCT>
-    <DESCRIPTION>Bavlněný náplet světle béžový – prémiová kvalita | elastický náplet metráž
-Kvalitní bavlněný náplet ve světle béžové barvě je ideální pro všechny, kdo hledají jemný, pružný a odolný náplet na oblečení . Tento prémiový náplet je hebký na dotek, pružný a zároveň odolný, takže je vhodný pro každodenní nošení i časté praní.
-Světle béžový náplet je univerzální a elegantní odstín, který dodá vašim projektům nadčasový vzhled. Hodí se na lemování rukávů, pasů, mikin, tepláků, šatů i dětského oblečení . Díky kvalitnímu materiálu si zachovává tvar, nežmolkuje a barva zůstává sytá i po opakovaném praní.
-✔ Bezpečný i pro děti
-Látka splňuje certifikaci Öko-Tex Standard 100 (třída I) , což zaručuje zdravotní nezávadnost. Tento bavlněný náplet pro děti je vhodný i pro kojence a děti do 3 let .
-✔ Vlastnosti produktu
-materiál: bavlněný náplet (elastický úplet)
-barva: světle béžová
-šířka: 100 cm
-gramáž: 270 g/m²
-vlastnosti: pružný, hebký, prodyšný, odolný
-použití: lemy, náplety, pasy, rukávy, dětské oblečení, mikiny, tepláky
-✔ Údržba
-praní na 40 °C
-nebělit
-nečistit chemicky</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/svetla-bezova-bavlneny-naplet-jemne-zebrovany/</URL>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/16361_i624b4be109ba1-svetla-bezova-promo.jpg?69011158</IMGURL>
-    <PRICE_VAT>279,00</PRICE_VAT>
-    <VAT>21%</VAT>
-    <PARAM>
-        <PARAM_NAME>Materiál</PARAM_NAME>
-        <VAL>bavlna s elastanem</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Gramáž</PARAM_NAME>
-        <VAL>270 g/m²</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Šířka</PARAM_NAME>
-        <VAL>110 cm</VAL>
-    </PARAM>
-    <MANUFACTURER>Dětské látky</MANUFACTURER><CATEGORYTEXT>Heureka.cz | Hobby | Galanterie a metráž | Metráž</CATEGORYTEXT>
-    <ISBN>P00762</ISBN>
-
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <ACCESSORY>P01157</ACCESSORY>
-    <ACCESSORY>P01073</ACCESSORY>
-    <ACCESSORY>P00894</ACCESSORY>
-    <ACCESSORY>16367</ACCESSORY>
-<PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>Barva</PARAM_NAME><VAL>béžová</VAL></PARAM><PARAM><PARAM_NAME>Vzor</PARAM_NAME><VAL>jednobarevný</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
     <ITEM_ID>16364</ITEM_ID>
     <PRODUCTNAME>Dětské látky Prémiová teplákovina Lahvově zelená 260g šíře 170 cm metráž</PRODUCTNAME>
     <PRODUCT>Dětské látky Prémiová teplákovina Lahvově zelená 260g šíře 170 cm metráž</PRODUCT>
@@ -12806,62 +12749,6 @@ nebělit
 nečistit chemicky</DESCRIPTION>
     <URL>https://www.detske-latky.cz/lahvove-zelena-260g-premiova-teplakovina/</URL>
     <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/16364_v624b363078984-lahvove-zelena.jpg?69011158</IMGURL>
-    <PRICE_VAT>329,00</PRICE_VAT>
-    <VAT>21%</VAT>
-    <PARAM>
-        <PARAM_NAME>Materiál</PARAM_NAME>
-        <VAL>bavlna s elastanem</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Gramáž</PARAM_NAME>
-        <VAL>260 g/m²</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>Šířka</PARAM_NAME>
-        <VAL>170 cm</VAL>
-    </PARAM>
-    <MANUFACTURER>Dětské látky</MANUFACTURER><CATEGORYTEXT>Heureka.cz | Hobby | Galanterie a metráž | Metráž</CATEGORYTEXT>
-
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM><PARAM_NAME>Pro děti</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
-    <ITEM_ID>16367</ITEM_ID>
-    <PRODUCTNAME>Dětské látky Prémiová teplákovina světlá béžová 260g šíře 170 cm metráž</PRODUCTNAME>
-    <PRODUCT>Dětské látky Prémiová teplákovina světlá béžová 260g šíře 170 cm metráž</PRODUCT>
-    <DESCRIPTION>Detailní popis produktu
-Jednobarevná teplákovina světle béžová – prémiová kvalita pro dětské oblečení
-Kvalitní jednobarevná teplákovina ve světle béžové barvě zaujme svou krásnou kvalitou, jemností a přírodním neutrálním odstínem. Materiál je mimořádně hebký, pružný a zároveň pevný a díky vyšší gramáži patří mezi kvalitní teplákoviny vhodné pro každodenní nošení.
-Teplákovina je speciálně změkčená , díky čemuž je velmi příjemná na dotek i při nošení. Zároveň si zachovává potřebnou pružnost a odolnost, a je tak skvělou volbou především pro šití dětského a kojeneckého oblečení .
-Jemná světle béžová barva působí čistě, přírodně a nadčasově. Neutrální odstín se krásně kombinuje s bílou, smetanovou, hnědou, karamelovou, starorůžovou, starozelenou i nejrůznějšími vzorovanými látkami.
-Ze světle béžové teplákoviny můžete ušít například mikiny, tepláky, šaty, mikinošaty, nákrčníky, čepice, kraťásky, dětské soupravy a další pohodlné oblečení pro děti i dospělé.
-Materiál splňuje přísné požadavky certifikace OEKO-TEX® STANDARD 100, třída I , která je určena pro textilie s nejpřísnějšími požadavky, včetně výrobků pro miminka a malé děti.
-Hlavní výhody:
-prémiová teplákovina s vyšší gramáží
-hebký a příjemný materiál
-pružná a zároveň dostatečně pevná
-speciálně změkčená
-jemná a univerzální světle béžová barva
-ideální na dětské i dospělé oblečení
-snadno kombinovatelná s dalšími látkami
-certifikace OEKO-TEX® STANDARD 100, třída I
-Údržba:
-praní na max. 40 °C
-nebělit
-nečistit chemicky</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/svetla-bezova-260g-premiova-teplakovina/</URL>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/16367_b624b3ec816d46-ecru-1.jpg?69011158</IMGURL>
     <PRICE_VAT>329,00</PRICE_VAT>
     <VAT>21%</VAT>
     <PARAM>

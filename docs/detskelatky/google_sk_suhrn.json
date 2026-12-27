@@ -1,5 +1,5 @@
 {
- "cas": "2026-12-27T05:52:54Z",
+ "cas": "2026-12-27T13:26:56Z",
  "den": "2026-12-27",
  "kategoria": {
   "(bez kategórie)": 585
@@ -16,8 +16,8 @@
  },
  "platforma": "google",
  "sklad": {
-  "in stock": 491,
-  "out of stock": 67,
+  "in stock": 489,
+  "out of stock": 69,
   "preorder": 27
  },
  "stitky": {},
