@@ -1241,59 +1241,6 @@ Co si z kočárkoviny</DESCRIPTION>
     <UNIT>cm</UNIT></PARAM>
     <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
-    <PRODUCTNAME>Nepromokavý polyester/kočárkovina Srdíčka a tečky | Dětské látky</PRODUCTNAME>
-    <DESCRIPTION>Srdíčka a tečky – nepromokavý polyester / kočárkovina
-Dodejte svému šití jemný a nadčasový vzhled! Nepromokavá kočárkovina Srdíčka a tečky zaujme kombinací drobných srdíček a teček v odstínech hnědé a béžové. Přírodní barevné ladění krásně vynikne na dětských i dospělých doplňcích a snadno se kombinuje s jednobarevnými látkami.
-Tato pevná polyesterová tkanina s vodoodpudivými vlastnostmi pomáhá chránit před vlhkostí a větrem. Je odolná, snadno se udržuje a hodí se na praktické výrobky pro každodenní používání doma i na cestách.
-Proč si tuto kočárkovinu zamilujete? ♥
-♥ Něžný motiv drobných srdíček a teček
-♥ Nadčasové odstíny hnědé a béžové
-♥ Pevný a odolný materiál s vodoodpudivými vlastnostmi
-♥ Široké využití na dětské a kočárkové doplňky
-♥ Snadná údržba
-♥ Certifikace OEKO-TEX® STANDARD 100
-Kvalita a bezpečnost
-Tkanina má certifikaci OEKO-TEX® STANDARD 100, která potvrzuje testování textilie na škodlivé látky podle stanovených limitů. Při výběru tak můžete klást důraz na</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/srdicka-a-tecky-nepromokavy-polyester-kocarkovina/</URL>
-    <PRICE_VAT>310,00</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <ITEM_ID>P01213</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/15509_467c04656be48d-drawinghearts-promo.jpg?69011150</IMGURL>
-    <ITEMGROUP_ID>15509</ITEMGROUP_ID>
-    <SHOP_DEPOTS>14100943</SHOP_DEPOTS><CATEGORYTEXT>Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Látky | Nepromokavý polyester/kočárkovina | Nepromokavý polyester/kočárkovina tištěná</CUSTOM_LABEL_0>
-    <PRODUCT>Nepromokavý polyester/kočárkovina Srdíčka a tečky | Dětské látky</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-    <PARAM>
-        <PARAM_NAME>materiál látky</PARAM_NAME>
-        <VAL>kočárkovina</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>gramáž látky</PARAM_NAME>
-        <VAL>190</VAL>
-    <UNIT>g/m2</UNIT></PARAM>
-    <PARAM>
-        <PARAM_NAME>šířka</PARAM_NAME>
-        <VAL>160</VAL>
-    <UNIT>cm</UNIT></PARAM>
-    <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>vzor látky</PARAM_NAME><VAL>puntíky</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
     <PRODUCTNAME>Prémiová bavlna – Labutě a pivoňky | jemná látka na povlečení, závěsy a dětskou výbavičku</PRODUCTNAME>
     <DESCRIPTION>Prémiová bavlna – Labutě a pivoňky (autorský vzor)
 Tato prémiová bavlna s autorským vzorem Labutě a pivoňky přináší do každého prostoru elegantní a romantickou atmosféru. Vzor kombinuje krásné labutě s jemnými pivoňkami ve starorůžovém odstínu, což vytváří delikátní a sofistikovaný design, ideální pro všechny, kteří hledají něco jedinečného a elegantního. Digitální tisk zajišťuje dlouhou životnost barev, které zůstanou živé a syté i po několika praních. Tkanina je jemná, pevná a odolná, což ji činí ideální pro šití povlečení, závěsů, polštářků, hnízdeček a výbavičky pro miminka. Certifikováno Öko-Tex Standard 100, což znamená, že je bezpečná pro děti.
@@ -2191,52 +2138,6 @@ Povlečení, závěsy,</DESCRIPTION>
     <SHOP_DEPOTS>14100943</SHOP_DEPOTS><CATEGORYTEXT>Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil</CATEGORYTEXT>
     <CUSTOM_LABEL_0>Látky | Prémiová bavlna (plátno)</CUSTOM_LABEL_0>
     <PRODUCT>Prémiová bavlna – Medvědi v lese | jemná látka na povlečení, závěsy a dětskou výbavičku</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-    <PARAM>
-        <PARAM_NAME>materiál látky</PARAM_NAME>
-        <VAL>bavlna</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>gramáž látky</PARAM_NAME>
-        <VAL>150</VAL>
-    <UNIT>g/m2</UNIT></PARAM>
-    <PARAM>
-        <PARAM_NAME>šířka</PARAM_NAME>
-        <VAL>155</VAL>
-    <UNIT>cm</UNIT></PARAM>
-    <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>vzor látky</PARAM_NAME><VAL>zvířata</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
-    <PRODUCTNAME>Prémiová bavlna – Baby Dino (autorský vzor) | jemná látka na povlečení, závěsy a dětskou výbavičku</PRODUCTNAME>
-    <DESCRIPTION>Prémiová bavlna s digitálním tiskem – Baby Dino (autorský vzor)
-Tato prémiová bavlna s autorským vzorem Baby Dino je ideální pro šití krásných a bezpečných produktů pro vaše nejmenší. Vzor roztomilých dinosaurů v modré barvě se hodí do každého dětského pokojíčku. Digitální tisk zaručuje živost barev i po mnoha praních, což činí tuto látku vysoce trvanlivou a praktickou.
-Jemná a hebká bavlna je na dotek velmi příjemná, ale zároveň pevná a odolná. Tato hustě tkaná tkanina je enzymatická, což znamená, že se méně mačká, což usnadňuje údržbu. Látka je také certifikována Öko-Tex Standard 100, což znamená, že je bezpečná pro děti, neobsahuje žádné škodlivé látky ani chemikálie a je vhodná pro kojence a děti do 3 let.
-Tento materiál je ideální pro šití povlečení, závěsů, polštářků, hracích podložek, mantinelů, hnízdeček nebo výbavičky pro miminko. Díky své jemnosti a pevnosti je skvělý pro všechny výrobky, které přicházejí do kontaktu s citlivou dětskou pokožkou.
-Navíc máme vzor Baby Dino</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/baby-dino-premiova-bavlna/</URL>
-    <PRICE_VAT>339,00</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <ITEM_ID>P01183</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/15584_r6570ebf0cfee7-baby-dino-promo.jpg?69011151</IMGURL>
-    <ITEMGROUP_ID>15584</ITEMGROUP_ID>
-    <SHOP_DEPOTS>14100943</SHOP_DEPOTS><CATEGORYTEXT>Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Látky | Prémiová bavlna (plátno)</CUSTOM_LABEL_0>
-    <PRODUCT>Prémiová bavlna – Baby Dino (autorský vzor) | jemná látka na povlečení, závěsy a dětskou výbavičku</PRODUCT>
     <DELIVERY>
         <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
         <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
@@ -7713,61 +7614,6 @@ Panel využijete jako přední stranu povlaku na</DESCRIPTION>
     <UNIT>g/m2</UNIT></PARAM>
     <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>vzor látky</PARAM_NAME><VAL>zvířata</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
-    <PRODUCTNAME>Panel L Tanečnice na šedé | Dětské látky</PRODUCTNAME>
-    <DESCRIPTION>Panel L Tanečnice na šedé – prémiová bavlna
-Vytvořte do dětského pokojíčku něžný taneční doplněk! ♥ Licencovaný látkový panel L Tanečnice na šedé je určený k výrobě dětského polštáře. Motiv tanečnice na šedém podkladu krásně vynikne na jeho přední straně a dodá pokojíčku jemný, elegantní vzhled.
-Panel je potištěný na prémiové bavlně pomocí kvalitního digitálního pigmentového tisku. Tato technologie umožňuje vykreslení jemných detailů a při správné péči pomáhá zachovat sytost a stálost barev i po opakovaném praní.
-Proč si tento panel zamilujete? ♥
-♥ Něžný motiv tanečnice na šedém podkladu
-♥ Licencovaný design
-♥ Kvalitní digitální tisk na prémiové bavlně
-♥ Určený k ušití dětského polštáře
-♥ Materiál certifikovaný pro děti do 3 let
-Materiál a vlastnosti
-Materiál: prémiová bavlna
-Tisk: digitální pigmentový
-Vzor: Tanečnice na šedé
-Provedení: licencovaný tištěný panel L
-Určení: výroba dětského polštáře
-Certifikace: pro děti do 3 let
-Doporučení pro šití
-Panel využijete</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/panel-l-tanecnice-na-sede/</URL>
-    <PRICE_VAT>130,00</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <ITEM_ID>P00967</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/16073_x63fe60245703b-panel-l-tanecnice.jpg?69011155</IMGURL>
-    <ITEMGROUP_ID>16073</ITEMGROUP_ID>
-    <SHOP_DEPOTS>14100943</SHOP_DEPOTS><CATEGORYTEXT>Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Látky | Panely | Panely L polštář</CUSTOM_LABEL_0>
-    <PRODUCT>Panel L Tanečnice na šedé | Dětské látky</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-    <PARAM>
-        <PARAM_NAME>materiál látky</PARAM_NAME>
-        <VAL>bavlna</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>gramáž látky</PARAM_NAME>
-        <VAL>150</VAL>
-    <UNIT>g/m2</UNIT></PARAM>
-    <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM></SHOPITEM>
-<SHOPITEM>
     <PRODUCTNAME>Panel L Kočička s balónky | Dětské látky</PRODUCTNAME>
     <DESCRIPTION>Panel L Kočička s balónky – prémiová bavlna
 Vytvořte do dětského pokojíčku něžný a hravý doplněk! ♥ Licencovaný látkový panel L Kočička s balónky je určený k výrobě dětského polštáře. Roztomilý motiv krásně vynikne na jeho přední straně a dodá pokojíčku pohádkový vzhled.
@@ -13088,6 +12934,48 @@ krásně jemný a hebký na</DESCRIPTION>
     <UNIT>cm</UNIT></PARAM>
     <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>vzor látky</PARAM_NAME><VAL>jednobarevný</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
+    <PRODUCTNAME>Jeansová - BAVLNĚNÝ BERÁNEK PREMIUM 315g</PRODUCTNAME>
+    <DESCRIPTION>Tento jedinečný materiál vhodný na zimní deky, fusaky aj. je z 95% složen z bavlny nejvyšší kvality. Vhodné zejména pro děti a kojence!! Velmi oblíbený zimní materiál. Certifikace Öko-Tex Standard100, což je přední bezpečnostní značka na světě. Výrobky, které mají certifikát Öko-Tex Standard100, jsou mimo jiné bez škodlivých látek, pesticidů, alergenových barviv a jiných nebezpečných chemikálií. Značku dostávají pouze textilie, jejichž všechny komponenty byly testovány a získaly pozitivní výsledky v každé fázi výroby.Třídu I mají výrobky určené pro kojence a děti do 3 let. Čištění a údržba: praní max na 40° nebělit chemicky nečistit</DESCRIPTION>
+    <URL>https://www.detske-latky.cz/jeansova-bavlneny-beranek-premium-315g/</URL>
+    <PRICE_VAT>399,00</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <ITEM_ID>P00579</ITEM_ID>
+    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/16646_066b235d98a69d-beranek-jeansovy.png?6901115a</IMGURL>
+    <ITEMGROUP_ID>16646</ITEMGROUP_ID>
+    <SHOP_DEPOTS>14100943</SHOP_DEPOTS><CATEGORYTEXT>Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil</CATEGORYTEXT>
+    <CUSTOM_LABEL_0>Látky</CUSTOM_LABEL_0>
+    <PRODUCT>Jeansová - BAVLNĚNÝ BERÁNEK PREMIUM 315g</PRODUCT>
+    <DELIVERY>
+        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
+        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS</DELIVERY_ID>
+        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <DELIVERY>
+        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
+    </DELIVERY>
+    <VISIBILITY>1</VISIBILITY>
+    <PARAM>
+        <PARAM_NAME>materiál látky</PARAM_NAME>
+        <VAL>směs</VAL>
+    </PARAM>
+    <PARAM>
+        <PARAM_NAME>gramáž látky</PARAM_NAME>
+        <VAL>315</VAL>
+    <UNIT>g/m2</UNIT></PARAM>
+    <PARAM>
+        <PARAM_NAME>šířka</PARAM_NAME>
+        <VAL>150</VAL>
+    <UNIT>cm</UNIT></PARAM>
+    <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>modrá</VAL></PARAM></SHOPITEM>
+<SHOPITEM>
     <PRODUCTNAME>Bavlněný beránek premium – Hořčicový | Dětské látky</PRODUCTNAME>
     <DESCRIPTION>Hořčicová – bavlněný beránek premium 315 g/m²
 Dopřejte svému šití hebkost a hřejivé barvy! ♥ Bavlněný beránek premium v hořčicovém odstínu je měkký, příjemný na dotek a zaujme typickou beránkovou strukturou. Díky 95% podílu kvalitní bavlny se hodí na dětské deky, podšívky fusaků i další doplňky do chladných dnů.
@@ -17724,54 +17612,6 @@ Jedná se o velmi stylové dozdobení např. polštářků, hracích dek, teepee
         <VAL>tmavě modrá</VAL>
     </PARAM>
     </SHOPITEM>
-<SHOPITEM>
-    <PRODUCTNAME>Bavlněná vaflovina starorůžová | Dětské látky</PRODUCTNAME>
-    <DESCRIPTION>Bavlněná vaflovina – starorůžová
-Kvalitní bavlněná vaflovina ve starorůžové barvě zaujme svou charakteristickou plastickou strukturou připomínající drobné vafličky. Materiál je příjemný na dotek, prodyšný a dobře savý, díky čemuž nabízí široké možnosti využití při šití pro děti i dospělé.
-Vaflovina je oblíbená především pro svůj krásný strukturovaný vzhled a praktické vlastnosti. Je měkká, vzdušná a díky své savosti se skvěle hodí také na výrobky, které přicházejí do kontaktu s vodou.
-Jemná starorůžová barva působí něžně, elegantně a nadčasově. Tlumený růžový odstín se krásně kombinuje s béžovou, smetanovou, bílou, hnědou, šalvějovou i dalšími přírodními a neutrálními tóny.
-Ze starorůžové bavlněné vafloviny můžete ušít například ručníky, osušky, župany, zavinovačky, dečky, bryndáčky, přebalovací podložky, dětské oblečení, košíky, organizéry i nejrůznější bytové a dětské doplňky.
-Příjemný a savý bavlněný materiál
-Vaflovina v sobě spojuje příjemný bavlněný materiál s výraznou</DESCRIPTION>
-    <URL>https://www.detske-latky.cz/bavlnena-vaflovina-staroruzova/</URL>
-    <PRICE_VAT>249,00</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <ITEM_ID>P00237</ITEM_ID>
-    <IMGURL>https://cdn.myshoptet.com/usr/www.detske-latky.cz/user/shop/orig/17069_m634487ab92f2f-waffle-37.jpg?6901115e</IMGURL>
-    <ITEMGROUP_ID>17069</ITEMGROUP_ID>
-    <SHOP_DEPOTS>14100943</SHOP_DEPOTS><CATEGORYTEXT>Kultura a zábava | Volný čas | Galanterie a šití | Galanterie | Látky a metrový textil</CATEGORYTEXT>
-    <CUSTOM_LABEL_0>Látky</CUSTOM_LABEL_0>
-    <PRODUCT>Bavlněná vaflovina starorůžová | Dětské látky</PRODUCT>
-    <DELIVERY>
-        <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
-        <DELIVERY_PRICE>0,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
-        <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS</DELIVERY_ID>
-        <DELIVERY_PRICE>135,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <DELIVERY>
-        <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-        <DELIVERY_PRICE>99,00</DELIVERY_PRICE>
-    </DELIVERY>
-    <VISIBILITY>1</VISIBILITY>
-    <PARAM>
-        <PARAM_NAME>materiál látky</PARAM_NAME>
-        <VAL>bavlna</VAL>
-    </PARAM>
-    <PARAM>
-        <PARAM_NAME>gramáž látky</PARAM_NAME>
-        <VAL>240</VAL>
-    <UNIT>g/m2</UNIT></PARAM>
-    <PARAM>
-        <PARAM_NAME>šířka</PARAM_NAME>
-        <VAL>155</VAL>
-    <UNIT>cm</UNIT></PARAM>
-    <PARAM><PARAM_NAME>dětská</PARAM_NAME><VAL>ano</VAL></PARAM><PARAM><PARAM_NAME>barva</PARAM_NAME><VAL>růžová</VAL></PARAM><PARAM><PARAM_NAME>vzor látky</PARAM_NAME><VAL>jednobarevný</VAL></PARAM></SHOPITEM>
 <SHOPITEM>
     <PRODUCTNAME>Prémiová bavlna – Dinosauři v listech | jemná látka na povlečení, závěsy a dětskou výbavičku</PRODUCTNAME>
     <DESCRIPTION>Prémiová bavlna – Dinosauři v listech (autorský vzor)

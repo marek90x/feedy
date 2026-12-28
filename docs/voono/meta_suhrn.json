@@ -1,6 +1,6 @@
 {
  "bez_popisu": [],
- "cas": "2026-12-28T06:55:04Z",
+ "cas": "2026-12-28T20:13:41Z",
  "den": "2026-12-28",
  "kategoria": {
   "Barvy na vlasy > Bez henny": 3,
@@ -20,10 +20,10 @@
  },
  "klient": "voono",
  "opravy": {
-  "cena_z_webu": 2,
+  "cena_z_webu": 1,
   "gtin_odstraneny": 4,
   "nazov_rozsireny": 73,
-  "obrazky_z_webu": 18,
+  "obrazky_z_webu": 16,
   "popis_z_webu": 0,
   "sklad_z_webu": 1
  },
@@ -53,7 +53,6 @@
  "vystup_ponuk": 74,
  "zdroj_ponuk": 124,
  "zmeny_cien": [
-  "3454 Hydratační kondicionér pro poškozené vlasy 250ml: feed 300.30/300.30, web 429.00/429.00",
   "3450 Hydratační šampon pro poškozené vlasy 250ml: feed 272.30/272.30, web 389.00/389.00"
  ]
 }
