@@ -1,6 +1,6 @@
 {
  "bez_popisu": [],
- "cas": "2026-12-29T07:28:04Z",
+ "cas": "2026-12-29T20:10:42Z",
  "den": "2026-12-29",
  "kategoria": {
   "Barvy na vlasy > Bez henny": 3,
@@ -20,10 +20,10 @@
  },
  "klient": "voono",
  "opravy": {
-  "cena_z_webu": 1,
+  "cena_z_webu": 0,
   "gtin_odstraneny": 4,
   "nazov_rozsireny": 73,
-  "obrazky_z_webu": 14,
+  "obrazky_z_webu": 13,
   "popis_z_webu": 0,
   "sklad_z_webu": 1
  },
@@ -52,7 +52,5 @@
  },
  "vystup_ponuk": 74,
  "zdroj_ponuk": 124,
- "zmeny_cien": [
-  "3450 Hydratační šampon pro poškozené vlasy 250ml: feed 272.30/272.30, web 389.00/389.00"
- ]
+ "zmeny_cien": []
 }

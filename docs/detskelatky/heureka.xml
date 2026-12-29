@@ -8655,7 +8655,7 @@ S kočárkovinou Boho mráčky vytvoříte originální výrobky, které spojuj�
     <MANUFACTURER>Dětské látky</MANUFACTURER><CATEGORYTEXT>Heureka.cz | Hobby | Galanterie a metráž | Metráž</CATEGORYTEXT>
     <ISBN>P00976</ISBN>
 
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE />
     <DELIVERY>
         <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
         <DELIVERY_PRICE>95,00</DELIVERY_PRICE>
