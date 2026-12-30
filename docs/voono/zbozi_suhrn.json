@@ -1,6 +1,6 @@
 {
  "bez_popisu": [],
- "cas": "2026-12-30T06:50:01Z",
+ "cas": "2026-12-30T23:43:36Z",
  "den": "2026-12-30",
  "doplnky": {
   "darcek": 7,
@@ -28,7 +28,7 @@
  },
  "klient": "voono",
  "opravy": {
-  "ean_odstraneny": 25,
+  "ean_odstraneny": 20,
   "ean_rucne": 2,
   "html_v_nazve": 39,
   "html_v_popise": 52,
