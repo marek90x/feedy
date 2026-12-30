@@ -1,29 +1,29 @@
 {
- "cas": "2026-12-29T20:24:59Z",
- "den": "2026-12-29",
+ "cas": "2026-12-30T06:45:28Z",
+ "den": "2026-12-30",
  "kategoria": {
   "Cibuloviny a hlízy": 1032,
   "Prostokořenné sazenice květin a trvalek": 206,
   "Růže": 155,
   "Sazenice jahodníku": 130,
-  "Trvalky": 21
+  "Trvalky": 20
  },
  "klient": "jahodarna",
  "opravy": {
   "gtin_odstraneny": 9,
   "popis_z_parametrov": 0,
-  "znacka_doplnena": 1488
+  "znacka_doplnena": 1487
  },
  "platforma": "openai",
  "pribudlo": 0,
  "sklad": {
-  "in_stock": 1544,
-  "out_of_stock": 119
+  "in_stock": 1543,
+  "out_of_stock": 120
  },
  "stiahnute_bez_dat": 0,
  "stiahnute_bez_dat_id": [],
- "stiahnute_out_of_stock": 119,
- "ubudlo": 0,
+ "stiahnute_out_of_stock": 120,
+ "ubudlo": 1,
  "v_kanali_id": [
   "1010",
   "1034",
@@ -1692,7 +1692,7 @@
  "vyradene": {
   "letničky nie sú trvalky": 12,
   "mimo vybraných kategórií": 2212,
-  "nie je skladom": 731,
+  "nie je skladom": 732,
   "príslušenstvo (náradie, hnojivá, kvetináče), nie rastliny": 8
  },
  "vyradene_id": {
@@ -1972,6 +1972,7 @@
    "80594",
    "80595",
    "80596",
+   "80597",
    "80598",
    "78-3506",
    "78-3512",
@@ -2454,10 +2455,10 @@
    "80520"
   ]
  },
- "vystup_ponuk": 1544,
+ "vystup_ponuk": 1543,
  "zdroj_ponuk": 4507,
  "znacky": {
-  "Jahodárna Brozany": 1488,
+  "Jahodárna Brozany": 1487,
   "Kordes Roses": 55,
   "SEMO": 1
  }
