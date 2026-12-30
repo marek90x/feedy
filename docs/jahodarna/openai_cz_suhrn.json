@@ -1,5 +1,5 @@
 {
- "cas": "2026-12-30T23:39:34Z",
+ "cas": "2026-12-30T23:53:21Z",
  "den": "2026-12-30",
  "kategoria": {
   "Cibuloviny a hlízy": 1034,
@@ -15,7 +15,7 @@
   "znacka_doplnena": 1488
  },
  "platforma": "openai",
- "pribudlo": 2,
+ "pribudlo": 0,
  "sklad": {
   "in_stock": 1544,
   "out_of_stock": 119
@@ -23,7 +23,7 @@
  "stiahnute_bez_dat": 0,
  "stiahnute_bez_dat_id": [],
  "stiahnute_out_of_stock": 119,
- "ubudlo": 1,
+ "ubudlo": 0,
  "v_kanali_id": [
   "1010",
   "1034",

@@ -1,5 +1,5 @@
 {
- "cas": "2026-12-30T23:42:25Z",
+ "cas": "2026-12-30T23:56:06Z",
  "den": "2026-12-30",
  "kategoria": {
   "Cibuľoviny a hľuzy": 1076,
@@ -15,7 +15,7 @@
   "znacka_doplnena": 1339
  },
  "platforma": "openai",
- "pribudlo": 2,
+ "pribudlo": 0,
  "sklad": {
   "in_stock": 1487,
   "out_of_stock": 123
@@ -74,7 +74,7 @@
   "16227"
  ],
  "stiahnute_out_of_stock": 123,
- "ubudlo": 1,
+ "ubudlo": 0,
  "v_kanali_id": [
   "1010",
   "1034",
