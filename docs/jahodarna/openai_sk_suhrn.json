@@ -1,5 +1,5 @@
 {
- "cas": "2027-01-01T20:11:41Z",
+ "cas": "2027-01-01T20:25:35Z",
  "den": "2027-01-01",
  "kategoria": {
   "Cibuľoviny a hľuzy": 1072,
@@ -74,7 +74,7 @@
   "16227"
  ],
  "stiahnute_out_of_stock": 127,
- "ubudlo": 1,
+ "ubudlo": 0,
  "v_kanali_id": [
   "1010",
   "1034",

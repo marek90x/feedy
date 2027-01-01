@@ -1,5 +1,5 @@
 {
- "cas": "2027-01-01T20:07:43Z",
+ "cas": "2027-01-01T20:22:49Z",
  "den": "2027-01-01",
  "kategoria": {
   "Cibuloviny a hlízy": 1030,
@@ -23,7 +23,7 @@
  "stiahnute_bez_dat": 0,
  "stiahnute_bez_dat_id": [],
  "stiahnute_out_of_stock": 123,
- "ubudlo": 1,
+ "ubudlo": 0,
  "v_kanali_id": [
   "1010",
   "1034",
